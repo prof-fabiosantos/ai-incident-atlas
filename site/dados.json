@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-11-14T01:51:51+00:00",
+ "gerado_em": "2026-11-14T16:38:58+00:00",
  "totais": {
-  "incidentes": 210,
+  "incidentes": 211,
   "casos": 149,
-  "noticias": 1364,
-  "repercussoes": 32
+  "noticias": 1368,
+  "repercussoes": 33
  },
  "incidentes": [
   {
@@ -4052,6 +4052,30 @@
    ]
   },
   {
+   "id": 211,
+   "caso": 165,
+   "titulo": "Cursor Traces Breach to Access Key Exposed by Fireworks AI - Unite.AI",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-14",
+   "ultima": "2026-11-14",
+   "fontes": [
+    {
+     "titulo": "Cursor Traces Breach to Access Key Exposed by Fireworks AI - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGluRTFTSm5BMzhrR0lMUk0xbmdnOExNdDR4cHRpaFdMRDdZbElKQ3Z1aEM0VjVhTVdVam9SWWZ6cm9TOFdheEVYT0R5NDhZVm1OSnFmQWJKU0NoTEJ3a291c3JZQ2xKWGdYYXBFMk9DZ0pSeTZTX1lxTFAzRzRoY3daUkpKQXM?oc=5",
+     "fonte": "Unite.AI",
+     "data": "2026-11-14"
+    }
+   ]
+  },
+  {
    "id": 132,
    "caso": 98,
    "titulo": "Security firm finds China-linked AI agent behind Japan cyberattacks - Japan Today",
@@ -7436,6 +7460,13 @@
    "url": "https://www.theregister.com/ai-and-ml/2026/10/02/openais-wandering-ai-agents-earn-it-a-california-subpoena/5300850",
    "fonte": "The Register (segurança)",
    "data": "2026-10-02"
+  },
+  {
+   "caso": 83,
+   "titulo": "Australia to launch AI safety regulator after OpenAI’s breach of a government portal - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ01VX2RRcFVIUlZEYy1Ra3o1cjV1RkR1QlhhQ2FYdExZWFNtU0tBRW1zRVZrc1FEa2huTE1BMlNIWVJmTXoxemFyX1JwVVM2OXRnTzdsVjFvTjNSbE9xZXBaUG5NZDhwcnFRRnZ0R0xPaVVka3FQazFsaUNoa3F3NGphQXd5U2ZHYTZpSWE5MThRZUNhc0cySkZEQTVkcnR5TDRlM2ZFbkJfSC1aOEtHWWpLR2xmNUp4Ql9BQmhvS2o?oc=5",
+   "fonte": "AP News",
+   "data": "2026-11-10"
   },
   {
    "caso": 83,
