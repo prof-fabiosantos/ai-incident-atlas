@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-14T16:38:58+00:00",
+ "gerado_em": "2026-11-15T16:53:06+00:00",
  "totais": {
   "incidentes": 211,
   "casos": 149,
-  "noticias": 1368,
+  "noticias": 1372,
   "repercussoes": 33
  },
  "incidentes": [
@@ -962,6 +962,72 @@
    ]
   },
   {
+   "id": 163,
+   "caso": 129,
+   "titulo": "Cursor confirms security breach led to malicious Claude Code extension",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "anthropic",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-10-30",
+   "ultima": "2026-11-15",
+   "fontes": [
+    {
+     "titulo": "Official Claude Code Extension on Cursor Marketplace Trojanized with Persistent SSH Backdoor",
+     "url": "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
+     "fonte": "The Hacker News",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "Extensão do Claude Code comprometida no Cursor, tenta abrir um backdoor SSH - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUU5OeWkzMS1UV09hWUE2MzZlNEVlT2tUc25yQV85UnE3MzdrbjN6ZHNsZVBKc0JHenVVXzNidnpITk5hdUpQYkhuSUk0aWNhV1dUZFBXbF8xS3o2bTFJLTBnTGotSTM5aTRPOU1IaDV0MGZGS1J1ZFBNYV9QTml5M25Fc0g4LThSYWVSdQ?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "Malicious Claude Code extension on Cursor planted SSH backdoors",
+     "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors",
+     "fonte": "BleepingComputer",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "Anthropic: That Claude Code extension compromise… couldn't be us",
+     "url": "https://www.theregister.com/cyber-crime/2026/10/30/anthropic-that-claude-code-extension-compromise-couldnt-be-us/5306682",
+     "fonte": "The Register (segurança)",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "Devs Hit by Trojanized Claude Code Extension for Cursor",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor",
+     "fonte": "Dark Reading",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices",
+     "url": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems",
+     "fonte": "WIRED (segurança)",
+     "data": "2026-10-30"
+    },
+    {
+     "titulo": "Cursor confirms security breach led to malicious Claude Code extension",
+     "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension",
+     "fonte": "BleepingComputer",
+     "data": "2026-11-14"
+    },
+    {
+     "titulo": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
+     "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
+     "fonte": "The Hacker News",
+     "data": "2026-11-15"
+    }
+   ]
+  },
+  {
    "id": 135,
    "caso": 102,
    "titulo": "LiteLLM Suspects GitHub Token Leak in AI Gateway Logs Behind Malicious Package Release",
@@ -1426,60 +1492,6 @@
      "url": "https://www.wired.com/story/hundreds-of-mundane-ai-apps-are-hiding-abusive-deepfake-features",
      "fonte": "WIRED (segurança)",
      "data": "2026-11-02"
-    }
-   ]
-  },
-  {
-   "id": 163,
-   "caso": 129,
-   "titulo": "Official Claude Code Extension on Cursor Marketplace Trojanized with Persistent SSH Backdoor",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.0,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "anthropic",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-10-30",
-   "ultima": "2026-10-30",
-   "fontes": [
-    {
-     "titulo": "Official Claude Code Extension on Cursor Marketplace Trojanized with Persistent SSH Backdoor",
-     "url": "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-     "fonte": "The Hacker News",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Extensão do Claude Code comprometida no Cursor, tenta abrir um backdoor SSH - Pasquale Pillitteri",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUU5OeWkzMS1UV09hWUE2MzZlNEVlT2tUc25yQV85UnE3MzdrbjN6ZHNsZVBKc0JHenVVXzNidnpITk5hdUpQYkhuSUk0aWNhV1dUZFBXbF8xS3o2bTFJLTBnTGotSTM5aTRPOU1IaDV0MGZGS1J1ZFBNYV9QTml5M25Fc0g4LThSYWVSdQ?oc=5",
-     "fonte": "Pasquale Pillitteri",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Malicious Claude Code extension on Cursor planted SSH backdoors",
-     "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors",
-     "fonte": "BleepingComputer",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Anthropic: That Claude Code extension compromise… couldn't be us",
-     "url": "https://www.theregister.com/cyber-crime/2026/10/30/anthropic-that-claude-code-extension-compromise-couldnt-be-us/5306682",
-     "fonte": "The Register (segurança)",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "Devs Hit by Trojanized Claude Code Extension for Cursor",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/devs-trojanized-claude-code-extension-cursor",
-     "fonte": "Dark Reading",
-     "data": "2026-10-30"
-    },
-    {
-     "titulo": "A Supply Chain Attack Put Malicious Anthropic Claude Extensions on Thousands of Devices",
-     "url": "https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems",
-     "fonte": "WIRED (segurança)",
-     "data": "2026-10-30"
     }
    ]
   },
