@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-15T17:17:07+00:00",
+ "gerado_em": "2026-11-16T01:25:59+00:00",
  "totais": {
   "incidentes": 211,
   "casos": 149,
-  "noticias": 1372,
+  "noticias": 1374,
   "repercussoes": 33
  },
  "incidentes": [
@@ -755,11 +755,11 @@
    "confirmacao": "oficial",
    "empresa": "outra",
    "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
+   "pais": "global",
+   "pais_nome": "Vários países",
    "numerico": null,
    "primeira": "2026-10-22",
-   "ultima": "2026-10-22",
+   "ultima": "2026-11-15",
    "fontes": [
     {
      "titulo": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack",
@@ -808,6 +808,12 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/microsoft-storm-0940-connectwise-supply-chain-attack",
      "fonte": "Dark Reading",
      "data": "2026-10-22"
+    },
+    {
+     "titulo": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks",
+     "fonte": "BleepingComputer",
+     "data": "2026-11-15"
     }
    ]
   },
