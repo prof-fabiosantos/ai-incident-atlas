@@ -1,13 +1,13 @@
 name: Atualizar dados
 
-# Duas janelas por dia: 10:23 e 21:47 UTC (07:23 e 18:47 em Brasília), mais o botão
-# "Run workflow". Os minutos quebrados são de propósito, porque agendamentos na hora
-# cheia caem no pico da fila do GitHub e podem atrasar muito ou ser pulados. A segunda
-# janela é rede de segurança: sem notícia nova, o robô não faz commit nenhum.
+# De hora em hora, no minuto 23, mais o botão "Run workflow". O minuto quebrado é de
+# propósito: agendamentos na hora cheia caem no pico da fila do GitHub e podem atrasar
+# muito ou ser pulados. Rodar mais vezes não aumenta o gasto com o Jev, porque notícia já
+# vista é descartada antes de qualquer chamada; e sem notícia nova o robô não faz commit
+# nenhum, então a Vercel só republica quando há novidade.
 on:
   schedule:
-    - cron: '23 10 * * *'
-    - cron: '47 21 * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       acao:

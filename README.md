@@ -79,8 +79,9 @@ python exportar.py site                  # e então atualiza o site
 
 ## Coleta automática
 
-O workflow `.github/workflows/atualizar.yml` roda todo dia às 10:00 UTC, coleta, classifica, exporta e
-faz commit de `observatorio.db` e `site/dados.json`. Ele precisa do segredo `TYPESAFE_API_KEY` em
+O workflow `.github/workflows/atualizar.yml` roda de hora em hora, coleta, classifica, exporta e faz
+commit de `observatorio.db` e `site/dados.json` quando há notícia nova. Rodar com frequência não aumenta
+o gasto com o Jev: notícia já vista é descartada antes de qualquer chamada. Ele precisa do segredo `TYPESAFE_API_KEY` em
 *Settings → Secrets and variables → Actions*. Dá para rodar na mão em *Actions → Atualizar dados → Run
 workflow*, escolhendo quantas notícias novas processar. Nesse mesmo botão, a ação **reagrupar** refaz
 incidentes e casos de todo o acervo com as regras atuais (`observatorio.py reagrupar --sim`), cobrando
