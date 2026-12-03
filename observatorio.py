@@ -354,7 +354,9 @@ def classificar(chave, n):
 
 
 def e_incidente(n):
-    return n['e_incidente'] >= LIMIAR_INCIDENTE and n['papel'] != 'sem_incidente'
+    # Um desdobramento fala de um incidente, por isso o Jev às vezes também diz que ele "relata um
+    # incidente". Mas ele é repercussão, não fonte do ataque.
+    return n['e_incidente'] >= LIMIAR_INCIDENTE and n['papel'] not in ('sem_incidente', 'desdobramento')
 
 
 # ------------------------------------------------------------------ agrupamento
@@ -669,6 +671,8 @@ if __name__ == '__main__':
                                  'WHERE incidente_id IS NOT NULL').fetchone()[0]
         casos = con.execute('SELECT COUNT(DISTINCT caso_id) FROM noticias '
                             'WHERE caso_id IS NOT NULL').fetchone()[0]
+        if '--sim' in sys.argv:            # no GitHub Actions, as notas de cada comparação vão para o log
+            print('\n' + '\n'.join(registro))
         print(f'\n{agrupadas} notícia(s) ligada(s) a incidentes ou desdobramentos.')
         print(f'Resultado: {incidentes} incidente(s) em {casos} caso(s).')
         print('Rode "python exportar.py site" para atualizar o site.')
