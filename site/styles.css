@@ -133,7 +133,8 @@ select {
 .g2 { color: var(--acento-2); border-color: #6b4f22; }
 .g3 { color: var(--acento); border-color: #6e3229; }
 .g4 { color: #fff; background: rgba(255,107,90,.22); border-color: var(--acento); }
-.titulo-incidente { font-weight: 550; }
+.titulo-incidente { font-weight: 550; flex: 1; }
+.data-incidente { flex: none; color: var(--texto-2); font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .corpo { padding: 0 18px 16px; border-top: 1px solid var(--borda); }
 .meta { color: var(--texto-2); font-size: 13.5px; margin: 12px 0; display: flex; gap: 8px; flex-wrap: wrap; }
 .meta b { color: var(--texto); font-weight: 550; }
@@ -164,4 +165,5 @@ select {
   .filtros { gap: 14px; }
   .vistas { grid-template-columns: 1fr; }
   .vista-desc { display: none; }
+  .incidente > summary { flex-wrap: wrap; }
 }

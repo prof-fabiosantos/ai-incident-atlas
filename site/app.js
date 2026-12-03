@@ -38,6 +38,8 @@ const TEXTOS = {
     f_papel: 'Papel da IA', f_confirmacao: 'Confirmação', f_empresa: 'Empresa de IA', f_pais: 'País',
     conf_todas: 'Todas', conf_oficial_imprensa: 'Oficial ou imprensa', conf_oficial: 'Só oficial',
     empresa_todas: 'Todas',
+    f_ordem: 'Ordenar por', ordem_gravidade: 'Mais graves', ordem_recentes: 'Mais recentes',
+    data_ultima: 'Última notícia em',
     rodape_titulo: 'Como estes dados são produzidos',
     rodape_metodo: 'Um programa coleta notícias de veículos de tecnologia e segurança e de buscas no Google '
       + 'Notícias. Cada notícia passa por um modelo de decisão, o Jev, da TypeSafe AI, que responde se ela relata '
@@ -111,6 +113,8 @@ const TEXTOS = {
     f_papel: 'Role of the AI', f_confirmacao: 'Confirmation', f_empresa: 'AI company', f_pais: 'Country',
     conf_todas: 'All', conf_oficial_imprensa: 'Official or press', conf_oficial: 'Official only',
     empresa_todas: 'All',
+    f_ordem: 'Sort by', ordem_gravidade: 'Most severe', ordem_recentes: 'Most recent',
+    data_ultima: 'Latest article on',
     rodape_titulo: 'How this data is produced',
     rodape_metodo: 'A program collects articles from technology and security outlets and from Google News '
       + 'searches. Each article goes through a decision model, Jev by TypeSafe AI, which answers whether it '
@@ -192,6 +196,16 @@ function aplicarFiltros(incidentes, f) {
   });
 }
 
+/* "gravidade": a mais grave primeiro e, no empate, a primeira notícia mais recente (a ordem do exportador).
+   "recentes": a última notícia mais recente primeiro, para um caso antigo com notícia nova também subir.
+   Como cada caso aparece na posição do seu primeiro incidente, a ordem dos casos segue a dos incidentes. */
+function ordenarIncidentes(incidentes, ordem) {
+  const data = (d) => d || '';
+  const porGravidade = (a, b) => b.gravidade - a.gravidade || data(b.primeira).localeCompare(data(a.primeira));
+  const porData = (a, b) => data(b.ultima).localeCompare(data(a.ultima)) || b.gravidade - a.gravidade;
+  return [...incidentes].sort(ordem === 'recentes' ? porData : porGravidade);
+}
+
 /* O world-atlas pode trazer "76" onde o ISO usa "076": comparar sempre sem zeros à esquerda. */
 function chaveNumerica(codigo) {
   return codigo === null || codigo === undefined ? null : String(parseInt(codigo, 10));
@@ -261,7 +275,8 @@ function resumoTotais(dados, visiveis) {
 /* ---------------------------------------------------------------- desenho */
 function iniciar() {
   const estado = { dados: null, mundo: null,
-    filtros: { categoria: 'todas', papeis: [], confirmacao: 'todas', empresa: 'todas', pais: null } };
+    filtros: { categoria: 'todas', papeis: [], confirmacao: 'todas', empresa: 'todas', pais: null,
+      ordem: 'gravidade' } };
   const dica = document.getElementById('dica');
   let guardado = null;
   try { guardado = window.localStorage.getItem('idioma'); } catch (e) { guardado = null; }
@@ -282,7 +297,8 @@ function iniciar() {
 
   function desenhar() {
     aplicarTextos(estado);
-    const visiveis = aplicarFiltros(estado.dados.incidentes, estado.filtros);
+    const visiveis = ordenarIncidentes(aplicarFiltros(estado.dados.incidentes, estado.filtros),
+      estado.filtros.ordem);
     montarVistas(estado, desenhar);
     montarFiltros(estado, desenhar);
     desenharCartoes(estado.dados, visiveis);
@@ -385,6 +401,12 @@ function montarFiltros(estado, aoMudar) {
     ['oficial', 'conf_oficial']].map(([v, k]) => `<option value="${v}">${t(k)}</option>`).join('');
   conf.value = estado.filtros.confirmacao;
   conf.onchange = () => { estado.filtros.confirmacao = conf.value; aoMudar(); };
+
+  const ordem = document.getElementById('filtro-ordem');
+  ordem.innerHTML = [['gravidade', 'ordem_gravidade'], ['recentes', 'ordem_recentes']]
+    .map(([v, k]) => `<option value="${v}">${t(k)}</option>`).join('');
+  ordem.value = estado.filtros.ordem;
+  ordem.onchange = () => { estado.filtros.ordem = ordem.value; aoMudar(); };
 
   const empresas = [...new Set(estado.dados.incidentes.map((i) => i.empresa))].sort();
   const sel = document.getElementById('filtro-empresa');
@@ -559,7 +581,9 @@ function desenharLista(estado, visiveis) {
         : (i.pais === 'nao_informado' ? t('local_nao_informado') : i.pais_nome);
       return `<details class="incidente">
         <summary><span class="selo g${n.indice}">${n.nome}</span>
-        <span class="titulo-incidente">${escapar(i.titulo)}</span></summary>
+        <span class="titulo-incidente">${escapar(i.titulo)}</span>
+        ${i.ultima ? `<time class="data-incidente" datetime="${i.ultima}" title="${t('data_ultima')} ${formatarData(i.ultima)}">`
+          + `${formatarData(i.ultima)}</time>` : ''}</summary>
         <div class="corpo">
           <p class="meta"><b>${t('papeis')[i.papel] || i.papel}</b> · ${t('empresas')[i.empresa] || i.empresa}
             · ${escapar(local)} · ${t('confirmacoes')[i.confirmacao] || i.confirmacao}
@@ -580,6 +604,6 @@ function desenharLista(estado, visiveis) {
 if (typeof document !== 'undefined') iniciar();
 if (typeof module !== 'undefined') {
   module.exports = { aplicarFiltros, contarPorPais, porSemana, agruparPorCaso, resumoTotais, nivel,
-    inicioDaSemana, chaveNumerica, detectarIdioma, categoriaDe, categoriaDoEndereco, CATEGORIAS, TEXTOS,
+    inicioDaSemana, chaveNumerica, detectarIdioma, categoriaDe, ordenarIncidentes, categoriaDoEndereco, CATEGORIAS, TEXTOS,
     definirIdioma: (i) => { idioma = i; }, idiomaAtual: () => idioma };
 }

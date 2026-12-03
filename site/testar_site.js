@@ -60,6 +60,17 @@ ok(semanasCat.every(s => s.agentes + s.hackers + s.outros === s.total), 'a seman
 ok(a.categoriaDoEndereco('#hackers') === 'hackers' && a.categoriaDoEndereco('#xyz') === 'todas'
    && a.categoriaDoEndereco('') === 'todas', 'categoria lida do endereço (#hackers)');
 
+console.log('ordem');
+const graves = a.ordenarIncidentes(dados.incidentes, 'gravidade');
+ok(graves.every((i, n) => !n || graves[n - 1].gravidade >= i.gravidade), 'mais graves primeiro');
+const recentes = a.ordenarIncidentes(dados.incidentes, 'recentes');
+ok(recentes.every((i, n) => !n || (recentes[n - 1].ultima || '') >= (i.ultima || '')),
+   `mais recentes primeiro (topo: ${recentes[0].ultima})`);
+const primeiroAntes = dados.incidentes[0].id;
+a.ordenarIncidentes(dados.incidentes, 'recentes');
+ok(recentes.length === dados.incidentes.length && graves.length === dados.incidentes.length
+   && dados.incidentes[0].id === primeiroAntes, 'ordenar não perde incidentes nem altera os dados');
+
 console.log('idiomas');
 ok(a.detectarIdioma(null, 'pt-BR') === 'pt' && a.detectarIdioma(null, 'en-US') === 'en'
    && a.detectarIdioma(null, 'fr-FR') === 'en', 'idioma detectado pelo navegador');

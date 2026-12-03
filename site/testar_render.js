@@ -140,7 +140,24 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   ok(doc.getElementById('filtro-papel').parentElement.hidden, 'filtro de papel some com um papel só');
   ok(!montado.erros.length, `sem erro no console (${montado.erros.join(' | ') || 'nenhum'})`);
 
-  console.log('7. Dados vazios não quebram a página');
+  console.log('7. Seletor de ordem');
+  montado = montar(original, 'pt-BR');
+  await espera(400);
+  doc = montado.doc;
+  const datas = () => [...doc.querySelectorAll('.incidente .data-incidente')].map((d) => d.getAttribute('datetime'));
+  const maisRecente = original.incidentes.map((i) => i.ultima).sort().pop();
+  ok(doc.getElementById('filtro-ordem').value === 'gravidade', 'abre ordenado por gravidade');
+  const sel = doc.getElementById('filtro-ordem');
+  sel.value = 'recentes';
+  sel.dispatchEvent(new montado.dom.window.Event('change', { bubbles: true }));
+  await espera(150);
+  ok(datas()[0] === maisRecente, `"mais recentes" põe no topo o incidente de ${maisRecente} (${datas()[0]})`);
+  ok(doc.querySelectorAll('.incidente').length === original.incidentes.length, 'a lista continua completa');
+  clique(montado.dom, doc.querySelectorAll('#vistas .vista')[2]);
+  await espera(150);
+  ok(doc.getElementById('filtro-ordem').value === 'recentes', 'a ordem se mantém ao trocar de aba');
+
+  console.log('8. Dados vazios não quebram a página');
   montado = montar({ gerado_em: original.gerado_em, totais: { noticias: 0 }, incidentes: [], repercussoes: [] });
   await espera(400);
   ok(!montado.erros.length, 'sem erro no console');
