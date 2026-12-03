@@ -43,6 +43,23 @@ ok(a.nivel(3.0).nome === 'Várias organizações' && a.nivel(0).indice === 0, 'r
 ok(a.resumoTotais(dados, dados.incidentes)[0].valor === dados.incidentes.length, 'cartões de totais');
 ok(a.chaveNumerica('076') === '76' && a.chaveNumerica(null) === null, 'código do país normalizado para o mapa');
 
+console.log('categorias');
+const agentes = a.aplicarFiltros(dados.incidentes, { ...todos, categoria: 'agentes' });
+const hackers = a.aplicarFiltros(dados.incidentes, { ...todos, categoria: 'hackers' });
+ok(agentes.length > 0 && agentes.every(i => ['agente_em_teste', 'agente_em_producao'].includes(i.papel)),
+   `categoria "ataques de agentes de IA" (${agentes.length})`);
+ok(hackers.length > 0 && hackers.every(i => i.papel === 'ia_como_ferramenta'),
+   `categoria "hackers que usaram IA" (${hackers.length})`);
+ok(!agentes.some(i => hackers.includes(i)), 'as duas categorias não se sobrepõem');
+ok(a.aplicarFiltros(dados.incidentes, { ...todos, categoria: 'todas' }).length === dados.incidentes.length,
+   '"todos" mostra tudo');
+ok(a.categoriaDe('ataque_a_ia') === 'outros' && a.categoriaDe('agente_em_teste') === 'agentes',
+   'papel sem categoria cai em "outros"');
+const semanasCat = a.porSemana(dados.incidentes);
+ok(semanasCat.every(s => s.agentes + s.hackers + s.outros === s.total), 'a semana soma as três camadas');
+ok(a.categoriaDoEndereco('#hackers') === 'hackers' && a.categoriaDoEndereco('#xyz') === 'todas'
+   && a.categoriaDoEndereco('') === 'todas', 'categoria lida do endereço (#hackers)');
+
 console.log('idiomas');
 ok(a.detectarIdioma(null, 'pt-BR') === 'pt' && a.detectarIdioma(null, 'en-US') === 'en'
    && a.detectarIdioma(null, 'fr-FR') === 'en', 'idioma detectado pelo navegador');
@@ -53,7 +70,7 @@ ok(JSON.stringify(chavesPt) === JSON.stringify(chavesEn),
    `os dois dicionários têm as mesmas chaves (${chavesPt.length})`);
 const faltando = chavesPt.filter((k) => a.TEXTOS.en[k] === undefined || a.TEXTOS.en[k] === '');
 ok(!faltando.length, `nenhuma tradução vazia (${faltando.join(', ') || 'nenhuma'})`);
-['papeis', 'confirmacoes', 'empresas', 'defasagens'].forEach((grupo) => {
+['papeis', 'confirmacoes', 'empresas', 'defasagens', 'vistas', 'categorias'].forEach((grupo) => {
   const p = Object.keys(a.TEXTOS.pt[grupo]).sort().join(',');
   const e = Object.keys(a.TEXTOS.en[grupo]).sort().join(',');
   ok(p === e, `mesmas opções em ${grupo}`);

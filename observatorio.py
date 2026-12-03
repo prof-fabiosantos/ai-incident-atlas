@@ -40,10 +40,15 @@ GDELT_URL = 'https://api.gdeltproject.org/api/v2/doc/doc'
 AGENTE = ('Mozilla/5.0 (compatible; agent-incident-atlas/0.1; pesquisa academica) '
           'AppleWebKit/537.36 (KHTML, like Gecko)')
 
-# Consultas do Google Notícias (uma por idioma).
+# Consultas do Google Notícias. As duas primeiras procuram agentes de IA que agiram por conta própria;
+# as duas últimas, hackers que usaram IA como ferramenta — as duas categorias de visualização do site.
 CONSULTAS_NOTICIAS = [
     ('"AI agent" (hack OR breach OR "unauthorized access" OR sandbox)', 'en-US', 'US'),
     ('"agente de IA" (invasão OR ataque OR vazamento OR incidente)', 'pt-BR', 'BR'),
+    ('(hackers OR "threat actors" OR cybercriminals) ("used AI" OR "using AI" OR "AI-powered" OR '
+     '"AI-generated") (attack OR breach OR malware OR ransomware)', 'en-US', 'US'),
+    ('(hackers OR criminosos OR cibercriminosos) ("usaram IA" OR "usando IA" OR "com IA" OR '
+     '"inteligência artificial") (ataque OR invasão OR vazamento)', 'pt-BR', 'BR'),
 ]
 
 # Feeds de veículos e órgãos de segurança. Trazem resumo, o que ajuda no agrupamento.

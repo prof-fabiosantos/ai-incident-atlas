@@ -5,6 +5,19 @@
 const MAPA_TOPOJSON = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json';
 const URL_REPORTE = 'https://github.com/prof-fabiosantos/ai-incident-atlas/issues/new';
 
+/* As duas categorias de visualização saem do papel da IA que o Jev atribui a cada incidente.
+   O que não cabe em nenhuma (ataques contra sistemas de IA) aparece só em "todos". */
+const CATEGORIAS = {
+  agentes: ['agente_em_teste', 'agente_em_producao'],
+  hackers: ['ia_como_ferramenta'],
+};
+const CORES = { todas: '#f2b25c', agentes: '#b48cff', hackers: '#ff6b5a', outros: '#5d6f83' };
+const VISTAS = ['todas', 'agentes', 'hackers'];
+
+function categoriaDe(papel) {
+  return Object.keys(CATEGORIAS).find((c) => CATEGORIAS[c].includes(papel)) || 'outros';
+}
+
 const TEXTOS = {
   pt: {
     lang: 'pt-BR',
@@ -32,6 +45,19 @@ const TEXTOS = {
       + 'empresa envolvida e o país da organização atingida. Depois, o mesmo modelo compara notícias duas a duas '
       + 'para reunir, num mesmo incidente, as matérias que falam do mesmo ataque, e num mesmo caso os '
       + 'desdobramentos, como projetos de lei, processos e relatórios.',
+    rodape_categorias: 'As duas visualizações principais vêm do papel da IA em cada incidente. "Ataques de '
+      + 'agentes de IA" reúne os casos em que o próprio agente invadiu, vazou dados ou agiu além do permitido, em '
+      + 'uso real ou em teste. "Hackers que usaram IA" reúne os casos em que pessoas ou grupos usaram IA como '
+      + 'ferramenta de ataque. Ataques contra sistemas de IA aparecem em "Todos os incidentes".',
+    vistas_rotulo: 'Categorias de incidentes',
+    vistas: {
+      todas: ['Todos os incidentes', 'Tudo o que foi registrado, inclusive ataques contra sistemas de IA.'],
+      agentes: ['Ataques de agentes de IA', 'O próprio agente de IA invadiu, vazou dados ou agiu além do '
+        + 'permitido, em uso real ou em teste.'],
+      hackers: ['Hackers que usaram IA', 'Pessoas ou grupos usaram IA como ferramenta para invadir, '
+        + 'espionar ou espalhar software malicioso.'],
+    },
+    categorias: { agentes: 'Agentes de IA', hackers: 'Hackers com IA', outros: 'Ataques contra IA e outros' },
     rodape_limites_titulo: 'Limites que valem ser ditos.',
     rodape_limites: ' A classificação é automática e pode errar. A gravidade reflete o que a notícia relatou, '
       + 'não uma apuração própria. Nenhum incidente é colocado num país que a notícia não citou: quando o país não '
@@ -92,6 +118,19 @@ const TEXTOS = {
       + 'confirmed it is, which company was involved and the country of the affected organisation. The same '
       + 'model then compares articles pairwise to group, under one incident, the stories about the same attack, '
       + 'and under one case the follow-ups, such as bills, lawsuits and reports.',
+    rodape_categorias: 'The two main views come from the role the AI played in each incident. "Attacks by AI '
+      + 'agents" gathers the cases where the agent itself broke in, leaked data or went beyond what it was allowed '
+      + 'to do, in real use or in testing. "Hackers who used AI" gathers the cases where people or groups used AI '
+      + 'as an attack tool. Attacks against AI systems appear under "All incidents".',
+    vistas_rotulo: 'Incident categories',
+    vistas: {
+      todas: ['All incidents', 'Everything recorded, including attacks against AI systems.'],
+      agentes: ['Attacks by AI agents', 'The AI agent itself broke in, leaked data or went beyond what it '
+        + 'was allowed to do, in real use or in testing.'],
+      hackers: ['Hackers who used AI', 'People or groups used AI as a tool to break in, spy or spread '
+        + 'malicious software.'],
+    },
+    categorias: { agentes: 'AI agents', hackers: 'Hackers using AI', outros: 'Attacks on AI and other' },
     rodape_limites_titulo: 'Limits worth stating.',
     rodape_limites: ' The classification is automatic and can be wrong. Severity reflects what the article '
       + 'reported, not our own investigation. No incident is placed in a country the article did not name: when '
@@ -144,6 +183,7 @@ function nivel(gravidade) {
 function aplicarFiltros(incidentes, f) {
   const conf = { todas: null, oficial: ['oficial'], oficial_imprensa: ['oficial', 'imprensa'] }[f.confirmacao];
   return incidentes.filter((i) => {
+    if (f.categoria && f.categoria !== 'todas' && !CATEGORIAS[f.categoria].includes(i.papel)) return false;
     if (f.papeis && f.papeis.length && !f.papeis.includes(i.papel)) return false;
     if (conf && !conf.includes(i.confirmacao)) return false;
     if (f.empresa && f.empresa !== 'todas' && i.empresa !== f.empresa) return false;
@@ -175,12 +215,17 @@ function inicioDaSemana(iso) {
   return d.toISOString().slice(0, 10);
 }
 
+/* Total por semana, separado também por categoria para as barras empilhadas. */
 function porSemana(incidentes) {
+  const vazia = () => ({ total: 0, agentes: 0, hackers: 0, outros: 0 });
   const mapa = new Map();
   incidentes.forEach((i) => {
     if (!i.primeira) return;
     const semana = inicioDaSemana(i.primeira);
-    mapa.set(semana, (mapa.get(semana) || 0) + 1);
+    const conta = mapa.get(semana) || vazia();
+    conta.total += 1;
+    conta[categoriaDe(i.papel)] += 1;
+    mapa.set(semana, conta);
   });
   const chaves = [...mapa.keys()].sort();
   if (!chaves.length) return [];
@@ -189,7 +234,7 @@ function porSemana(incidentes) {
   const fim = new Date(chaves[chaves.length - 1] + 'T00:00:00Z');
   while (atual <= fim) {                   // semanas sem incidente entram como zero
     const chave = atual.toISOString().slice(0, 10);
-    saida.push({ semana: chave, total: mapa.get(chave) || 0 });
+    saida.push({ semana: chave, ...(mapa.get(chave) || vazia()) });
     atual.setUTCDate(atual.getUTCDate() + 7);
   }
   return saida;
@@ -215,11 +260,13 @@ function resumoTotais(dados, visiveis) {
 
 /* ---------------------------------------------------------------- desenho */
 function iniciar() {
-  const estado = { dados: null, mundo: null, filtros: { papeis: [], confirmacao: 'todas', empresa: 'todas', pais: null } };
+  const estado = { dados: null, mundo: null,
+    filtros: { categoria: 'todas', papeis: [], confirmacao: 'todas', empresa: 'todas', pais: null } };
   const dica = document.getElementById('dica');
   let guardado = null;
   try { guardado = window.localStorage.getItem('idioma'); } catch (e) { guardado = null; }
   idioma = detectarIdioma(guardado, window.navigator && window.navigator.language);
+  estado.filtros.categoria = categoriaDoEndereco(window.location && window.location.hash);
 
   Promise.all([d3.json('dados.json'), d3.json(MAPA_TOPOJSON)])
     .then(([dados, mundo]) => {
@@ -236,12 +283,46 @@ function iniciar() {
   function desenhar() {
     aplicarTextos(estado);
     const visiveis = aplicarFiltros(estado.dados.incidentes, estado.filtros);
+    montarVistas(estado, desenhar);
     montarFiltros(estado, desenhar);
     desenharCartoes(estado.dados, visiveis);
     desenharMapa(estado, visiveis, dica, desenhar);
-    desenharTempo(porSemana(visiveis));
+    desenharTempo(porSemana(visiveis), estado.filtros.categoria);
     desenharLista(estado, visiveis);
   }
+}
+
+/* "#agentes" e "#hackers" no endereço abrem direto na categoria, para dar para compartilhar o link. */
+function categoriaDoEndereco(hash) {
+  const chave = String(hash || '').replace('#', '');
+  return VISTAS.includes(chave) ? chave : 'todas';
+}
+
+function montarVistas(estado, aoMudar) {
+  const caixa = document.getElementById('vistas');
+  caixa.innerHTML = '';
+  VISTAS.forEach((chave) => {
+    const [nome, descricao] = t('vistas')[chave];
+    const total = aplicarFiltros(estado.dados.incidentes, { categoria: chave }).length;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'vista' + (estado.filtros.categoria === chave ? ' ativa' : '');
+    b.style.setProperty('--cor', CORES[chave]);
+    b.setAttribute('aria-pressed', String(estado.filtros.categoria === chave));
+    b.innerHTML = `<span class="vista-total">${total}</span><span class="vista-nome">${nome}</span>`
+      + `<span class="vista-desc">${descricao}</span>`;
+    b.onclick = () => {
+      if (estado.filtros.categoria === chave) return;
+      estado.filtros.categoria = chave;
+      estado.filtros.papeis = [];         // os papéis disponíveis mudam com a categoria
+      try {
+        const base = window.location.pathname + window.location.search;
+        window.history.replaceState(null, '', chave === 'todas' ? base : '#' + chave);
+      } catch (e) { /* sem history */ }
+      aoMudar();
+    };
+    caixa.appendChild(b);
+  });
 }
 
 function montarIdiomas(estado, aoMudar) {
@@ -278,9 +359,11 @@ function aplicarTextos(estado) {
 }
 
 function montarFiltros(estado, aoMudar) {
-  const chaves = Object.keys(t('papeis'));
+  const categoria = estado.filtros.categoria;
+  const chaves = categoria === 'todas' ? Object.keys(t('papeis')) : CATEGORIAS[categoria];
   const caixa = document.getElementById('filtro-papel');
   caixa.innerHTML = '';
+  caixa.parentElement.hidden = chaves.length < 2;   // um papel só não tem o que filtrar
   chaves.forEach((chave) => {
     const b = document.createElement('button');
     b.type = 'button';
@@ -345,7 +428,8 @@ function desenharMapa(estado, visiveis, dica, aoMudar) {
   ajuda.hidden = false;
   const porCodigo = new Map(contagem.map((c) => [chaveNumerica(c.numerico), c]));
   const maximo = d3.max(contagem, (c) => c.total) || 1;
-  const cor = d3.scaleSqrt().domain([0, maximo]).range(['#3a2f38', '#ff6b5a']).clamp(true);
+  const cor = d3.scaleSqrt().domain([0, maximo])
+    .range(['#2c2f3a', CORES[estado.filtros.categoria] || CORES.todas]).clamp(true);
 
   const projecao = d3.geoNaturalEarth1().fitExtent([[10, 10], [largura - 10, altura - 10]], { type: 'Sphere' });
   const caminho = d3.geoPath(projecao);
@@ -394,9 +478,15 @@ function desenharMapa(estado, visiveis, dica, aoMudar) {
   nota.textContent = t('nota_mapa')(fora);
 }
 
-function desenharTempo(semanas) {
+function desenharTempo(semanas, categoria = 'todas') {
   const svg = d3.select('#tempo');
   svg.selectAll('*').remove();
+  const legenda = document.getElementById('legenda-tempo');
+  // Em "todos", as barras se empilham por categoria; dentro de uma categoria, ficam numa cor só.
+  const camadas = categoria === 'todas' ? ['agentes', 'hackers', 'outros'] : [categoria];
+  legenda.innerHTML = categoria === 'todas'
+    ? camadas.map((c) => `<span><i style="background:${CORES[c]}"></i>${t('categorias')[c]}</span>`).join('')
+    : '';
   if (!semanas.length) return;
   const largura = 960;
   const altura = 200;
@@ -406,15 +496,18 @@ function desenharTempo(semanas) {
   const y = d3.scaleLinear().domain([0, d3.max(semanas, (s) => s.total) || 1]).nice()
     .range([altura - margem.baixo, margem.topo]);
 
-  svg.append('g').selectAll('rect').data(semanas).join('rect')
+  const detalhe = (s) => (categoria === 'todas'
+    ? '\n' + camadas.map((c) => `${t('categorias')[c]}: ${s[c]}`).join('\n') : '');
+  svg.append('g').selectAll('g').data(d3.stack().keys(camadas)(semanas)).join('g')
+    .selectAll('rect').data((camada) => camada.map((p) => Object.assign(p, { chave: camada.key }))).join('rect')
     .attr('class', 'barra')
-    .attr('x', (s) => x(s.semana))
-    .attr('y', (s) => y(s.total))
+    .style('fill', (p) => CORES[p.chave])
+    .attr('x', (p) => x(p.data.semana))
+    .attr('y', (p) => y(p[1]))
     .attr('width', x.bandwidth())
-    .attr('height', (s) => y(0) - y(s.total))
-    .attr('rx', 3)
+    .attr('height', (p) => y(p[0]) - y(p[1]))
     .append('title')
-    .text((s) => t('dica_semana')(s.total, formatarData(s.semana)));
+    .text((p) => t('dica_semana')(p.data.total, formatarData(p.data.semana)) + detalhe(p.data));
 
   const passo = Math.ceil(semanas.length / 10);
   svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${altura - margem.baixo})`)
@@ -440,6 +533,8 @@ function desenharLista(estado, visiveis) {
   if (estado.filtros.pais) {
     const inc = estado.dados.incidentes.find((i) => i.pais === estado.filtros.pais);
     titulo.textContent = t('titulo_pais')(inc ? inc.pais_nome : estado.filtros.pais, visiveis.length);
+  } else if (estado.filtros.categoria !== 'todas') {
+    titulo.textContent = `${t('vistas')[estado.filtros.categoria][0]} (${visiveis.length})`;
   } else {
     titulo.textContent = t('incidentes_titulo');
   }
@@ -485,6 +580,6 @@ function desenharLista(estado, visiveis) {
 if (typeof document !== 'undefined') iniciar();
 if (typeof module !== 'undefined') {
   module.exports = { aplicarFiltros, contarPorPais, porSemana, agruparPorCaso, resumoTotais, nivel,
-    inicioDaSemana, chaveNumerica, detectarIdioma, TEXTOS,
+    inicioDaSemana, chaveNumerica, detectarIdioma, categoriaDe, categoriaDoEndereco, CATEGORIAS, TEXTOS,
     definirIdioma: (i) => { idioma = i; }, idiomaAtual: () => idioma };
 }

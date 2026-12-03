@@ -119,7 +119,28 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   await espera(400);
   ok(montado.doc.documentElement.lang === 'pt-BR', 'navegador em português abre o site em português');
 
-  console.log('6. Dados vazios não quebram a página');
+  console.log('6. Categorias de visualização');
+  montado = montar(original, 'pt-BR');
+  await espera(400);
+  doc = montado.doc;
+  const vistas = [...doc.querySelectorAll('#vistas .vista')];
+  ok(vistas.length === 3 && vistas[0].classList.contains('ativa'), 'três abas, "todos" ativa');
+  ok(doc.querySelectorAll('#legenda-tempo span').length === 3, 'legenda das camadas na linha do tempo');
+  const totalAgentes = original.incidentes.filter((i) => i.papel.startsWith('agente_')).length;
+  clique(montado.dom, vistas[1]);
+  await espera(150);
+  ok(doc.querySelectorAll('.incidente').length === totalAgentes,
+     `aba de agentes mostra só agentes (${doc.querySelectorAll('.incidente').length} de ${totalAgentes})`);
+  ok(doc.querySelectorAll('#filtro-papel .chip').length === 2, 'só os papéis de agente no filtro');
+  ok(montado.dom.window.location.hash === '#agentes', 'endereço muda para #agentes');
+  clique(montado.dom, doc.querySelectorAll('#vistas .vista')[2]);
+  await espera(150);
+  const totalHackers = original.incidentes.filter((i) => i.papel === 'ia_como_ferramenta').length;
+  ok(doc.querySelectorAll('.incidente').length === totalHackers, `aba de hackers (${totalHackers})`);
+  ok(doc.getElementById('filtro-papel').parentElement.hidden, 'filtro de papel some com um papel só');
+  ok(!montado.erros.length, `sem erro no console (${montado.erros.join(' | ') || 'nenhum'})`);
+
+  console.log('7. Dados vazios não quebram a página');
   montado = montar({ gerado_em: original.gerado_em, totais: { noticias: 0 }, incidentes: [], repercussoes: [] });
   await espera(400);
   ok(!montado.erros.length, 'sem erro no console');

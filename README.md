@@ -8,6 +8,16 @@ reunidas num incidente, e os desdobramentos (relatórios, projetos de lei, proce
 mesmo **caso**. Cada incidente traz a gravidade relatada, o grau de confirmação, a empresa de IA
 envolvida, o país da organização atingida e todas as fontes.
 
+O site tem duas categorias de visualização, em abas no topo (e com link direto):
+
+- **Ataques de agentes de IA** (`#agentes`) — o próprio agente invadiu, vazou dados ou agiu além do
+  permitido, em uso real ou em teste (papéis `agente_em_producao` e `agente_em_teste`).
+- **Hackers que usaram IA** (`#hackers`) — pessoas ou grupos usaram IA como ferramenta de ataque
+  (papel `ia_como_ferramenta`).
+
+Ataques contra sistemas de IA aparecem na aba **Todos os incidentes**, onde a linha do tempo empilha as
+categorias.
+
 ## Como funciona
 
 1. **Coleta** — feeds de veículos e órgãos de segurança, mais buscas no Google Notícias em inglês e em
