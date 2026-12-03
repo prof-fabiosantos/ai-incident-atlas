@@ -15,7 +15,6 @@ Uso pela linha de comando (com a variável TYPESAFE_API_KEY definida):
 import csv
 import hashlib
 import html
-import math
 import os
 import re
 import shutil
@@ -23,7 +22,6 @@ import sqlite3
 import sys
 import time
 import unicodedata
-from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
@@ -77,8 +75,6 @@ JANELA_DIAS = 30          # só compara notícias publicadas com até 30 dias de
 JANELA_RECENTE = 7        # sem palavras em comum, compara com o que saiu nos últimos 7 dias
 MAX_RECENTES = 3          # e com no máximo 3 incidentes recentes
 MAX_CANDIDATOS = 6        # no máximo 6 comparações com o Jev por notícia nova
-LIMIAR_CANDIDATO = 4.0    # soma dos pesos das palavras em comum (uma palavra rara já basta)
-BONUS_EMPRESA = 3.0       # mesma empresa de IA conta como uma palavra pouco comum
 CHAMADAS_SIMULTANEAS = 4
 
 PAPEIS = {
@@ -219,12 +215,6 @@ def palavras(texto):
         elif len(p) >= 4 and p not in PALAVRAS_VAZIAS:
             achadas.add(p)
     return achadas
-
-
-def palavras_da_noticia(n):
-    """Palavras do título e do resumo, sem as do nome do veículo. O Google Notícias repete
-    "BleepingComputer" ou "The Record" no resumo, e isso juntava notícias só por serem do mesmo veículo."""
-    return palavras(f"{n['titulo']} {n.get('resumo') or ''}") - palavras(n.get('fonte') or '')
 
 
 def limpar_html(texto, limite=600):
@@ -378,29 +368,10 @@ def data_de(texto):
         return None
 
 
-_RARIDADE = {'total': None, 'frequencia': None}
-
-
-def raridade(con):
-    """Peso de cada palavra pela raridade no acervo (IDF). Nomes como "Perplexity" ou "College Board"
-    aparecem em poucas notícias e pesam muito; "hackers" ou "breach" aparecem em centenas e quase
-    não pesam. Sem isso, notícias com vocabulário genérico parecido tomavam as vagas de comparação
-    das notícias do mesmo ataque. Recalcula só quando o acervo muda de tamanho."""
-    total = con.execute('SELECT COUNT(*) FROM noticias').fetchone()[0]
-    if _RARIDADE['total'] != total:
-        frequencia = Counter()
-        for titulo, resumo, fonte in con.execute('SELECT titulo, resumo, fonte FROM noticias'):
-            frequencia.update(palavras_da_noticia({'titulo': titulo, 'resumo': resumo, 'fonte': fonte}))
-        _RARIDADE.update(total=total, frequencia=frequencia)
-    total, frequencia = _RARIDADE['total'], _RARIDADE['frequencia']
-    return lambda p: math.log((total + 1) / (frequencia.get(p, 0) + 1))
-
-
 def candidatos(con, n):
-    """Filtro barato no código: janela de datas, palavras raras em comum e mesma empresa."""
+    """Filtro barato no código: janela de datas, palavras em comum e mesma empresa."""
     d = data_de(n['publicada_em'])
-    alvo = palavras_da_noticia(n)
-    peso = raridade(con)
+    alvo = palavras(n['titulo'] + ' ' + n['resumo'])
     colunas = ['id', 'titulo', 'resumo', 'fonte', 'publicada_em', 'empresa', 'incidente_id', 'caso_id']
     melhores, todos = {}, []
     for linha in con.execute(f'SELECT {",".join(colunas)} FROM noticias WHERE caso_id IS NOT NULL'):
@@ -409,24 +380,16 @@ def candidatos(con, n):
         d2 = data_de(outro['publicada_em'])
         if d and d2 and abs((d - d2).days) > JANELA_DIAS:
             continue
-        comuns = alvo & palavras_da_noticia(outro)
-        pesos = [peso(c) * (2 if c.isdigit() else 1) for c in comuns]   # número vale por dois
-        pontos, rara = sum(pesos), max(pesos, default=0)
+        comuns = alvo & palavras(outro['titulo'] + ' ' + outro['resumo'])
+        pontos = sum(2 if c.isdigit() else 1 for c in comuns)   # número vale por dois
         if n['empresa'] == outro['empresa'] and n['empresa'] not in ('outra', 'nao_informado', 'varias'):
-            pontos += BONUS_EMPRESA
+            pontos += 2
         chave = outro['incidente_id'] or f"caso{outro['caso_id']}"
-        if pontos >= LIMIAR_CANDIDATO:
-            antes = melhores.get(chave, (0, 0, None))
-            melhores[chave] = (max(pontos, antes[0]), max(rara, antes[1]),
-                               outro if pontos > antes[0] else antes[2])
+        if pontos >= 2 and pontos > melhores.get(chave, (0, None))[0]:
+            melhores[chave] = (pontos, outro)
     if melhores:
-        # Metade das vagas vai para quem divide a palavra mais rara, quase sempre um nome próprio
-        # ("Perplexity", "College Board"), que três palavras de assunto parecido ("steal", "cloud",
-        # "credentials") somadas superariam. A outra metade, para a maior soma.
-        valores = list(melhores.values())
-        por_rara = sorted(valores, key=lambda x: (-x[1], -x[0]))[:MAX_CANDIDATOS // 2]
-        por_soma = [v for v in sorted(valores, key=lambda x: -x[0]) if v not in por_rara]
-        return [o for _, _, o in (por_rara + por_soma)[:MAX_CANDIDATOS]]
+        ordem = sorted(melhores.values(), key=lambda x: -x[0])[:MAX_CANDIDATOS]
+        return [o for _, o in ordem]
 
     # Sem palavras em comum não quer dizer assunto diferente: pode ser só outro idioma.
     # Nesse caso compara com os incidentes mais recentes da janela curta.
