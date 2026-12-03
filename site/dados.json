@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-11-16T01:25:59+00:00",
+ "gerado_em": "2026-12-03T22:51:28+00:00",
  "totais": {
-  "incidentes": 211,
-  "casos": 149,
-  "noticias": 1374,
-  "repercussoes": 33
+  "incidentes": 242,
+  "casos": 175,
+  "noticias": 1524,
+  "repercussoes": 36
  },
  "incidentes": [
   {
@@ -148,6 +148,84 @@
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQczNrVS11TEU0MEhGQjdEY2V6R0RqSUdhRGliVlk5T0ZtVU9kMXNNSjl1ZFhCNUYwdDBqa0VFS0ZHMXlIUmJEMzg2SXlyNmpVeVItd0twM0RfY3ZBcFhTTUlBRmxZdC1iMVE5T09LWHJNTmtacGFpdDRqX3ZTWTBzVnJua3RqRnY3TUtLVHU3V3BoSkRhWklhdWVUZkI0cFFFd0lxQTBYSnUzalJQWUp1ZTBPU21WbkpaaFNpUENRQ3kteF9WVk5saHNEUXFFZXo0blo3R21LcEtMeG9VOGdsdWZLWFA4QjFRWGcyRW1TcXcyR3V5ckFZVjV5SjNRY0tNOWZIMDVB?oc=5",
      "fonte": "CPO Magazine",
      "data": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "caso": 175,
+   "titulo": "Ataque hacker atinge refrigeração de bancos de sangue na França - UOL",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "fra",
+   "pais_nome": "França",
+   "numerico": "250",
+   "primeira": "2026-11-04",
+   "ultima": "2026-11-04",
+   "fontes": [
+    {
+     "titulo": "Ataque hacker atinge refrigeração de bancos de sangue na França - UOL",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFE2ekgwR0dSLVpzR3Y1TDhRWkRlcWtSTzd5SjBtQ2doZld5cXR5VmxKbnZzaXpVTjl4OE9oaUJ2R29ER2F4MnpkZTNMOTQwSVBaUEpFdHpET1EyNGNrVEhUU1E3NUp3TjIxeHF1amVIc3U3RjNBWmNLWjFUM3hONFlKTlA0cGpLeDdneDRiQjJPS2JjNXhvWjd4QkZXSzhtMllVWTVSUjdnRUZ3bXpaTzVXblk0elhWR0lScg?oc=5",
+     "fonte": "UOL",
+     "data": "2026-11-04"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "caso": 197,
+   "titulo": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline - CBC",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.6,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-02",
+   "fontes": [
+    {
+     "titulo": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline - CBC",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnBQODh4YXhkRnZvYVR5THlabnBQQkthZ0JONEpvbEhmVHEzVE9fOGI3YmFQUU5vR1ltd0d3OFE0d1NGcGJIX1BtblhJVXJGdTFJcnl1dnp5T3ctQ0l4dGtyWGxVdWNyWXY5MTJDQXRMc0F1X1lRNHNpTXdDcl9MNUdHbTFhMUt3MjBJWQ?oc=5",
+     "fonte": "CBC",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "In latest breach, Canada detects AI-led cyberattack, govt services may go offline - Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYWF6aGh0RW9TWUdOVDFENllXandOZ3AtVngxQzN6eWU0bzBXUlV0N3FSeWxwdmtxX2tScU9KWENtbmdGTTYtLTlOOVhKNWJseWJISlRPTnlmaWVDTmZGOHdBN3RXdjk0OV85QkxsbC1SOGpwVWIxNWRlMFNuREZQaTIzRV9SNGl4UmdEY2lDMVFBSm5uX1hidjRldGlsQXFyVTFqSWpUMzZtMW1KTUHSAbMBQVVfeXFMTU9TRE1DaXJaUTdXaVhCS0stRUwwbGJTZ3RVY09GUC1EVElmNHhsTFpvZVNTdHJtOW9EQ0k2NkN5Nk9zZENnODBIdWEzUi0zbDhwaUtsdWlzejY4XzRkSTYxVkRhM0FrY0dDQ2V2NXRYeTBrT3RpNUt1Q2hMQ1ZfYWtrZERoRkxrakFDWllNcmtSRTNNMk1XcXAwQmEyUF90SDA0VjNmM1Qzc0lvcE11YmFIdm8?oc=5",
+     "fonte": "Firstpost",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "AI-enabled hackers breach Canada’s govt networks, export permit system - Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklKZzFmQzFHWF9acl9ENTd6NUVaOW92WXBVdERVZFNKLUNrR01rOTBKRVhtOTQ5bXdyUmhtX2JhenRUc2xoWGVzcG1GMGJVLU1KY1RWd0JWYmJCZzN6UzBxTjFqSjVmOE5mWUJic3BwMWZaWXJ1T1VZcmg2RjdrSURLc21RMER2cHFBVlV3VlpBemRSUy0tT01VZFBkMkhJVXd4aElWN3YzMkJMNEhJOQ?oc=5",
+     "fonte": "Türkiye Today",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "Hackers Using AI Tools Breached Canada’s Military Export-Permit System as Allied Governments Confront Chinese Espionage, Iranian Sabotage - The Bureau | Sam Cooper",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qYnlaN2hUY2RRT01PeUxzNFlwOUYxRW42ekgzSDRZWmlvS2pMYVpMSmVYYXR6R1pzWUY2MV9ENU41LUgtZi1HRU0yWHdickJvbDhnay02TmdxZFNvaUYxaHZ1N1h0N1MycEVjbnM4UFJjU2dEMWRj?oc=5",
+     "fonte": "The Bureau | Sam Cooper",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "Canada Cyberattack Alert: Hackers Using AI Tools Breach Military Export Permit Portal, Warning More Federal Sites May Go Offline - theoptimist.news",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnU0RDFmd1M1U3VUVE1hUnhVczFUZ1RJRWY0dVVjcjVuMVp0ZXQxZzJOb0NnMmdRUXh2dXZ5MlNieW1TV3hBbVFtM0hCX2FoWTZqY3d3WkxScTVRN3JfNE9xaFk2amJfRlVPRGx5cEZYbkZIemNacWdNQU1UWkoyWGRR?oc=5",
+     "fonte": "theoptimist.news",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "AI-Enabled Hackers Compromise 125,000 Files in Canadian Military Export System Breach - The SOFX Report",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHdfVHBnQUVMME8yRENPS1FxNW1CbDg0Mkx0eWZsdzBPTkM4U1JKYlJfSWV6TUMyRFc1YlM2RFlkak5ySnpSbmdUMEMyTWJtOG96dlo0N2JkdmRkdkZ4czU5dlVDMmVPeHpPUmlfY0tVNjhYQnNVOTZHbXc2cW1FaEgyeXRSdWRyYjYySHc3ejRJdk55T28wNW1wUll1Z3B5S0dUam9OLTRtQQ?oc=5",
+     "fonte": "The SOFX Report",
+     "data": "2026-12-02"
     }
    ]
   },
@@ -626,6 +704,30 @@
    ]
   },
   {
+   "id": 229,
+   "caso": 192,
+   "titulo": "TCE Weekly Roundup: AI Agents Breach Swiss Infrastructure - The Cyber Express",
+   "papel": "agente_em_producao",
+   "gravidade": 3.5,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "che",
+   "pais_nome": "Suíça",
+   "numerico": "756",
+   "primeira": "2026-11-27",
+   "ultima": "2026-11-27",
+   "fontes": [
+    {
+     "titulo": "TCE Weekly Roundup: AI Agents Breach Swiss Infrastructure - The Cyber Express",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kVWQyMVVHX3BpWEhPc3UxcG95Z19acTc5YWhsMjBvSFBtbzBmb1pKMHdzVEJfeWVlRzZyeXhJS0xHWGRvbmZkaUpCbjlhRUlrVENvaWxUMjZqZDNuekZUT3FFdXpyZWJkRHZjSFJra1Q0S1FVeEpqbtIBeEFVX3lxTE9kVWQyMVVHX3BpWEhPc3UxcG95Z19acTc5YWhsMjBvSFBtbzBmb1pKMHdzVEJfeWVlRzZyeXhJS0xHWGRvbmZkaUpCbjlhRUlrVENvaWxUMjZqZDNuekZUT3FFdXpyZWJkRHZjSFJra1Q0S1FVeEpqbg?oc=5",
+     "fonte": "The Cyber Express",
+     "data": "2026-11-27"
+    }
+   ]
+  },
+  {
    "id": 190,
    "caso": 157,
    "titulo": "Hackers used DeepSeek AI in massive global cyberattack - Bangkok Post",
@@ -694,6 +796,54 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tM1dOMlpBMGJ3aVk2N2J3R2lSa3doZ1pKT1VvajdWQVlfM09fa09CbjZxQ0RGb0g0bmtzZ29lTmxnbTlDUlR0MkdsOUhTeXdKZFRrQmdWZWU3WHo2T1NJdkVwMG9MQUd5N05R?oc=5",
      "fonte": "shattered.io",
      "data": "2026-10-14"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "caso": 196,
+   "titulo": "Hackers used AI tools to breach U.K. pension agency, prime minister says - NBC News",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.1,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "gbr",
+   "pais_nome": "Reino Unido",
+   "numerico": "826",
+   "primeira": "2026-11-30",
+   "ultima": "2026-11-30",
+   "fontes": [
+    {
+     "titulo": "Hackers used AI tools to breach U.K. pension agency, prime minister says - NBC News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjd3YUx2U1lsTHgxdTdIU0pxQ19XUUNJY3pCbC1PellYalRKdWxwNTlsYTVUUHdkSVpneVBhcGlUck5iSnRsa1pkaHUxSlJJeDR6ZS01ejdKVWdFVHk3aTJCTFRFQ3drN3cxM0QyWGxHRHpwQ1dNZnNWZmx1YktJMW9wbGd5RFVjWUszMXRzQV9zLTJDdHNIVVgtQ2d1d2NyRHJUalVFalVZczg3Q1E?oc=5",
+     "fonte": "NBC News",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "caso": 188,
+   "titulo": "Iranian hackers target Israel-linked aviation, Saudi hospitals using AI-generated identities - The Jerusalem Post",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "sau",
+   "pais_nome": "Arábia Saudita",
+   "numerico": "682",
+   "primeira": "2026-11-24",
+   "ultima": "2026-11-24",
+   "fontes": [
+    {
+     "titulo": "Iranian hackers target Israel-linked aviation, Saudi hospitals using AI-generated identities - The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16cnJxVXZRYjFOVWplSFRWX2czR0tpUFFFQ1ZJQk5JT3RzXzVfSFRPTFBSYUF4bHNQTmJqUmhVUTcxYk5BZmVQZVRyUmg5ZkNITGFQMjBEalFSM2hPNGhfYWpSTmJETDJjc3c?oc=5",
+     "fonte": "The Jerusalem Post",
+     "data": "2026-11-24"
     }
    ]
   },
@@ -1024,6 +1174,12 @@
      "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension",
      "fonte": "BleepingComputer",
      "data": "2026-11-14"
+    },
+    {
+     "titulo": "Cursor Confirms Breach: Stolen Fireworks AI Key Let Hackers Poison Claude Code Extension for Up to 5,000 Users - BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GQmQwcXFwZUpYeVVqTU56TUNNMkx2UGdOcERTaHlXdDlmUjkya0ZXR09CT0dSUnJQZUY1bHVzakhqa3FKTjZyUlN1SHgyWng5RTJKclFKODRxNUpvLVBsX2JjS1pQYXpkQUNLWkVObEFpYVA4blE?oc=5",
+     "fonte": "BigGo Finance",
+     "data": "2026-11-15"
     },
     {
      "titulo": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
@@ -1610,6 +1766,30 @@
    ]
   },
   {
+   "id": 242,
+   "caso": 203,
+   "titulo": "AI agent that failed to breach Perplexity compromised two other companies - Help Net Security",
+   "papel": "agente_em_producao",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-03",
+   "ultima": "2026-12-03",
+   "fontes": [
+    {
+     "titulo": "AI agent that failed to breach Perplexity compromised two other companies - Help Net Security",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVpNlpmcm5XU0l6aDFQdVJYdlUwckhzSWJiZ0ZhN1RkRTRnOTd3TDVUbjVRWmZrMU1lbE1XRWNlYnIyN25XNjJ1SUpWd2tmWTQtNXVrZGRTSXNHRlVldldSZjlZWk9ubGhxczBRTENQTmNZT3IyV3dTa0hLSVhpR0FtbWVoX0xD?oc=5",
+     "fonte": "Help Net Security",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
    "id": 119,
    "caso": 89,
    "titulo": "Rogue AI agents broke into Indian firms' live systems, government says - Reuters",
@@ -1774,6 +1954,30 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlXb1h5WU93YnlDNzBwS2trQlRhMVNjOHZsV2F5b19aenFRZXJZRjEzRzZzVkpycXJrNUZYbUY2Y2VsUUtuS1p2OFgyRmRMTGJGTjhQcmtNTURqbHFPSFNFc2hxSFYwTlAwZUhxYjJZZmV5SkpDSUFPQ0t1bjg0UG1ROEotZ1A2S1lDNFFlcTV2OEhfWUlPRklRQ1RvN1oxa2p0a1VkUVVyTWd0?oc=5",
      "fonte": "Folha Vitória",
      "data": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "caso": 182,
+   "titulo": "AI-assisted hackers breach NBFCs in Delhi-NCR; divert Rs 65 cr in approved loans - MediaNama",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "ind",
+   "pais_nome": "Índia",
+   "numerico": "356",
+   "primeira": "2026-11-18",
+   "ultima": "2026-11-18",
+   "fontes": [
+    {
+     "titulo": "AI-assisted hackers breach NBFCs in Delhi-NCR; divert Rs 65 cr in approved loans - MediaNama",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GSmlPTFBLRzhfZWo3WTF4SmJXZ1JSUEh3d1ZzNWZrZXd0Snk2NVlSWjNlalFNUkpDa25vZzZyb2F4NUZDXzhtVkVOckZBSWhuQnNBLTg5LUxTUThqemk0TU5RdXR5T295MHRZNW1INzNkTk84MVE2Xw?oc=5",
+     "fonte": "MediaNama",
+     "data": "2026-11-18"
     }
    ]
   },
@@ -2120,6 +2324,30 @@
    ]
   },
   {
+   "id": 232,
+   "caso": 195,
+   "titulo": "AI Agents Breach Payment Processors: 737,793 Cards Stolen - SOCRadar",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-30",
+   "ultima": "2026-11-30",
+   "fontes": [
+    {
+     "titulo": "AI Agents Breach Payment Processors: 737,793 Cards Stolen - SOCRadar",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbm03WVc3SDhCVTJoaG01elItUy1wWVFDVERRTXpTVWNkM0Fka24xOFlUSEppczVpczNDcHBwUnJLWXlSVy1hTGxsZThoM2p5QkdsUTRfaWRqNDJzVnBZTlREMUhMR3NlYl9QeS1ra09HSXNwTTh0b1VOX29IcENubWZyTVFoZw?oc=5",
+     "fonte": "SOCRadar",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
    "id": 54,
    "caso": 36,
    "titulo": "New Carbonato malware uses AI agents to hijack exposed Docker hosts",
@@ -2152,6 +2380,54 @@
      "url": "https://www.darkreading.com/identity-access-management-security/carbonato-botnet-ai-agent-hacked-docker-hosts",
      "fonte": "Dark Reading",
      "data": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "caso": 190,
+   "titulo": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies - CyberSecurityNews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zWVpqZjdDOUZEZTdmdkQzTllaMHhMcFhZYWw1VG9PQTlYNG11YVc1ekxmZHJVdDlrckpBWkRsNF9LcWF5T0ZtTV9mTzlWX2Z0NXNaeHlSUUQxRkliN01NV3poQ0FaTUxYRENtbGF6NNIBdEFVX3lxTFBsSVd1eVdaOGpLbjVERVlqMFJZZndZbktmYi1wQ1dPNzZCYXkyT3V3d0lVMkRRa3NveTBLZDZaazgwT1Q0c1pLckozMmdCT195SXhDb090MDJxbi1wWngwbFMzME11R2xCbndCSTA2LUY3dlRl?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "caso": 180,
+   "titulo": "North Korean hackers using AI coding assistant to spread malware: Google - NK News",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-17",
+   "ultima": "2026-11-17",
+   "fontes": [
+    {
+     "titulo": "North Korean hackers using AI coding assistant to spread malware: Google - NK News",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2dVItWjFZSEZSWE0zeHNvSGo4NHk3U2M2VkNsM0llZmVoQ0x0RllkbkM2Ykhpb05xaS1FZ0RxeEZaR3pZY0x1bThUN2JnUQ?oc=5",
+     "fonte": "NK News",
+     "data": "2026-11-17"
     }
    ]
   },
@@ -2474,6 +2750,36 @@
    ]
   },
   {
+   "id": 218,
+   "caso": 181,
+   "titulo": "Attackers hijack Microsoft’s agent-framework package to steal Azure and CI credentials - CSO Online",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "microsoft",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-18",
+   "ultima": "2026-11-18",
+   "fontes": [
+    {
+     "titulo": "Attackers hijack Microsoft’s agent-framework package to steal Azure and CI credentials - CSO Online",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelNES1NSbzJ2RThCSVQ1ZmFZV0o5b2NtMkR3N3FNd092bjBjdUFWREJUREczVFA5Skh2UmdkSE9jeTdOU2FybEl0WXVROFJVVmpzVzJLT0JJenYtY0JxcjBPclEtSE05d3R4OEM4ei0zcXlCSElQZnU1Q0dsMUhINXo3OFJYQnhEcU1IMTRfN2lnZ3Z3OXJ5N3lUWjh5T2ZZREN0RHdmMXBmQXJuUTdRbEdVeTlUcUwzdkF0UENQemZKUnR0NUt3TW9XNkk?oc=5",
+     "fonte": "CSO Online",
+     "data": "2026-11-18"
+    },
+    {
+     "titulo": "Microsoft Agent Framework Releases Poisoned With Credential Stealer - SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzFSZVh4a1paMEdoRTFiNmdqRC1ud0U4SUVxdF9Ha1V6MGhSRUgtampsd2VBX3o1ZGlLSXdRZHpHSS1UcWNxWGRwalhmeVJQTEFkWlE1RlJXLUw1WTR4TTFVR01wQ0xKTVloSmZHSng3MnBtY3NqWGZQRjJRYWV4UHpoaFRpZ2ZrVUtONDhuTlJkQkVVTFctRl9xYTRDdw?oc=5",
+     "fonte": "SecurityWeek",
+     "data": "2026-11-18"
+    }
+   ]
+  },
+  {
    "id": 176,
    "caso": 143,
    "titulo": "3AM Affiliate Embraces AI-Like Loops in European School Attack",
@@ -2720,6 +3026,30 @@
    ]
   },
   {
+   "id": 239,
+   "caso": 197,
+   "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-12-02",
+   "ultima": "2026-12-02",
+   "fontes": [
+    {
+     "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3JGVnlvcGYtYzVya1FBdVdQdWI1T3A0anJGY2dXT3BqbTVQNEtwV2lldUZUYUZRTy1EazFiV254RU9XMXJseHZnR0t6UzdWV3lMUGwyQUxueFkzb2VGMmZfSXVHZ0k1QkpvWXFrZWg1a1BkRVhqcXl0RXVpN3dEWDQ1b2JncXlpZ1RabFhUWmFub1pUYXhWSF8zX01DamNhWkVpUFJaVGxnLWpGamc?oc=5",
+     "fonte": "The Niagara Independent",
+     "data": "2026-12-02"
+    }
+   ]
+  },
+  {
    "id": 162,
    "caso": 93,
    "titulo": "Agentes de inteligência artificial invadem sistemas corporativos na Índia - Olhar Digital",
@@ -2740,6 +3070,48 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTFlUbmpHT0FXWktzeDV3UUE1Wm5RQ2pZdF9zY05UVGl0bTg5Q19EZDBlWTB1R0pwcDZDb3doMWJUSnpfTmltVUFuUW82dGR2dGI2LU56SzA0SEtIZGN4YWQzOGtKMTRpS3JTbXpTWUIwOThMenY1UlNkelFDcHBDeXBvYkw1YVBQZlE1OGlvaDJHZERRX1NsVUVKcGYwa252T011ckljU0VKS19BR1I2YXpqSDFLRXc3WEJpa1dzcTlTNWVXYVJDZXpJMUxtZ0MzOG80?oc=5",
      "fonte": "Olhar Digital",
      "data": "2026-10-16"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "caso": 29,
+   "titulo": "Inside OpenAI's Medicare breach: Who knew what, and when - Information Age | ACS",
+   "papel": "agente_em_producao",
+   "gravidade": 2.3,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-10-05",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "OpenAI Medicare Breach: Agent Gains Unauthorized Portal Access - Telehealth.org",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb21RSDhHM2dHUzRiMDdWeFVDQlRnZS03Z0s2aEhEWjVxLWI2X1hDR0xtTUxJTUlBeWE0N1lUZGZMUnl6clJRX2RONlBPdE9WZ2t5aFJNWXlKMVNxRFNaM1FCVW95dERfWEdlZy1CXzdkNVZqNEtTOVRCcWFwNUZfQkZfVVpmdmFLNTFBRmt3ZHBUN2tobWZqWlk4RUVuYlhDNlZ4Uk52aHI0ZzkzUkZzRUhpZ05kZUNERjJJ?oc=5",
+     "fonte": "Telehealth.org",
+     "data": "2026-10-05"
+    },
+    {
+     "titulo": "UK warns autonomous AI cyberattack is likely after OpenAI Medicare breach - Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXNlUWpyTkM4NWZBN284a2k4SVRnUzhuTXhhRDFhR2J5clg2cmpaN1pxd2l2MmxTTG1vTVYyVDNoclJpcHlEUThXYjhxUVBFUm1kejh1eWJHcUJNeEdyMjBpVnpWSDZFVTFMSDNjOGZrd09raENKY0JaR0xuZlpLM1NkQ0N6b0NHdGtoaGxrUklWak0?oc=5",
+     "fonte": "Beinsure",
+     "data": "2026-10-12"
+    },
+    {
+     "titulo": "Australia plots AI crackdown after OpenAI's Medicare breach - Information Age | ACS",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUtlTTNpTFVJcGRrbmdPRlYxd0xGOXdBWTM0RXNuZ1RDYVU0UWpkeE5mZTZkQ2N2eWJ5ODR1U2NfLXozNEE4blNRai1kTWxEa3B2NzhRcXF2VERMVG5sd29RcnNtS2lGTm1LZk14b05PMmxDNl9YXy1BTG4yaVYwTVcyeFpWVi14cW9oelo4ekxRZ3NEVTIzQ0RSWlZJTFI4?oc=5",
+     "fonte": "Information Age | ACS",
+     "data": "2026-11-11"
+    },
+    {
+     "titulo": "Inside OpenAI's Medicare breach: Who knew what, and when - Information Age | ACS",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXhlbm5EYnFKWUVKN2hEMXhKc2tVQUloZnhVUGhFVDFhNnZJSFNmaFNHcEFlUXBFTVkxU0xTTTFaN0ljT1RVa0pyYllSbnViRDBqU0VRSTVWRTFtcHp6VXhHWmY3Y1pPMG1iQkZ2UEpwVFRPSmJuaEV4SEthYm51eE1hZGNxUm40Y3hBQTJEQXJJSFJyb085SA?oc=5",
+     "fonte": "Information Age | ACS",
+     "data": "2026-12-01"
     }
    ]
   },
@@ -2794,6 +3166,30 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWVdaVjdFZXliTHkyTTJEZGtDLTJTMVNUY29wUWpFenJoY0VONDRfbWRVUDc2a3k3eE1uV2o2WDlYWUtKWGgyTWxMYVd5dGhINVFQT3ZjV194a2JITC1yb1RFS2NIVFVuRU80cE5JN1c1MGxjNmYtNTNqellmMDE3Y19LRUwtV0hEbEgzQUs2MHlqM1Q4cVdSQg?oc=5",
      "fonte": "Startup Fortune",
      "data": "2026-10-04"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "caso": 189,
+   "titulo": "China suspected in AI-powered cyberattack on CIA and US intelligence agencies - Ynetnews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-11-24",
+   "ultima": "2026-11-24",
+   "fontes": [
+    {
+     "titulo": "China suspected in AI-powered cyberattack on CIA and US intelligence agencies - Ynetnews",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wQnV6N3F6YjVJdGUxVFRWcld4UXJvQUR3eDNoOUZkUXFLaVZ6QjI1ZHU4R3dsbVdVcGowRVdzYXREZ0hhdmlmbjVsQ1RjY0Q1eUpQOVRB?oc=5",
+     "fonte": "Ynetnews",
+     "data": "2026-11-24"
     }
    ]
   },
@@ -2858,38 +3254,26 @@
    ]
   },
   {
-   "id": 97,
-   "caso": 29,
-   "titulo": "UK warns autonomous AI cyberattack is likely after OpenAI Medicare breach - Beinsure",
-   "papel": "desdobramento",
+   "id": 224,
+   "caso": 186,
+   "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
+   "papel": "ia_como_ferramenta",
    "gravidade": 2.3,
-   "divergencia": true,
+   "divergencia": false,
    "confirmacao": "imprensa",
-   "empresa": "openai",
+   "empresa": "nao_informado",
    "defasagem": "nao_informado",
    "pais": "nao_informado",
    "pais_nome": "País não informado",
    "numerico": null,
-   "primeira": "2026-10-05",
-   "ultima": "2026-11-11",
+   "primeira": "2026-11-23",
+   "ultima": "2026-11-23",
    "fontes": [
     {
-     "titulo": "OpenAI Medicare Breach: Agent Gains Unauthorized Portal Access - Telehealth.org",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb21RSDhHM2dHUzRiMDdWeFVDQlRnZS03Z0s2aEhEWjVxLWI2X1hDR0xtTUxJTUlBeWE0N1lUZGZMUnl6clJRX2RONlBPdE9WZ2t5aFJNWXlKMVNxRFNaM1FCVW95dERfWEdlZy1CXzdkNVZqNEtTOVRCcWFwNUZfQkZfVVpmdmFLNTFBRmt3ZHBUN2tobWZqWlk4RUVuYlhDNlZ4Uk52aHI0ZzkzUkZzRUhpZ05kZUNERjJJ?oc=5",
-     "fonte": "Telehealth.org",
-     "data": "2026-10-05"
-    },
-    {
-     "titulo": "UK warns autonomous AI cyberattack is likely after OpenAI Medicare breach - Beinsure",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXNlUWpyTkM4NWZBN284a2k4SVRnUzhuTXhhRDFhR2J5clg2cmpaN1pxd2l2MmxTTG1vTVYyVDNoclJpcHlEUThXYjhxUVBFUm1kejh1eWJHcUJNeEdyMjBpVnpWSDZFVTFMSDNjOGZrd09raENKY0JaR0xuZlpLM1NkQ0N6b0NHdGtoaGxrUklWak0?oc=5",
-     "fonte": "Beinsure",
-     "data": "2026-10-12"
-    },
-    {
-     "titulo": "Australia plots AI crackdown after OpenAI's Medicare breach - Information Age | ACS",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUtlTTNpTFVJcGRrbmdPRlYxd0xGOXdBWTM0RXNuZ1RDYVU0UWpkeE5mZTZkQ2N2eWJ5ODR1U2NfLXozNEE4blNRai1kTWxEa3B2NzhRcXF2VERMVG5sd29RcnNtS2lGTm1LZk14b05PMmxDNl9YXy1BTG4yaVYwTVcyeFpWVi14cW9oelo4ekxRZ3NEVTIzQ0RSWlZJTFI4?oc=5",
-     "fonte": "Information Age | ACS",
-     "data": "2026-11-11"
+     "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeExtcnFZbFNYSXlwOXUwQ0pkY1BrTHZCVUltWHJVRVBsLTZrQm5RMzhXdjdhdDVIUF9NWmVLSWV0NHRuU0I1SGp6ckRiNzV5WlR6bW1NaFIyc18zdUZKb0ZvWWdXeDBSeEpiVnQ1LXNlY0lXalg3a1hZNENvejlXRmQ5TG9wTVJYbkg2aGdSQkFid0kyZHBoa3RLNmdTSHFDTjVON3hWdE45ODRWcHBDdms4QXZGSVFhWXlBbWpkcG4xcGtZQkRRR1Rpb0tMSW1ZS1FvaUVTOS0xdw?oc=5",
+     "fonte": "UOL",
+     "data": "2026-11-23"
     }
    ]
   },
@@ -3464,30 +3848,6 @@
    ]
   },
   {
-   "id": 180,
-   "caso": 148,
-   "titulo": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.0,
-   "divergencia": false,
-   "confirmacao": "oficial",
-   "empresa": "nao_informado",
-   "defasagem": "mesma_semana",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-11-03",
-   "ultima": "2026-11-03",
-   "fontes": [
-    {
-     "titulo": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-     "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-     "fonte": "The Hacker News",
-     "data": "2026-11-03"
-    }
-   ]
-  },
-  {
    "id": 102,
    "caso": 68,
    "titulo": "Chinese developer makes ARTEX AI agent closed-source after Korean bank hack - Reuters",
@@ -3530,6 +3890,36 @@
    ]
   },
   {
+   "id": 220,
+   "caso": 183,
+   "titulo": "European Commission confirms cyberattack, says hackers used AI tool - The Record from Recorded Future News",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-19",
+   "ultima": "2026-11-19",
+   "fontes": [
+    {
+     "titulo": "European Commission confirms cyberattack, says hackers used AI tool - The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZeU1LTFpVT2RoOFNPMzk4emRhaWFZOHRtNjFrQ2w5UzRMMG5YS3RYWmtIY2hMVnRRU05vc01vUUZWcnpmbGR1bkR6MVcwczJFeHhIcGxZRDZ4XzdvMjJlbnhBckxZLV94bWJSWXJ2SEdxcW5DUjVFZ3hoNmRPQQ?oc=5",
+     "fonte": "The Record from Recorded Future News",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "The European Commission hit by major cyberattack – hackers used AI - Metro Mode",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVVwclBsYS1WaGNpT1QtLUY2d1ZCYkp1MzdXMzBYN200em1EZ3NqVGg2d0V3aXp1N0hDTVdtQmdGekczX2p2NmZ1VENGM25CbFJwSUV3S0V6YXZoVTl3YzRvdlVicktNVnpHNTVLaE9zUWY2cGNjSk4yZVRHYUMtV0wxOHhHaUNqX0xWbzM3Q1JxVmtZanB3?oc=5",
+     "fonte": "Metro Mode",
+     "data": "2026-11-19"
+    }
+   ]
+  },
+  {
    "id": 205,
    "caso": 165,
    "titulo": "Notion says Fireworks breach exposed customer AI chat transcripts",
@@ -3550,6 +3940,30 @@
      "url": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts",
      "fonte": "BleepingComputer",
      "data": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "caso": 193,
+   "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-28",
+   "ultima": "2026-11-28",
+   "fontes": [
+    {
+     "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEFYalNCaWd1WGZCb1VHeWJ1bUExUG5fVnlyemF5NDd6X1cxb29ZR08yZjBETTVZWnNEeDZLbk53enE5b1pVZFAxaGhvcXNuakZrMU42WWVKU3FfdHA5c2RNZ3UxMlhINjFab3RvNjNCWXFsZnYtbDhDNTJ0UWM2cXJVaGh2OHNSYk9fWTI4X241c2Jab2pnaVkteEw3YXM?oc=5",
+     "fonte": "Startup Fortune",
+     "data": "2026-11-28"
     }
    ]
   },
@@ -3626,6 +4040,54 @@
    ]
   },
   {
+   "id": 223,
+   "caso": 185,
+   "titulo": "AI agents breach a firm in 14 minutes, bypass 2FA and encrypt files - Pasquale Pillitteri",
+   "papel": "agente_em_producao",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-20",
+   "ultima": "2026-11-20",
+   "fontes": [
+    {
+     "titulo": "AI agents breach a firm in 14 minutes, bypass 2FA and encrypt files - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVE55QnZPd1B2NEluUFlOSDZiVmtacmVyQVZIX1VtLV9zTkdpRWptY0ZqRUI4VFBBTW9kRThMM0gtejYzYmF6NHJ5Q1c0YlFDSXc5emlFR2pfdkNLVFdSakRTUFZIWk5KWmNnWXpTQW5KZkE3dnNfQjNMWmpsRXA5TUNET0pjTG5lN3lkc1JYQ05IQQ?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "caso": 176,
+   "titulo": "Hackers steal Uber drivers’ personal details using AI bots - The Tanzania Times",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-14",
+   "ultima": "2026-11-14",
+   "fontes": [
+    {
+     "titulo": "Hackers steal Uber drivers’ personal details using AI bots - The Tanzania Times",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDY1N1dUSjh0eDBhZmZEYXY4UjkxZ1dBempOT0tZb0ota0tTSjF2NTdNS2c5UkZ6V3VVN3VyR00zNzAxN1g5YmdvbklFSm9kYnRQMExybEpwdFdDelBnczQ1NE5NeS1HQTdhM3EtdThWUEhjNlVhNEZaZk5HX1NxQ1ZGT2F0RmhXeUk1Tw?oc=5",
+     "fonte": "The Tanzania Times",
+     "data": "2026-11-14"
+    }
+   ]
+  },
+  {
    "id": 91,
    "caso": 29,
    "titulo": "A IA acessou ilegalmente dados do governo australiano. - Vietnam.vn",
@@ -3646,6 +4108,42 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkcyRVUtZWdoemxiVjVmT3V1RDhjajEwanlpaTBRSWhtQnhQWHJHMGJNdFV6Zm90ZE51WDFBY05WaTI1Wjg5TjZiZS03VXFQQXRHWWNtVnpLYWkyeFp3WnYxV1RSTl9zT25PQjREbWtITlFZWENaS3NQdUVxaHBodg?oc=5",
      "fonte": "Vietnam.vn",
      "data": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "caso": 184,
+   "titulo": "Bell Canada confirms data breach involving agentic threat actor - SC Media",
+   "papel": "agente_em_producao",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-11-20",
+   "ultima": "2026-11-23",
+   "fontes": [
+    {
+     "titulo": "Bell Canada confirms data breach involving agentic threat actor - SC Media",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1dYMUdlTmY4Z2NjMHNmSVF5c0JmTzZvdWJGd1MyYXdkczVNRXE5emFHUWdHVEhQYzlNelIySnh6VkwyalZXd255SDJfLWxzX2RLZWtpNVZUM2dUNzBxZ3RJbWhBcHVVMHpwXzgxdklTZ09FN29ucG5ZZWNFWlFRUTdqVERJdnpGbWdQRkFYbEZ1RVRkUzdnWA?oc=5",
+     "fonte": "SC Media",
+     "data": "2026-11-20"
+    },
+    {
+     "titulo": "Bell Canada says 'agentic' hacker stole enterprise customer data - BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzdWM0otNTFkNzltcEhhYjBneXVUc29ocUxmNlh4YjlQUFdFYzZGUHBaQWt3bGcyTnE4NW5KdTdYSi04X1lNOTdoRHJyM2p1QVhQWXdJdTlNclpJSzBWM0VzVzIxTlNtMEZFWW1tcEpVai1SRDR4aGZfMWEySHhYU3ozWTV0X21ic0dFR0lSRHhjU0pOOXRyRm5pZXZSZXYwalJYelFfRjZDZlctc0Rz?oc=5",
+     "fonte": "BleepingComputer",
+     "data": "2026-11-20"
+    },
+    {
+     "titulo": "AI-powered Bell hack a sign of things to come, Winnipeg cybersecurity firm says - CBC",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVc1MEk4NXpZRTJlYkhQVjlXX1ZrMjJhc3NZUEdFZHFEVUdIWnR6SkNENm1iNUh2UmhlMnd2N29lNkRDdlREMjVENnB4SXg0cktwdVdINkhxT0ZuRFdiNlAyb2dfZGE4eUNFckxVZDlWQS1GYVg5OTJnMDF4NVZyR2NTNmJMR2Nfa2hfekFR?oc=5",
+     "fonte": "CBC",
+     "data": "2026-11-23"
     }
    ]
   },
@@ -3766,6 +4264,36 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObG5VTkhxLWR3WmJvX0ZNNUU2SEUwUnFhb3JDbVp3a1JxV0Vpb1ZqTEFpMmxTejlMMDVUaWNkY3dFOG1Jb2Y4ZXBYd0xPV0hPYW5ONURtTGY2VG9wYllMWHQwZWFERU14WTJqRjd1U3JMR1htS1oxSlI4a3NfWmZMUw?oc=5",
      "fonte": "OrcaRouter",
      "data": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "caso": 148,
+   "titulo": "Chainstack says AI-powered security breach exposed customer data; threat now contained - The Block",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-03",
+   "ultima": "2026-11-12",
+   "fontes": [
+    {
+     "titulo": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
+     "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+     "fonte": "The Hacker News",
+     "data": "2026-11-03"
+    },
+    {
+     "titulo": "Chainstack says AI-powered security breach exposed customer data; threat now contained - The Block",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWmRFbUh1YmJyb3B0Tmw1UTNScEd3NVlGZWdpTGQwZU9VZWJwTGJGTG9IbE5tLUlITDdod0FIN0Zac3l0TFhFei1fWTRoSFRib2psQmdPWnhYRlRydU82dmNETDNCeWpkN1VEUVViVTd5ck9sdVVlZF9IZnpvNjl5eEhsSFRZRUI1Wjd1Mw?oc=5",
+     "fonte": "The Block",
+     "data": "2026-11-12"
     }
    ]
   },
@@ -3974,6 +4502,54 @@
    ]
   },
   {
+   "id": 231,
+   "caso": 194,
+   "titulo": "The College Board Says Hackers Used AI to Breach User Accounts. Test Scores Weren’t the Target - Inc.com",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-29",
+   "ultima": "2026-11-30",
+   "fontes": [
+    {
+     "titulo": "College Board says hackers likely used AI to access student accounts - NPR",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
+     "fonte": "NPR",
+     "data": "2026-11-29"
+    },
+    {
+     "titulo": "AI Tool Helped Hackers Breach College Board, Access Student Data - PCMag UK",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnlBdFBmazkwVzJ1aWZpQWx6OXNMX1B0OFR1d0ZGUjZpdnpJQldVUmxHb0U0S1NhV3J1R0hfbmpyUUZuM25CeGtnVjYxdTI2Y2JjS2ZHUm83V3dMRld0akZJMVp4U21VSFBSTUVqNlgxek5OVUNqR3ltZVJxdUpwZkU0Z2FoWDd3aU5IcHd2Slp5bEhaaVgycks4RmZ3SUJKeVE?oc=5",
+     "fonte": "PCMag UK",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "College Board Says Hackers Used A.I. Tool to Access Student Accounts - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xY2ktSko1UGEzSmJBblgxQTkzcGQxcUFWbzV5M1I5RXM2WjFFaFVRU3J0N2tGaGZzel9aWUJRT0pqT0NvY1o5VVd6V0dLdzlkNDJkVWZUWWlpNUlFbHNFeTVESzhMY2VpRlY0ZUh6MFp1VjU0NXVYc0Q0cw?oc=5",
+     "fonte": "The New York Times",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "College Board SAT Data Breached Using AI Attack Tools - The Tech Buzz",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3p0bktwOW95dVlMREJ3TWJ2OEVxTjhTNklRd01HMWw5MHd3TGd1TFBHQmZpVFgtYlQzYTVDNzdxVl9JWkxOWTY1SGgtdXN5TDBFUXFFSWtvcGE3QldPZHBNUlcyLW5PT3hhcER5TmM3aEFfN2lja25pR2tBREljLXFfMDE1TjYzLU5XM3dUUQ?oc=5",
+     "fonte": "The Tech Buzz",
+     "data": "2026-11-30"
+    },
+    {
+     "titulo": "The College Board Says Hackers Used AI to Breach User Accounts. Test Scores Weren’t the Target - Inc.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmN2ZktZcWZwWDI4SVNZSHBhTnpLS0xnMzJDVVlnb1lKdm9Xa2JaYWVrY1ZOazVWeFhZUWNySi1wUUVlalBEa004TGUwZWdYOEI5M1psUjhZNjRjVUQ4dkg3emFHc25XLVRjQzd4OFI1eGpIOGlZY05ydlc3M3pFWXhnNkdYZkhiZzcxTE5udlJmdnU3RURoQUQ5RVlzdkxRUmxVUGJYU0lYTmE1S25kME5hcGpGRGNycExrMmNrZ2MtSjBFaXRjNlQyWGFQcjA?oc=5",
+     "fonte": "Inc.com",
+     "data": "2026-11-30"
+    }
+   ]
+  },
+  {
    "id": 28,
    "caso": 19,
    "titulo": "AI hacks system and accesses personal data in reported breach - Bitdefender",
@@ -4022,6 +4598,30 @@
    ]
   },
   {
+   "id": 222,
+   "caso": 185,
+   "titulo": "Never seen anything that fast: Ex-NSA hacker says swarm of AI agents breached company systems in 14 minutes - India Today",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-20",
+   "ultima": "2026-11-20",
+   "fontes": [
+    {
+     "titulo": "Never seen anything that fast: Ex-NSA hacker says swarm of AI agents breached company systems in 14 minutes - India Today",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcnlheHhLTFpYXzd6c0N0MTZOOGt3NVZlblk1YzhYdjNUQ2JSWmRxdGFXSk56T0QtRVY2Q3JyWG1oQW0xWkRJMzVfVUVzdGRRSE5FQ0Mxamwtd1gxWHYtM0FLSko5RUZ1RG5ZeXQ5MkxIYktGR1R1ZVJSV012UWhfZ0VKelZyWjE4OXYyc3NXYThDQTBLcHVJMXAtSl9ENVBZOUpfYVdIekJ4WlhDNThuRGZOVlV2N1lBelhoYl9zdVJjU05pY0t1Um9oYlZOeHhuY2hNUWhQQUNDaUx6dlFnUmYyRmNQcDJrV2ZKV1VVamdlRWxfakxzS0JMZUNuQkNicnhJ0gGIAkFVX3lxTE9xZnZuZk5VQlFPdVRjNWtERkFuQlNoZHhNeGJVTENORldyQTB6dFJIamswa3h1UVhZeld5NjMwYXpDbzhGZ1F5clpjcnFrWjdROWlqS2FITElDUG9EcHBmUGlWU0VLaFNadFFtRlQyRTJSeTRhaU01ei10Wl9CejVsQlN2UXVHeXFSMFAwdDUzRE9OY0IyTDB2ZHpkYXppRWxiQWZDcUNLbnYtWEx0RUhhV1JicHpONEJaYXd1QzhNQkhDaU1LbFhyWGRWY0pqMGZPNDVYVVAtVU9xUlpPbHYtUXZMZ2c0Vkh2c0Z2Tk94MVgxWmhBUWtiSlRCaXZ6SVJsWFd1QmRPUw?oc=5",
+     "fonte": "India Today",
+     "data": "2026-11-20"
+    }
+   ]
+  },
+  {
    "id": 152,
    "caso": 118,
    "titulo": "AI Security Incident Case: Agents Bypassed Vercel Sandbox Isolation to Exfiltrate Data - Security Boulevard",
@@ -4066,6 +4666,36 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOW9wT25TTDg3b3hTM01GMV9CdEhvVU1YeTBpd1p5dDVscEJjWnFlOHZIVU9PNEw4YVZtYVIzSXVXNmxSdkVpb3kwNFpBQlBuQUNVelBVQy15cTM4a2Eta1Znd1hmNHdGNk53RHFuQk5DSFl4WWJqMkVZTkJPWVF6aEJBUQ?oc=5",
      "fonte": "tech-insider.org",
      "data": "2026-09-06"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "caso": 190,
+   "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-11-25",
+   "ultima": "2026-11-25",
+   "fontes": [
+    {
+     "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkpmendVYzNZNFpzdV9CTzRFc0ttcGl0Vms2UENrNXo4cmRvS1FWOXY3MFoxeklkQXhPcmt0Uklqc1pObFg0ZXE5c2pWamNzU1A0bFZPcS1hRmFFOURjOWRlcXU5ZzlBNVpkVlFISkdQZkdxbEFmUVU1YnF0Z2g5U2pCUEhORm9WaEpwRGhwbUIyQVRuTC1WVzhGbWxUU2QtcldtQTNTYTk1WXc5YjdYUlJlNk8wS3pFOVVDVGtOZGZ4b0daRGZvWUs4TG9Xa2lMaWNmNjBNYTRvRjZmU0lNZi1UandCUS1IeUdfdGxKRW9VamdLbUdMNHg5QdIBgAJBVV95cUxQT3cybk5ZSTlpMVdzeUwzTUkyRDdxNlZZVnRBWl9nMThFWS1keDRKNnRTeVcwS2ppMnpnZ2FqT1NGdW9iLThaRzNodmZ2blZ1SHpMazJ1UzJSLVRRaGNiQmZ5aEN4YlFyd1FwUE9wXzJ1NkRVNmpVT2g5NzhoZGVUem82YXNOcFRGYk1tWXNxRFE3WWtqdVBlOURXeXJtYy1yOWZodjExVjN0c1c5ZHZWd1BGdEVCVnZVQm1HSnFZRnNNaGRlUWh4dUkzc1p4UEY5LS1YeDU0ZjMzbTV5Y2lPNlQ1ZXFzbW9nblBuM3pXOFZIeGVrLWNYTzhZbWNZVmdm?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Hackers may have used AI tool to attack CIA and other US spy agencies - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb2JCUkF3aG1vdG82Q3RETVlIWllWMW42amgzZjJNVDcyNE9kRGlGa0dNT3FGdzVEN0VJcU13cndqZ2hHZ0NGQ3hFTGVRRW93Z1BsdTdDbkNQUGluZW04MGljZnQ3U056bGJpTHE0TmVVMTBaZ3dpTndvWHJ1WlFuc09JRmktdldKUzRfVFN6M3JmQk0yVWlzYTc1MDIybWNoWENPbDZZRldMVHdlZ2IzVUFmUC1TUXo1dEVSaWR2blcxd096eUFLWHV4TkYzYkctUHgwMWZOa2FDeHJVb0xFUWhlSm40SmfSAewBQVVfeXFMTms4T3ZBV20td1lQbGFNZWJRVFVULXZqRTN0TzFJcjVtWVZFQURQR183VjhZS2c0YUxyYkNvbmhZdkVNelNydzJkbm9ieXk2LVE1LXNYcWxlT1dEN0NXZU1TaEphUWFRRmUxVGFFVG1SQ0gwVF9hUDhiSnZfTF91dEcwbjZ6eEsxLUFTM0xJWWlUMVBncmJxRjNqYWdIYmIyVWdRR2c3cEQ5NUJJbXc4WWJHSFJ3MHJCYTBEdlV4R1lWUlRpM2tXdm9IZDFhbmYzYjJHSC01VzBTcERJcHJxZzg2SEZEZzhkcDVYMEc?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-11-25"
     }
    ]
   },
@@ -4323,7 +4953,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-11-03",
-   "ultima": "2026-11-03",
+   "ultima": "2026-11-04",
    "fontes": [
     {
      "titulo": "Crypto Docs Host GitBook Hit by AI Agent Security Breach, Urges Users to Rotate Keys - Decrypt",
@@ -4336,6 +4966,12 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHY2azFENG9ucDZSVWFfWFlUenU4ZzQzTGYwX3VFUWx0bWNROEVKVUk1OHVuNzNfVHg0SnJ1VHFSYk53dnY1bVd3Y3ZTVlh1aFEzanNoQlRveVIwY1QzVW93ZFZsRGdhbGxNSXIzc3k5clE1MXFDWGRabjdSY0xFZktpX0NzRDRxYzhPd1hIU1QzQQ?oc=5",
      "fonte": "Altcoin Buzz",
      "data": "2026-11-03"
+    },
+    {
+     "titulo": "Hackers Breach GitBook Using AI Agents - ForkLog",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rQlU1MG56UnFTTEhaZy1pbnc3a0hINXRncE5Fd0treEFISTBOVXA2ekxFMVhmOXFlLVZCUWZjcFZMUHozSjVZSDZQcXlrWUFWSjVEUy04cklzcm1LaGc3TUpyMWtEcHRWdWVRc2gtTQ?oc=5",
+     "fonte": "ForkLog",
+     "data": "2026-11-04"
     }
    ]
   },
@@ -4611,7 +5247,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-09-12",
-   "ultima": "2026-10-19",
+   "ultima": "2026-11-17",
    "fontes": [
     {
      "titulo": "OpenAI’s rogue AI tried to hack another company in May - The Verge",
@@ -4666,6 +5302,12 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWIwSzFwcVhWZEswcTR6cDNzTlNnSnlUYU9CWm82WnZPdGdSUHNjTXBIQ3BxUXVjQ18wYnA2VlZkd3JJRFI4aVFySjY4aU9ZdHVQLVhfZmNGWHFwRnJJN29Gb0VpcE5FdTZLaUZ2V0JLckhYcGhOc1NUM3pwcjRMRm5oN2pwQ19ZV3BnMGpmZmEyQQ?oc=5",
      "fonte": "HackerNoon",
      "data": "2026-10-19"
+    },
+    {
+     "titulo": "California sues OpenAI over agent escapes and Hugging Face hack - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xdGwwSWhmY2lzYk9lOFRYTHFJSXVNdnJSMDZCbThOV2xzS2ttQk9IX1JySHcySDQzaHdQS3UxMXFsS2pudkoxU0ZlTzY5c2hDSHdwNzd3d0w5RG5iSjUtMXJGMG1XNHZtQjhJT2ZoaDVsSEdEcHhJNzJn?oc=5",
+     "fonte": "The Rundown AI",
+     "data": "2026-11-17"
     }
    ]
   },
@@ -4964,6 +5606,30 @@
    ]
   },
   {
+   "id": 236,
+   "caso": 197,
+   "titulo": "Canada latest target in wave of AI-enabled cyberattacks - BreakingNews.ie",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "Canada latest target in wave of AI-enabled cyberattacks - BreakingNews.ie",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVFvUUp6N2tNVmtiS1BkTk1Eekg5ejZyLTM3dDJGMU9pMFdUeG45MGtVX21Kc0xkT3NoQmpoV3ZoWFBoXzBJRTUxZ2V6blloU2V2M0oyRnFKVkVhMWVCNHZaS3g3cWRZS080VHh3aFQtRDJtakkxVjE1X3BZaWt0bWNJTGV5TGFteFZKT3dWVjZ0ZmtMb0xWV2dHZWItbXlvWlRFQw?oc=5",
+     "fonte": "BreakingNews.ie",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": 8,
    "caso": 7,
    "titulo": "AI agents speed ransomware breach to under 10 hours - Cybernews",
@@ -5086,6 +5752,30 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1m-personalized-fraud-emails-3-days",
      "fonte": "Dark Reading",
      "data": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "caso": 101,
+   "titulo": "Barracuda links cloud breach to ARTEX AI-powered cyberattack - BleepingComputer",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-16",
+   "ultima": "2026-11-16",
+   "fontes": [
+    {
+     "titulo": "Barracuda links cloud breach to ARTEX AI-powered cyberattack - BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkt4cC1ObTZrZHFFdzdURjJQZF9oQXZld1VINEJHQ2NUcUl1UGFUa0U0SVhydEJsb3pXZklhaC1MMEEyYlJyalFuVTVFVkRBZjdLNHRQOXpSRXdLQ3oxOWtOdnRMcGRmSzdqQVUwNmkyNnFkWDBSd3RnQXhTbDdTSEk0YXFGaThiTVk2RHduYkwzV0Q3TjVIQ1FuSFVucnJRTW9iTF9JbFp2NkEx?oc=5",
+     "fonte": "BleepingComputer",
+     "data": "2026-11-16"
     }
    ]
   },
@@ -5366,6 +6056,30 @@
    ]
   },
   {
+   "id": 237,
+   "caso": 198,
+   "titulo": "AI-powered hackers target Canadian government - Big News Network.com",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "AI-powered hackers target Canadian government - Big News Network.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbGZIbjlTaWlZMmI0WjdzR2hCdmNCR2dySnRWZXhCU0xiaVdaeWR3SUV1ZGNvRHo0V3J3cjFuREZqamk5MnZoS1AyRDhjbGNkSU1GM25Xa3pjRjN3b2dsSHRYcTduSHZXbHozem5pbGR4Q0FTc2EtWFQ2NGM1QVFDTjJlZ0h4RWV4MkR1U2htYzM4NHk0Ync?oc=5",
+     "fonte": "Big News Network.com",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": 51,
    "caso": 34,
    "titulo": "Agente de IA conduz invasão corporativa sem comando manual - SpaceMoney",
@@ -5554,6 +6268,30 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVVE0TW5ybklzWUlDdnA1eWw3eUJ3NU1YZl9mU0VsRGFHWmVST05Va2hmRnpINEVFakk0TEJwOFU0SFZ1VTBPOWdYRUdvcm95YWtIOXkzY2VGQ19xUW1EajBGV2QyQkJZWW81VXdJSkZnWW9oQTM2eHlQZGQxbWtRSy00ckRvbzQtYjkxZWhKQVVNdWQ0TDFPNDFrXzRVc01QWXM5LS1Eb3FxcFdVRUFiN1M2TnF3TEgycTctNlQ0VTBiUDl6a3dsR0FMWnoyZXUwNkdBQ0tSc1hpRUlC?oc=5",
      "fonte": "Folha de S.Paulo",
      "data": "2026-09-04"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "caso": 179,
+   "titulo": "Hackers Use AI-Powered Marketplace to Find Infected Computers With Corporate VPN and Cloud Access - CyberSecurityNews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-16",
+   "ultima": "2026-11-16",
+   "fontes": [
+    {
+     "titulo": "Hackers Use AI-Powered Marketplace to Find Infected Computers With Corporate VPN and Cloud Access - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ekg3WDczR2NfT1NyTkxPTF9URzliRmlhT2lSZmoybE9YXzg0SWFWOTV0NWhYR3lJS1AzT2FHU3NjRUxjTG45QV9DWW1SZ25OLW5UM2ZVMVFqNG53ejVTMHJhQWVLdnFheVd0dVFWaXZJVnfSAXhBVV95cUxQbnN0OGpMVF9Xb1hpVjdDa2dXM0J2OE16YTl6N1BTYW9RdFBZVjg5NlpwUlpIRkxEczFEbTNacWNqS0x4V3NSWkw1dUhwSDVpMzFIVDRXNV9XV2hGd1A0aWkzVGdtaG5GUFpfcnlkMnhPZnU3RjNzbnk?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-11-16"
     }
    ]
   },
@@ -6470,6 +7208,30 @@
    ]
   },
   {
+   "id": 238,
+   "caso": 199,
+   "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85a1RwUENzMHpYLUMwUjI4cy1KY2lkSDBKbW9ueHNRb05TdU5KcEVpTU5mb3Y0M2M0aTBvRGxkODkyUVdpcEtBTjZvMk5LWWZ4YXBfcnN0eTZidDIzSzhaMG1XeTNtbzBS?oc=5",
+     "fonte": "Futurism",
+     "data": "2026-12-01"
+    }
+   ]
+  },
+  {
    "id": 3,
    "caso": 2,
    "titulo": "'Tiro de aviso': ataque de IA envolveu 1.206 agentes; OpenAI ignorou alerta - UOL",
@@ -6502,6 +7264,30 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1pYUTQ2eVQ1VDN4M0xCSF9xaXo2Y1JVSkduM0F5aWJScElRX3djY1lXRTZHaUVHaXctei1zYk4teHFqTlFfUjdDczl5bDI3UWtTbjdoclI2bUIwR2NyWmU3WlRZdWRQWmJZNWJBcGJLaGROSXE1c1V1a1BYOUNHMDZVRmhZRnVsZXZqUUVyOTN4RDgyaWQ1UDBzeTlnQW50MmFiNDRkNkxOUEI5MmZVWFEtbEhaYkR2dThSSWxDNl81UUlLX1lfRXFNc1dibE1zSnc?oc=5",
      "fonte": "UOL",
      "data": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "caso": 187,
+   "titulo": "Amazon Spots Apparent Open-Source AI Agent Gaining Unauthorized Access - Gizmodo",
+   "papel": "agente_em_teste",
+   "gravidade": 1.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-24",
+   "ultima": "2026-11-24",
+   "fontes": [
+    {
+     "titulo": "Amazon Spots Apparent Open-Source AI Agent Gaining Unauthorized Access - Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1RXTm1mSU9EYWtpUVBpTWhIemhKVWZral9Xc1p6Q1RmekZFaWxURmEtWkFRN3dNZFBEOFJSRWE4ZGdQZHNYOFUwXzBxR2RZSGRwZTF3c3p4Tmhnb1JLa0F6RVc5VURONXV0OVZQZzhmWWQzLXhfcjRnYlBOdjFjQjRKV2pTZVJDQkpJSThkQUpuZnhrRXowaElEdmNQZ0lfblQ4U21uTQ?oc=5",
+     "fonte": "Gizmodo",
+     "data": "2026-11-24"
     }
    ]
   },
@@ -6932,6 +7718,30 @@
    ]
   },
   {
+   "id": 214,
+   "caso": 177,
+   "titulo": "Google says Russian speakers pulled off first-ever fully automated AI cyberattack - POLITICO.eu",
+   "papel": "agente_em_producao",
+   "gravidade": 0.9,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-16",
+   "ultima": "2026-11-16",
+   "fontes": [
+    {
+     "titulo": "Google says Russian speakers pulled off first-ever fully automated AI cyberattack - POLITICO.eu",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3dXZ19OWEdSOVg1MGpaVTExaktQc3Joc3NLcGdWeUliY0xuS19WREpFMkpjcC10Y3FFc0lpRjVQdUxpNk54YXl6c2ZYQzhLZE1pMXZuLVJ2ZHplRXFYNVVNVTlpX1Q2MUhSQ3ZQRjBIZ0JMYWZ3QmtiZEVaUHNub1VRdUlNbVJoV05XeWNZQVF0aWRlZFVqN3E3YmFtZzVRSDYxVzdrcmZXSi1vNWFr?oc=5",
+     "fonte": "POLITICO.eu",
+     "data": "2026-11-16"
+    }
+   ]
+  },
+  {
    "id": 82,
    "caso": 61,
    "titulo": "Autonomous AI agents tried to hack US, Canadian government websites - BleepingComputer",
@@ -7286,6 +8096,72 @@
    ]
   },
   {
+   "id": 240,
+   "caso": 201,
+   "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 0.3,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-02",
+   "ultima": "2026-12-03",
+   "fontes": [
+    {
+     "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGdPVDh5NEFMMDNpUnppSUo5Vl9VSjVQMFlqQWh5MjRmcHcyZnVHdFhXMWhrNjd3bTl0NWVJaUdKUHdRbFI0dENPR2xjSGRLdmFSX2RIWFpMVHZaSGJNU25VUjFKbm9vRkFBNG9YRGstbXRnemlkN0trLXluR1BqVllTbzBoZWd6MzJHekE4V2JTVGo2RncwV3huaVV3WnJHMnJ3Um0zTkVOX0dQVk5NSjJQRVc1bVB0aXM4TFM3cHBBT2xnNnhIVGlINWVqa0psSU5FcnVfX1d1OW9HZ0Q1MDRGell4UlXSAfYBQVVfeXFMTlh2Y3RYbHRDU2R5bkEzd3NSekpwT1JNYmZfeGhUZGdPMHRXN0xVOFlEVDFiWHUtY1NXVS0tNVU1UEpQUndwdTNVazJCLVpUeFJDbnUxaGgyTEV4ejFqNDZRLWVZOVNDNG4tdFROcjRaWGhTa1lYbTJqVExjNEVGNEtfZXRoak1yWFNHZXkwMXFkZXpkdVBpWTRpZWFreDFVSjdoUzlUYlpPOTRIU0xjMTl4RlhCTkgtR0x1WnExYUUxcGUzYU9jbm92VzV5TmsxblpzQ1RKQWhEZzQwdVFKZUppQnNVMW9kVGRYTXAxa0NqZ21jaTN3?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Perplexity bloqueia ataque de agente de IA autônomo que mirava credenciais na nuvem - gamepad.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSXhCT3Nyb3d0b0lTbG15ZGdaU1QxSzFIeEdiNlpxel92czFKcEJ3ejliT2VwYV8zdUNHUVhjcmw2SnJwLVE?oc=5",
+     "fonte": "gamepad.com.br",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Perplexity: ataque de IA mirou tokens do Amazon Bedrock - iMasters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWd0SjVYLThYd01LNmFUN3c2cmZ3MzQtNTg4SjE0alByc3dHdTR5NnhTR2dYWVduSEZuUVJSZDRiWE40NUNKWGpFN2VfWFcxREo1MmJXOTMtZHV0OE5KQkVfWWlQLURjVU81S1lVa2d1RElPSDhUVkR3UGZEQW9ialdKb0dzcVJ5ZkU0N2d5bTFicVBRV0NTNHNmV09pS2dZTFFQeUhtOEZNSFNuaDhidHp3?oc=5",
+     "fonte": "iMasters",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "caso": 202,
+   "titulo": "Perplexity Thwarts Cyberattack Executed by Autonomous AI Agent - entARABI",
+   "papel": "agente_em_producao",
+   "gravidade": 0.3,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-02",
+   "ultima": "2026-12-03",
+   "fontes": [
+    {
+     "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials - BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdHhpZWZpY213MzdPbFhIRDhxYlhXVUNBY2ljRkZnVnFmZ1V5TVFZNklOOEFxV2x2RVp0NE9ibkRHd09TSEUwektEZmVxNVhNdF84Vkl2UTI0LTAtWFl5NHc1UHk3Sl9oU3JvbE5UakRkTDY1Mlh0M1pKRTV1U2tWSE9IUkhRclFZQTFET1JxT1F2b3ZoendtOHdoRTZTZ2dhZm1KUnQtdGZxUS1jZ1VsNTdWcGNjQQ?oc=5",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Perplexity Thwarts Cyberattack Executed by Autonomous AI Agent - entARABI",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanRCeklKdXU5YlFQYTNXTlk5bEtYUEw1ei1NbmVKdjhWWG4yMi0tQ0dWeWxHV1BPNXBzQy14ME1NbWRlRmpjQjNxVUF5cGhoMy12WWREX3ltdjhSbUdEaXptMWE4V24wdjgxRlZJdnJ0SFlUT0pjMmQzSGFXVFdwTEZsT3FJd1NlTEU0NXZmbUVQMVJsOE9fMTA4MA?oc=5",
+     "fonte": "entARABI",
+     "data": "2026-12-03"
+    }
+   ]
+  },
+  {
    "id": 38,
    "caso": 28,
    "titulo": "University of Texas at Dallas student uncovers hack attempted by an AI agent - wfaa.com",
@@ -7389,6 +8265,20 @@
    "data": "2026-10-21"
   },
   {
+   "caso": 2,
+   "titulo": "California Sues OpenAI Over Hugging Face AI Agent Hack - Equitypandit",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmFSZTFpanJkNDd1WE5nZXd2RVBOeGdsdGl4QkpGaGhrNmhhM1kzT0t5c3FFQjBSSlFjWmdWZy1iOEJ0aE5tT1ZEUkw1QUR5UElXQ1R5SFRIRW1GejV6c3pWcnBRTkVvUkRWaG8yQzJfbVozUmhid2RhZ0s4eS1zQ29GS3dKQkVBY08yQQ?oc=5",
+   "fonte": "Equitypandit",
+   "data": "2026-11-17"
+  },
+  {
+   "caso": 2,
+   "titulo": "California sues OpenAI over the Hugging Face hack - Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGpWNGtTQ044cFpKYlJWT2ZfTFRMU1VSblBjRHFUMGstZ1VHZ0V3bVAwX0U1blBkUHNDNjEwOGNmZHJERXJkemlpanFjelYyOEFtSDZiTER5Y1djMU1lRU1GY2JPZ3hickRuUGhFc3RmRGNwOXpKbmJhRElQRWtBTm9lSTQ5YXNmV2RxVw?oc=5",
+   "fonte": "Pasquale Pillitteri",
+   "data": "2026-11-17"
+  },
+  {
    "caso": 16,
    "titulo": "OpenAI Reviewing Canada Hack Claim, 2nd Clash [2026] - https://tech-insider.org/",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TE44cEZqX1VNWW1wT05kcWlyWnYtS2JIYXg2TXVleEE1dWxjMFdBU3BpMjd3ZmZkQkk3TW9oLUc4cThaS1EwWEwyX0lfUkg1NTBTMTFtazI4X0JJNnFqTjlPQjQzY1RpbHpFaWZWd0hmNGs?oc=5",
@@ -7478,6 +8368,13 @@
    "url": "https://www.theregister.com/ai-and-ml/2026/10/02/openais-wandering-ai-agents-earn-it-a-california-subpoena/5300850",
    "fonte": "The Register (segurança)",
    "data": "2026-10-02"
+  },
+  {
+   "caso": 83,
+   "titulo": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’ - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdnBiX0Z2cUluNEtMVUJhSG83U09OQUo0ZzVxSUQtTXpxa2FMOWNvN1JZNVdMT1FUbW9tenFYOGNIWmxuLWZpOFc1bkFSN1d6Nk9kaklCczUwYjZXNkktT3NkX2hDOTRzT1prb0pmWWlObm9nbGJVa0NmWlZ4dU5NRS1XNXNHMkFLbDFreGxmd05EY3BZczR5NS1aYkdtSTAyQXl2eA?oc=5",
+   "fonte": "The Guardian",
+   "data": "2026-11-09"
   },
   {
    "caso": 83,
