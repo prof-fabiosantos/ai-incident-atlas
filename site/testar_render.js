@@ -63,6 +63,14 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
      `um bloco por incidente (${doc.querySelectorAll('.incidente').length})`);
   ok(doc.querySelectorAll('#tempo rect.barra').length > 0, 'linha do tempo desenhada');
   ok(doc.getElementById('gerado').textContent !== 'carregando…', 'data da última atualização preenchida');
+  const interface_ = doc.body.cloneNode(true);       // os títulos das matérias podem dizer "caso"
+  interface_.querySelectorAll('.titulo-incidente, .fontes').forEach((el) => el.remove());
+  ok(!/\bcasos?\b/i.test(interface_.textContent), 'a palavra "caso" não aparece nos textos do site');
+  ok(doc.querySelectorAll('#cartoes .nome')[1].textContent === 'Repercussões', 'cartão de repercussões no lugar de casos');
+  const comRelacionados = doc.querySelectorAll('.caso-titulo').length;
+  const gruposMultiplos = new Set(original.incidentes.map((i) => i.caso).filter((c, _, todos) =>
+    todos.indexOf(c) !== todos.lastIndexOf(c))).size;
+  ok(comRelacionados === gruposMultiplos, `"incidentes relacionados" só onde há mais de um (${comRelacionados})`);
 
   console.log('2. Mapa com países');
   const comPais = copia();

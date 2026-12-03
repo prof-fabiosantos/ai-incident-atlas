@@ -23,9 +23,9 @@ const TEXTOS = {
     lang: 'pt-BR',
     titulo_pagina: 'AI Incident Atlas — incidentes com agentes de IA',
     subtitulo: 'Incidentes de segurança com agentes e modelos de IA, a partir de notícias públicas. '
-      + 'Cada incidente reúne as matérias que falam do mesmo caso, com a gravidade relatada e o grau de confirmação.',
+      + 'Cada incidente reúne as matérias que falam do mesmo ataque, com a gravidade relatada e o grau de confirmação.',
     atualizacao: 'Última atualização:',
-    cartao_incidentes: 'Incidentes', cartao_casos: 'Casos',
+    cartao_incidentes: 'Incidentes', cartao_repercussoes: 'Repercussões',
     cartao_oficial: 'Com confirmação oficial', cartao_noticias: 'Notícias analisadas',
     mapa_titulo: 'Onde ficam as organizações atingidas',
     mapa_ajuda: 'Clique em um país para filtrar a lista. Clique de novo para limpar.',
@@ -45,11 +45,11 @@ const TEXTOS = {
       + 'Notícias. Cada notícia passa por um modelo de decisão, o Jev, da TypeSafe AI, que responde se ela relata '
       + 'um incidente concreto, qual foi o papel da IA, a gravidade do impacto relatado, o grau de confirmação, a '
       + 'empresa envolvida e o país da organização atingida. Depois, o mesmo modelo compara notícias duas a duas '
-      + 'para reunir, num mesmo incidente, as matérias que falam do mesmo ataque, e num mesmo caso os '
-      + 'desdobramentos, como projetos de lei, processos e relatórios.',
+      + 'para reunir, num mesmo incidente, as matérias que falam do mesmo ataque, e ligar a cada '
+      + 'incidente as suas repercussões, como projetos de lei, processos, investigações e relatórios.',
     rodape_categorias: 'As duas visualizações principais vêm do papel da IA em cada incidente. "Ataques de '
-      + 'agentes de IA" reúne os casos em que o próprio agente invadiu, vazou dados ou agiu além do permitido, em '
-      + 'uso real ou em teste. "Hackers que usaram IA" reúne os casos em que pessoas ou grupos usaram IA como '
+      + 'agentes de IA" reúne os incidentes em que o próprio agente invadiu, vazou dados ou agiu além do permitido, em '
+      + 'uso real ou em teste. "Hackers que usaram IA" reúne os incidentes em que pessoas ou grupos usaram IA como '
       + 'ferramenta de ataque. Ataques contra sistemas de IA aparecem em "Todos os incidentes".',
     vistas_rotulo: 'Categorias de incidentes',
     vistas: {
@@ -87,8 +87,8 @@ const TEXTOS = {
     nota_sem_mapa: (n) => `Nenhuma das notícias destes ${n} incidente(s) informou o país da organização `
       + 'atingida, então não há o que desenhar no mapa.',
     dica_pais: (nome, total) => `<b>${nome}</b>${total} incidente${total > 1 ? 's' : ''}`,
-    caso_linha: (caso, inc, reps) => `Caso ${caso} · ${inc} incidente(s) · ${reps} repercussão(ões)`,
-    repercussoes: (caso, n) => `Repercussões do caso ${caso} — leis, processos, relatórios (${n})`,
+    relacionados: (inc) => `${inc} incidentes relacionados`,
+    repercussoes: (n) => `Repercussões — leis, processos, investigações, relatórios (${n})`,
     meta_gravidade: (g, quando, fontes) => `Gravidade ${g} de 4 · ocorrido ${quando} · ${fontes} fonte(s)`,
     dica_semana: (total, data) => `${total} incidente(s) na semana de ${data}`,
     titulo_pais: (nome, n) => `Incidentes em ${nome} (${n})`,
@@ -100,7 +100,7 @@ const TEXTOS = {
       + 'incident gathers the stories covering the same event, with the reported severity and how well '
       + 'confirmed it is.',
     atualizacao: 'Last updated:',
-    cartao_incidentes: 'Incidents', cartao_casos: 'Cases',
+    cartao_incidentes: 'Incidents', cartao_repercussoes: 'Follow-ups',
     cartao_oficial: 'Officially confirmed', cartao_noticias: 'Articles analysed',
     mapa_titulo: 'Where the affected organisations are',
     mapa_ajuda: 'Click a country to filter the list. Click again to clear.',
@@ -121,10 +121,10 @@ const TEXTOS = {
       + 'reports a concrete incident, what role the AI played, the severity of the reported impact, how well '
       + 'confirmed it is, which company was involved and the country of the affected organisation. The same '
       + 'model then compares articles pairwise to group, under one incident, the stories about the same attack, '
-      + 'and under one case the follow-ups, such as bills, lawsuits and reports.',
+      + 'and to attach to each incident its follow-ups, such as bills, lawsuits, investigations and reports.',
     rodape_categorias: 'The two main views come from the role the AI played in each incident. "Attacks by AI '
-      + 'agents" gathers the cases where the agent itself broke in, leaked data or went beyond what it was allowed '
-      + 'to do, in real use or in testing. "Hackers who used AI" gathers the cases where people or groups used AI '
+      + 'agents" gathers the incidents where the agent itself broke in, leaked data or went beyond what it was allowed '
+      + 'to do, in real use or in testing. "Hackers who used AI" gathers the incidents where people or groups used AI '
       + 'as an attack tool. Attacks against AI systems appear under "All incidents".',
     vistas_rotulo: 'Incident categories',
     vistas: {
@@ -162,8 +162,8 @@ const TEXTOS = {
     nota_sem_mapa: (n) => `None of the articles behind these ${n} incident(s) reported the country of the `
       + 'affected organisation, so there is nothing to draw on the map.',
     dica_pais: (nome, total) => `<b>${nome}</b>${total} incident${total > 1 ? 's' : ''}`,
-    caso_linha: (caso, inc, reps) => `Case ${caso} · ${inc} incident(s) · ${reps} follow-up(s)`,
-    repercussoes: (caso, n) => `Follow-ups on case ${caso} — bills, lawsuits, reports (${n})`,
+    relacionados: (inc) => `${inc} related incidents`,
+    repercussoes: (n) => `Follow-ups — bills, lawsuits, investigations, reports (${n})`,
     meta_gravidade: (g, quando, fontes) => `Severity ${g} of 4 · happened ${quando} · ${fontes} source(s)`,
     dica_semana: (total, data) => `${total} incident(s) in the week of ${data}`,
     titulo_pais: (nome, n) => `Incidents in ${nome} (${n})`,
@@ -264,9 +264,10 @@ function agruparPorCaso(incidentes) {
 }
 
 function resumoTotais(dados, visiveis) {
+  const grupos = new Set(visiveis.map((i) => i.caso));
   return [
     { chave: 'cartao_incidentes', valor: visiveis.length },
-    { chave: 'cartao_casos', valor: new Set(visiveis.map((i) => i.caso)).size },
+    { chave: 'cartao_repercussoes', valor: (dados.repercussoes || []).filter((r) => grupos.has(r.caso)).length },
     { chave: 'cartao_oficial', valor: visiveis.filter((i) => i.confirmacao === 'oficial').length },
     { chave: 'cartao_noticias', valor: dados.totais.noticias },
   ];
@@ -572,9 +573,11 @@ function desenharLista(estado, visiveis) {
 
   alvo.innerHTML = agruparPorCaso(visiveis).map(({ caso, incidentes }) => {
     const reps = estado.dados.repercussoes.filter((r) => r.caso === caso);
+    // O "caso" continua nos dados, mas não aparece na tela: o leitor vê incidentes e, junto deles,
+    // as repercussões. Só quando há mais de um ataque ligado ao mesmo assunto eles aparecem juntos.
     const agrupado = incidentes.length > 1 || reps.length > 0;
-    const cabecalho = agrupado
-      ? `<p class="caso-titulo">${t('caso_linha')(caso, incidentes.length, reps.length)}</p>` : '';
+    const cabecalho = incidentes.length > 1
+      ? `<p class="caso-titulo">${t('relacionados')(incidentes.length)}</p>` : '';
     const corpo = incidentes.map((i) => {
       const n = nivel(i.gravidade);
       const local = i.pais === 'global' ? t('local_varios')
@@ -594,7 +597,7 @@ function desenharLista(estado, visiveis) {
         </div></details>`;
     }).join('');
     const repercussoes = reps.length
-      ? `<details class="repercussoes"><summary>${t('repercussoes')(caso, reps.length)}</summary>
+      ? `<details class="repercussoes"><summary>${t('repercussoes')(reps.length)}</summary>
          <ul class="fontes">${reps.map(fonteHtml).join('')}</ul></details>`
       : '';
     return `<div class="caso${agrupado ? ' agrupado' : ''}">${cabecalho}${corpo}${repercussoes}</div>`;

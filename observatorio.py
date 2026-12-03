@@ -10,6 +10,7 @@ Uso pela linha de comando (com a variável TYPESAFE_API_KEY definida):
     python observatorio.py reagrupar        # refaz incidentes e casos do acervo, sem reclassificar
     python observatorio.py reclassificar    # passa tudo pelo Jev de novo e reagrupa (custa caro)
     python observatorio.py reclassificar 50 # só as 50 notícias mais recentes
+    Acrescente --sim a reagrupar ou reclassificar para pular a confirmação (uso no GitHub Actions).
 """
 import csv
 import hashlib
@@ -149,8 +150,12 @@ PERGUNTAS_NOTICIA = {
 }
 PERGUNTAS_PAR = {
     'mesmo_incidente': {'type': 'noul', 'instructions':
-        'noticia_a e noticia_b descrevem o mesmo incidente (o mesmo ataque ou invasão, com as mesmas '
-        'vítimas), e não apenas o mesmo tema?' + AVISO},
+        'noticia_a e noticia_b falam do mesmo incidente, isto é, do mesmo ataque ou invasão contra as '
+        'mesmas vítimas? Responda sim mesmo que as duas contem o ataque de ângulos diferentes, tragam '
+        'números ou detalhes diferentes, estejam em idiomas diferentes, ou que uma traga novidades da '
+        'investigação sobre aquele mesmo ataque. Responda não se forem ataques distintos: outra vítima '
+        'atacada em outro momento, ou outra campanha, ainda que pelo mesmo agente, grupo ou empresa, '
+        'ou se apenas tratarem do mesmo tema.' + AVISO},
     'mesmo_caso': {'type': 'noul', 'instructions':
         'noticia_a e noticia_b tratam do mesmo caso, ainda que uma delas seja um desdobramento — '
         'relatório, projeto de lei, processo, investigação ou reação de autoridades sobre aquele '
@@ -417,7 +422,11 @@ def agrupar(con, chave, n, registro):
             break
     incidente = caso = None
     if melhor_inc and p_inc >= LIMIAR_MESMO and melhor_inc['incidente_id']:
-        incidente, caso = melhor_inc['incidente_id'], melhor_inc['caso_id']
+        caso = melhor_inc['caso_id']
+        # Só uma notícia que relata o ataque vira fonte do incidente. Um desdobramento sobre ele
+        # (lei, processo, relatório) fica no caso, como repercussão.
+        if e_incidente(n):
+            incidente = melhor_inc['incidente_id']
     elif melhor_caso and p_caso >= LIMIAR_CASO:
         caso = melhor_caso['caso_id']
     if caso is None:
@@ -555,17 +564,35 @@ def moda_informada(serie, vazio='nao_informado'):
     return valores.mode().iloc[0] if not valores.empty else vazio
 
 
+SEM_PAPEL_DE_ATAQUE = ('desdobramento', 'sem_incidente')
+
+
+def papel_do_incidente(grupo):
+    """O papel que a maioria das fontes atribui ao ataque. Fontes de um mesmo ataque às vezes
+    divergem (uma diz agente em teste, outra agente em uso real); no empate, vale o do representante."""
+    validos = grupo.loc[~grupo['papel'].isin(SEM_PAPEL_DE_ATAQUE), 'papel']
+    if validos.empty:
+        return grupo['papel'].iloc[0]
+    contagem = validos.value_counts()
+    empatados = set(contagem[contagem == contagem.max()].index)
+    return validos.iloc[0] if validos.iloc[0] in empatados else sorted(empatados)[0]
+
+
 def tabela_incidentes(con):
-    """Um incidente por linha. O representante é a notícia com melhor confirmação."""
+    """Um incidente por linha. O representante é a notícia que relata o ataque (não um desdobramento)
+    com melhor confirmação e, no empate, a que o Jev mais certamente classificou como incidente."""
     df = pd.read_sql('SELECT * FROM noticias WHERE incidente_id IS NOT NULL', con)
     if df.empty:
         return df
     df['ordem'] = df['confirmacao'].map(ORDEM_CONFIRMACAO).fillna(3)
-    df = df.sort_values(['incidente_id', 'ordem', 'gravidade_conf'], ascending=[True, True, False])
+    df['e_desdobramento'] = df['papel'].isin(SEM_PAPEL_DE_ATAQUE).astype(int)
+    df = df.sort_values(['incidente_id', 'e_desdobramento', 'ordem', 'e_incidente', 'gravidade_conf'],
+                        ascending=[True, True, True, False, False])
     rep = df.groupby('incidente_id').first()
     grupos = df.groupby('incidente_id')
+    papeis = pd.Series({k: papel_do_incidente(g) for k, g in grupos})
     tab = pd.DataFrame({
-        'titulo': rep['titulo'], 'papel': rep['papel'], 'gravidade': rep['gravidade'],
+        'titulo': rep['titulo'], 'papel': papeis, 'gravidade': rep['gravidade'],
         'caso': rep['caso_id'],
         'confirmacao': rep['confirmacao'], 'defasagem': rep['defasagem'],
         'empresa': grupos['empresa'].agg(moda_informada),
@@ -584,6 +611,9 @@ def barra(i, total, rotulo='processadas'):
 
 
 def confirmar(pergunta):
+    if '--sim' in sys.argv:            # confirmação dada na linha de comando (GitHub Actions)
+        print(f'{pergunta} sim (--sim)')
+        return True
     return input(f'{pergunta} [s/N] ').strip().lower() in ('s', 'sim', 'y', 'yes')
 
 

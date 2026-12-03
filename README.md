@@ -4,8 +4,10 @@ Mapa e linha do tempo de incidentes de segurança envolvendo agentes e modelos d
 automaticamente a partir de notícias públicas.
 
 O site é estático, sai em **português ou inglês** conforme o idioma do navegador (com um botão para trocar), e mostra **incidentes**, não notícias: as matérias que falam do mesmo ataque ficam
-reunidas num incidente, e os desdobramentos (relatórios, projetos de lei, processos) ficam reunidos no
-mesmo **caso**. Cada incidente traz a gravidade relatada, o grau de confirmação, a empresa de IA
+reunidas num incidente, e os desdobramentos (relatórios, projetos de lei, processos) ficam ligados a ele
+como **repercussões**. Internamente, incidente e repercussões formam um *caso* (`caso_id`), que também
+liga ataques diferentes sobre o mesmo assunto; o site não mostra essa palavra, só "incidentes
+relacionados" quando há mais de um. Cada incidente traz a gravidade relatada, o grau de confirmação, a empresa de IA
 envolvida, o país da organização atingida e todas as fontes.
 
 O site tem duas categorias de visualização, em abas no topo (e com link direto):
@@ -80,7 +82,9 @@ python exportar.py site                  # e então atualiza o site
 O workflow `.github/workflows/atualizar.yml` roda todo dia às 10:00 UTC, coleta, classifica, exporta e
 faz commit de `observatorio.db` e `site/dados.json`. Ele precisa do segredo `TYPESAFE_API_KEY` em
 *Settings → Secrets and variables → Actions*. Dá para rodar na mão em *Actions → Atualizar dados → Run
-workflow*, escolhendo quantas notícias novas processar.
+workflow*, escolhendo quantas notícias novas processar. Nesse mesmo botão, a ação **reagrupar** refaz
+incidentes e casos de todo o acervo com as regras atuais (`observatorio.py reagrupar --sim`), cobrando
+só as comparações do Jev.
 
 Se você também coletar na sua máquina, rode `git pull` antes, porque o banco é versionado e o robô
 escreve nele.
