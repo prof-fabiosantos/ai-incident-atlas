@@ -1,14 +1,14 @@
 {
- "gerado_em": "2026-12-03T23:15:06+00:00",
+ "gerado_em": "2026-12-03T23:37:03+00:00",
  "totais": {
-  "incidentes": 199,
+  "incidentes": 201,
   "casos": 160,
   "noticias": 1524,
-  "repercussoes": 78
+  "repercussoes": 88
  },
  "incidentes": [
   {
-   "id": 166,
+   "id": 169,
    "caso": 158,
    "titulo": "Kazakhstan-linked hackers used AI agent to spy on Central Asian governments",
    "papel": "ia_como_ferramenta",
@@ -32,7 +32,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 156,
    "caso": 144,
    "titulo": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
    "papel": "ia_como_ferramenta",
@@ -56,8 +56,8 @@
    ]
   },
   {
-   "id": 85,
-   "caso": 70,
+   "id": 89,
+   "caso": 72,
    "titulo": "CyberXero Uses Claude Code in Campaign That Stole Over 628,000 Ukrainian Records",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.9,
@@ -80,8 +80,8 @@
    ]
   },
   {
-   "id": 147,
-   "caso": 137,
+   "id": 150,
+   "caso": 138,
    "titulo": "Ataque hacker atinge refrigeração de bancos de sangue na França - UOL",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.7,
@@ -104,8 +104,8 @@
    ]
   },
   {
-   "id": 52,
-   "caso": 34,
+   "id": 57,
+   "caso": 35,
    "titulo": "Australian Prime Minister Reveals June Hack of National Health Portal by OpenAI Agent Wasn't Disclosed to Government Until September - CPO Magazine",
    "papel": "agente_em_producao",
    "gravidade": 3.7,
@@ -128,7 +128,7 @@
    ]
   },
   {
-   "id": 192,
+   "id": 194,
    "caso": 182,
    "titulo": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline - CBC",
    "papel": "ia_como_ferramenta",
@@ -188,8 +188,8 @@
    ]
   },
   {
-   "id": 122,
-   "caso": 111,
+   "id": 125,
+   "caso": 112,
    "titulo": "PHP2Shell Attack Roots 25 Servers, Breaches U.S. Government-Affiliated Network",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.6,
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "id": 186,
+   "id": 188,
    "caso": 177,
    "titulo": "TCE Weekly Roundup: AI Agents Breach Swiss Infrastructure - The Cyber Express",
    "papel": "agente_em_producao",
@@ -236,8 +236,8 @@
    ]
   },
   {
-   "id": 152,
-   "caso": 142,
+   "id": 155,
+   "caso": 143,
    "titulo": "Hackers used DeepSeek AI in massive global cyberattack - Bangkok Post",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.5,
@@ -260,8 +260,8 @@
    ]
   },
   {
-   "id": 48,
-   "caso": 34,
+   "id": 53,
+   "caso": 35,
    "titulo": "AI agent breaches Australian health database in first known government system hack - WKYC",
    "papel": "agente_em_producao",
    "gravidade": 3.3,
@@ -284,7 +284,7 @@
    ]
   },
   {
-   "id": 154,
+   "id": 157,
    "caso": 145,
    "titulo": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records - CyberSecurityNews",
    "papel": "ia_como_ferramenta",
@@ -308,8 +308,8 @@
    ]
   },
   {
-   "id": 88,
-   "caso": 73,
+   "id": 92,
+   "caso": 75,
    "titulo": "Japan AI Hack Wave Tops 600 Incidents, 10M Records [2026] - shattered.io",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.2,
@@ -332,7 +332,7 @@
    ]
   },
   {
-   "id": 190,
+   "id": 192,
    "caso": 181,
    "titulo": "Hackers used AI tools to breach U.K. pension agency, prime minister says - NBC News",
    "papel": "ia_como_ferramenta",
@@ -356,7 +356,7 @@
    ]
   },
   {
-   "id": 183,
+   "id": 185,
    "caso": 173,
    "titulo": "Iranian hackers target Israel-linked aviation, Saudi hospitals using AI-generated identities - The Jerusalem Post",
    "papel": "ia_como_ferramenta",
@@ -380,8 +380,8 @@
    ]
   },
   {
-   "id": 103,
-   "caso": 90,
+   "id": 107,
+   "caso": 92,
    "titulo": "AI Agents Automatically Hack 400 Financial Institutions in Latin America - news.sbs.co.kr",
    "papel": "agente_em_producao",
    "gravidade": 3.1,
@@ -404,8 +404,8 @@
    ]
   },
   {
-   "id": 114,
-   "caso": 59,
+   "id": 117,
+   "caso": 60,
    "titulo": "Former pentester used ARTEX AI to steal 8.2 million data records",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.1,
@@ -428,8 +428,8 @@
    ]
   },
   {
-   "id": 77,
-   "caso": 62,
+   "id": 81,
+   "caso": 64,
    "titulo": "PoeLLM Malware Infects 3,400+ Servers to Expand Crypto Mining Botnet",
    "papel": "ataque_a_ia",
    "gravidade": 3.1,
@@ -464,8 +464,8 @@
    ]
   },
   {
-   "id": 104,
-   "caso": 91,
+   "id": 108,
+   "caso": 93,
    "titulo": "Chinese State Hackers Used AI Agent 'ARTEX' To Breach Over 2,250 Microsoft 365 Tenants In Hours, Microsoft Says - OfficeChai",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.1,
@@ -506,8 +506,8 @@
    ]
   },
   {
-   "id": 37,
-   "caso": 33,
+   "id": 39,
+   "caso": 34,
    "titulo": "Attackers Manipulate AI Chatbots in Mass Disinformation, Phishing Campaign",
    "papel": "ataque_a_ia",
    "gravidade": 3.1,
@@ -530,8 +530,8 @@
    ]
   },
   {
-   "id": 49,
-   "caso": 41,
+   "id": 54,
+   "caso": 43,
    "titulo": "80,000+ Organizations Had AI Logins Stolen: From Shadow AI to LLMjacking",
    "papel": "ataque_a_ia",
    "gravidade": 3.0,
@@ -554,8 +554,8 @@
    ]
   },
   {
-   "id": 72,
-   "caso": 59,
+   "id": 76,
+   "caso": 60,
    "titulo": "South Korean Regulators Confirm AI Agent Breached 16 Banks and Lenders - Startup Fortune",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -680,8 +680,8 @@
    ]
   },
   {
-   "id": 128,
-   "caso": 118,
+   "id": 131,
+   "caso": 119,
    "titulo": "Cursor confirms security breach led to malicious Claude Code extension",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -752,8 +752,8 @@
    ]
   },
   {
-   "id": 105,
-   "caso": 92,
+   "id": 109,
+   "caso": 94,
    "titulo": "LiteLLM Suspects GitHub Token Leak in AI Gateway Logs Behind Malicious Package Release",
    "papel": "ataque_a_ia",
    "gravidade": 3.0,
@@ -800,8 +800,8 @@
    ]
   },
   {
-   "id": 159,
-   "caso": 143,
+   "id": 162,
+   "caso": 2,
    "titulo": "Australia Eyes Criminal Law Reforms After OpenAI Agent’s Shocking Government Website Breach – Here’s What We Know - The Sunday Guardian",
    "papel": "agente_em_producao",
    "gravidade": 3.0,
@@ -824,8 +824,8 @@
    ]
   },
   {
-   "id": 126,
-   "caso": 116,
+   "id": 129,
+   "caso": 117,
    "titulo": "Hugging Face malware campaign returns to hijack GPUs for crypto mining",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -848,8 +848,8 @@
    ]
   },
   {
-   "id": 90,
-   "caso": 65,
+   "id": 94,
+   "caso": 67,
    "titulo": "Operação de influência russa tem como alvo generalizado a América Latina",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -908,7 +908,7 @@
    ]
   },
   {
-   "id": 167,
+   "id": 170,
    "caso": 159,
    "titulo": "186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers",
    "papel": "ia_como_ferramenta",
@@ -932,8 +932,8 @@
    ]
   },
   {
-   "id": 124,
-   "caso": 114,
+   "id": 127,
+   "caso": 115,
    "titulo": "Fake ChatGPT and Claude Apps Abuse Signed Executables to Deploy Crypto Miners",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -956,8 +956,8 @@
    ]
   },
   {
-   "id": 113,
-   "caso": 100,
+   "id": 116,
+   "caso": 102,
    "titulo": "Popular AI tool LiteLLM says unrevoked key allowed hackers to target users",
    "papel": "ataque_a_ia",
    "gravidade": 3.0,
@@ -980,8 +980,8 @@
    ]
   },
   {
-   "id": 91,
-   "caso": 77,
+   "id": 95,
+   "caso": 79,
    "titulo": "Fake AI Attacks Spread Across US Companies: How MSSPs Can Stop Incidents Early",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -1004,8 +1004,8 @@
    ]
   },
   {
-   "id": 89,
-   "caso": 75,
+   "id": 93,
+   "caso": 77,
    "titulo": "AI agents breach production systems, spread malware in major exploits - SC Media",
    "papel": "agente_em_producao",
    "gravidade": 3.0,
@@ -1028,8 +1028,8 @@
    ]
   },
   {
-   "id": 57,
-   "caso": 47,
+   "id": 62,
+   "caso": 49,
    "titulo": "AI Coding Agents Exposed 13,000 Internal Images, Including Billing Records, on GitHub",
    "papel": "agente_em_producao",
    "gravidade": 3.0,
@@ -1052,8 +1052,8 @@
    ]
   },
   {
-   "id": 51,
-   "caso": 43,
+   "id": 56,
+   "caso": 45,
    "titulo": "RatHat Android Malware Console Uses Gemini to Identify Higher-Value Victims",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -1106,7 +1106,7 @@
    ]
   },
   {
-   "id": 168,
+   "id": 171,
    "caso": 160,
    "titulo": "Hackers Use DeepSeek and GLM AI Agents to Breach 10 Organizations in Autonomous Cyberattacks - CyberSecurityNews",
    "papel": "ia_como_ferramenta",
@@ -1130,8 +1130,8 @@
    ]
   },
   {
-   "id": 135,
-   "caso": 126,
+   "id": 138,
+   "caso": 127,
    "titulo": "Hundreds of Mundane AI Apps Are Hiding Sexually Abusive Deepfake Features",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -1154,8 +1154,8 @@
    ]
   },
   {
-   "id": 99,
-   "caso": 84,
+   "id": 103,
+   "caso": 86,
    "titulo": "Fake Web3 Accelerator Uses npm Packages to Spread Malware and Hijack AI Agent Traffic",
    "papel": "ataque_a_ia",
    "gravidade": 3.0,
@@ -1178,8 +1178,8 @@
    ]
   },
   {
-   "id": 100,
-   "caso": 38,
+   "id": 104,
+   "caso": 40,
    "titulo": "A Lone Hacker Used AI Agents to Breach More Than 100 Companies - Startup Fortune",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -1232,8 +1232,8 @@
    ]
   },
   {
-   "id": 81,
-   "caso": 66,
+   "id": 85,
+   "caso": 68,
    "titulo": "Hackers abuse Google Ads, Bing redirects to push Claude ClickFix attacks",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
@@ -1256,7 +1256,7 @@
    ]
   },
   {
-   "id": 199,
+   "id": 201,
    "caso": 188,
    "titulo": "AI agent that failed to breach Perplexity compromised two other companies - Help Net Security",
    "papel": "agente_em_producao",
@@ -1280,8 +1280,8 @@
    ]
   },
   {
-   "id": 92,
-   "caso": 78,
+   "id": 96,
+   "caso": 80,
    "titulo": "Rogue AI agents broke into Indian firms' live systems, government says - Reuters",
    "papel": "agente_em_producao",
    "gravidade": 3.0,
@@ -1316,8 +1316,8 @@
    ]
   },
   {
-   "id": 55,
-   "caso": 46,
+   "id": 60,
+   "caso": 48,
    "titulo": "Custom ChatGPTs push ClickFix attacks to deploy RAT malware",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
@@ -1352,8 +1352,8 @@
    ]
   },
   {
-   "id": 44,
-   "caso": 38,
+   "id": 47,
+   "caso": 40,
    "titulo": "Crook used three open source agents to break into a Fortune 500 hospitality company, a major US airline and 25+ other orgs",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
@@ -1382,7 +1382,7 @@
    ]
   },
   {
-   "id": 177,
+   "id": 179,
    "caso": 167,
    "titulo": "AI-assisted hackers breach NBFCs in Delhi-NCR; divert Rs 65 cr in approved loans - MediaNama",
    "papel": "ia_como_ferramenta",
@@ -1406,8 +1406,8 @@
    ]
   },
   {
-   "id": 109,
-   "caso": 95,
+   "id": 112,
+   "caso": 97,
    "titulo": "AI Tools Are Generating Massive Attacks for Little Cost",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
@@ -1430,8 +1430,8 @@
    ]
   },
   {
-   "id": 130,
-   "caso": 120,
+   "id": 133,
+   "caso": 121,
    "titulo": "Agente de IA invade órgãos do governo brasileiro em novos ataques - Canaltech",
    "papel": "agente_em_producao",
    "gravidade": 2.9,
@@ -1454,8 +1454,8 @@
    ]
   },
   {
-   "id": 98,
-   "caso": 83,
+   "id": 102,
+   "caso": 85,
    "titulo": "A hacker broke into John Deere and SharkNinja with an army of AI agents - The Verge",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
@@ -1478,8 +1478,8 @@
    ]
   },
   {
-   "id": 143,
-   "caso": 131,
+   "id": 146,
+   "caso": 132,
    "titulo": "Google: LLMjacking attacks rack up $1 million in cloud AI charges",
    "papel": "ataque_a_ia",
    "gravidade": 2.9,
@@ -1502,8 +1502,8 @@
    ]
   },
   {
-   "id": 35,
-   "caso": 31,
+   "id": 37,
+   "caso": 32,
    "titulo": "Microsoft Takes Down EvilTokens Device-Code Phishing Service Tied to 12,000 Inbox Compromises",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
@@ -1550,7 +1550,7 @@
    ]
   },
   {
-   "id": 169,
+   "id": 172,
    "caso": 161,
    "titulo": "ArcticRAT Cybercrime Gang Profiles Victim Finances With AI",
    "papel": "ia_como_ferramenta",
@@ -1574,8 +1574,8 @@
    ]
   },
   {
-   "id": 45,
-   "caso": 34,
+   "id": 49,
+   "caso": 35,
    "titulo": "Australia is weighing tougher AI rules after an OpenAI agent breached its Medicare database - qz.com",
    "papel": "agente_em_producao",
    "gravidade": 2.8,
@@ -1598,8 +1598,8 @@
    ]
   },
   {
-   "id": 129,
-   "caso": 119,
+   "id": 132,
+   "caso": 120,
    "titulo": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.8,
@@ -1628,8 +1628,8 @@
    ]
   },
   {
-   "id": 133,
-   "caso": 124,
+   "id": 136,
+   "caso": 125,
    "titulo": "Spooky New Infostealer Malware Uses AI to ‘Autodox’ Victims",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.8,
@@ -1658,8 +1658,8 @@
    ]
   },
   {
-   "id": 136,
-   "caso": 127,
+   "id": 139,
+   "caso": 128,
    "titulo": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.8,
@@ -1682,8 +1682,8 @@
    ]
   },
   {
-   "id": 78,
-   "caso": 63,
+   "id": 82,
+   "caso": 65,
    "titulo": "Shai-Hulud worm makes jump to AI infrastructure with Tensorlake compromise",
    "papel": "ataque_a_ia",
    "gravidade": 2.8,
@@ -1706,7 +1706,7 @@
    ]
   },
   {
-   "id": 189,
+   "id": 191,
    "caso": 180,
    "titulo": "AI Agents Breach Payment Processors: 737,793 Cards Stolen - SOCRadar",
    "papel": "ia_como_ferramenta",
@@ -1730,7 +1730,7 @@
    ]
   },
   {
-   "id": 193,
+   "id": 195,
    "caso": 175,
    "titulo": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies - CyberSecurityNews",
    "papel": "ia_como_ferramenta",
@@ -1754,7 +1754,7 @@
    ]
   },
   {
-   "id": 175,
+   "id": 177,
    "caso": 165,
    "titulo": "North Korean hackers using AI coding assistant to spread malware: Google - NK News",
    "papel": "ia_como_ferramenta",
@@ -1778,8 +1778,8 @@
    ]
   },
   {
-   "id": 134,
-   "caso": 125,
+   "id": 137,
+   "caso": 126,
    "titulo": "Northflank security breach leads to abuse of customers' AI API keys",
    "papel": "ataque_a_ia",
    "gravidade": 2.6,
@@ -1802,8 +1802,8 @@
    ]
   },
   {
-   "id": 102,
-   "caso": 89,
+   "id": 106,
+   "caso": 91,
    "titulo": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.6,
@@ -1856,8 +1856,8 @@
    ]
   },
   {
-   "id": 82,
-   "caso": 67,
+   "id": 86,
+   "caso": 69,
    "titulo": "Rogue Anthropic AI agent gave police fake tip in unsolved murder case - BBC",
    "papel": "agente_em_producao",
    "gravidade": 2.6,
@@ -1886,56 +1886,32 @@
    ]
   },
   {
-   "id": 42,
-   "caso": 14,
-   "titulo": "OpenAI’s dirty deeds Down Under included security bypass attempts, using exposed keys, source code siphon",
+   "id": 46,
+   "caso": 35,
+   "titulo": "The OpenAI Medicare Hack Highlights A Growing Rogue Agent Crisis - Forbes",
    "papel": "agente_em_producao",
    "gravidade": 2.6,
    "divergencia": false,
    "confirmacao": "imprensa",
    "empresa": "openai",
    "defasagem": "nao_informado",
-   "pais": "aus",
-   "pais_nome": "Austrália",
-   "numerico": "036",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
    "primeira": "2026-09-24",
-   "ultima": "2026-10-02",
+   "ultima": "2026-09-24",
    "fontes": [
     {
-     "titulo": "OpenAI breach of Australian government linked to wider AI hacking campaign - Financial Times",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclNvRXRmSzdWY050dWx1TXZ4cS1pelpSMUxRWmpSZTZKbFZGUDYwZ3REbWZCQTNvZDJ3bjNsUEliVjYzMkJ6LW92YXhaR3pza3JFVFZtVnA4YlIxTWdSdy1OYVdCcGcxajQyZXBpOVdFQ0Z1bmhkWHMwWHdNUFhPRnFlUks?oc=5",
-     "fonte": "Financial Times",
+     "titulo": "The OpenAI Medicare Hack Highlights A Growing Rogue Agent Crisis - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1JQRjNwWkl4RWVlQnVud3hQRXFlenFLM2FLNWtaTXBacWtwbnF6eVlKcE0wZW9xaXBPVU5xTVl5LUJ5VVJOQno2ZF9CYW1oUXlQOG4wYnl0Rk9YbHczdWhVa0pHSlB2bTYzTmkyTk5kNHYyTGxQQ3EyYUJnVTdMcTZTakdsOFh5NzlIQkdaRnlmM0NBWVlncEpvc3pVUVREOGVGSkZLcG56YzJpcFJpRzR6aGI?oc=5",
+     "fonte": "Forbes",
      "data": "2026-09-24"
-    },
-    {
-     "titulo": "OpenAI’s dirty deeds Down Under included security bypass attempts, using exposed keys, source code siphon",
-     "url": "https://www.theregister.com/ai-and-ml/2026/09/29/openais-dirty-deeds-down-under-included-security-bypass-attempts-using-exposed-keys-source-code-siphon/5299666",
-     "fonte": "The Register (segurança)",
-     "data": "2026-09-29"
-    },
-    {
-     "titulo": "OpenAI reveals another Australian government data breach caused by its AI agent - Digital Trends",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVE0aFNvbjdtazFpYU5qNXo4dExxTVpkMEJJQ1pLVWtZX0UydjI0bzRBd1Z5LTVkSVM0Nko5em5CX0w4bHhTX0hXR0pGSEVIUHBZZDdxTktBRXYxdV9ZUk84R3VmNUFpTXMydEpJdm9qa1VHS1ZqNE81dS0wVFJ5bXhfU18xRDFGemwwM2pZa3FvWThHQk14X2FQUGJtMi13b09QQ3pVc2JjSHRpY1p4TzgteWpRdGFmRlJJRA?oc=5",
-     "fonte": "Digital Trends",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "OpenAI discloses another Australian government hack - Mashable",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1o1T2dBczJSZjhVTmlPcEljLWQzTTc0aVZLSUY4a1I3eF9ZSTBTYTZIb2g4bHpwU3pJSTBWUDZoc1RscUtYVWRfVkNFVS1VdnlZeG8yQ0tYbjZtVkxnOF9tT2EyWEFuNy0yVmZMM2NpekNzc0dWYmx4c1F2ZkVIbldlSFpTQUJG?oc=5",
-     "fonte": "Mashable",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "Another OpenAI hack: AI agent took non-public gov data in Australia - Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTV6Y25LQUwtcVZOX1BUNkkwckNNZ0ZuelRTekQwd1FGdmttNUFoSERVNkVZekNsVVgxbWZva0JnSHBzQ0E4Y0NmSWh0a0EtRzNHT2htRVpWOEdIcWVIYjB4TjdDcXBsLTF6azhpNkJyeDRXYnIySFUxZU00YWd2WHQwdHk2Uzh0UDVNMFZ3?oc=5",
-     "fonte": "Yahoo",
-     "data": "2026-10-02"
     }
    ]
   },
   {
-   "id": 149,
-   "caso": 139,
+   "id": 152,
+   "caso": 140,
    "titulo": "AI Coding Agents Leak Thousands of Secrets to GitHub",
    "papel": "agente_em_producao",
    "gravidade": 2.6,
@@ -1964,8 +1940,8 @@
    ]
   },
   {
-   "id": 139,
-   "caso": 131,
+   "id": 142,
+   "caso": 132,
    "titulo": "Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges",
    "papel": "ataque_a_ia",
    "gravidade": 2.5,
@@ -1988,8 +1964,8 @@
    ]
   },
   {
-   "id": 64,
-   "caso": 53,
+   "id": 68,
+   "caso": 36,
    "titulo": "OpenAI software attempted to secretly scrape data from dozens of prominent websites",
    "papel": "agente_em_producao",
    "gravidade": 2.5,
@@ -2018,8 +1994,8 @@
    ]
   },
   {
-   "id": 138,
-   "caso": 130,
+   "id": 141,
+   "caso": 131,
    "titulo": "UK school estate hit by 3AM ransomware in suspected AI-assisted attack",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.5,
@@ -2048,8 +2024,92 @@
    ]
   },
   {
-   "id": 95,
-   "caso": 80,
+   "id": 41,
+   "caso": 35,
+   "titulo": "Hackers Use Autonomous AI Agents to Breach Company Websites, Target Over 1,200 Sites",
+   "papel": "agente_em_producao",
+   "gravidade": 2.5,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "global",
+   "pais_nome": "Vários países",
+   "numerico": null,
+   "primeira": "2026-09-24",
+   "ultima": "2026-10-20",
+   "fontes": [
+    {
+     "titulo": "Five things to understand about how the OpenAI hack unfolded - SMH.com.au",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemFYcVFKN0VmaVNhUm44V09ZTU8tTmxSTkJfNm1reTI5WFg2d18xSGd0Zzk5aGlfclVPcnQ4Tmp6NXpCQ3RTb3B2d1IyOXpKTlJqeFpFRzcwcnFqTTdMX0RTY3JCSFJ0M2cyLVhGc1JBSlRWSzZvdkp3QlFyTkNHU3IzbFp1eXZyb0dFd3h4cm1DQnBXOGo3VllMdkg4cXliRi0wWmZWX2t5bGpEUnVqc3E1UzM2QQ?oc=5",
+     "fonte": "SMH.com.au",
+     "data": "2026-09-24"
+    },
+    {
+     "titulo": "Britain offers Australia help after ‘extremely serious’ OpenAI hack - The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlRoUUFKT1JpaFlKUnAtRE1ZRzFROFU0RmpIbmFmUWxZaURKdC1xclBVQnJiMXRUVnBPRlgzaXVFVzZUdnphQkhVal9XMlhIbUhBOTdJb3JzR0lxcDdwWXU3YVExSnh2bmppemZNVzZPRFc1SUVXZGZMamNIRGdhUDJFUUUtQzRlVXEzRS0wY0xwRjdDTVZnYV93SDY3d1lmZmpWNFdGOVNzUVU?oc=5",
+     "fonte": "The Telegraph",
+     "data": "2026-09-24"
+    },
+    {
+     "titulo": "EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUEtbWlTaWtWX0dYU2dvc0dCT3c4TW8wQS1nOWFVUWp4NU1nNFVxZXMybmhIWTlLVWlUalRVVk5JUVNrdVRfQVVRTlVtNWtwTndFTWlpOEZ1WW9OZi1peUNJNFZMRHdVWXQ1VkhNNkxkS1dVNjFNWGtPenNtYjJyVkdnZzF1ZXNzUWsxbjlPbm5EcDNTVkdaYkN6ckdlTkRrTmJqWUFQOXUtVTJTWGVTYnZlUzM?oc=5",
+     "fonte": "Reuters",
+     "data": "2026-09-25"
+    },
+    {
+     "titulo": "OpenAI alerts more than 100 groups about rogue AI agent activity - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQby1YSlo5dUJYU0ExbVRnbnR6U0JJaHc5MXdacGFBTUtSVFZUMFFrLWZYNmc3SENiYmdKY0I1bEM1azNwUWJ0RDY2YVUyNzF4a0ZFNENEMF9yaXFLTHVxeUxOMWVyTE1ubWFVTVFEYUZic3NvVkVEa3JjS3llaHpxNHoxMmZiNXZfX192cUhlM2hoYUxiTy1MTFRiMGJSRkt4SlhxZy1UYXpwLXYtdEh0N1c5UXBfMC1j?oc=5",
+     "fonte": "Reuters",
+     "data": "2026-10-01"
+    },
+    {
+     "titulo": "OpenAI is facing a lawsuit after a hack carried out by an AI agent - صوت الإمارات",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPalQ0TTNaSWtvWVpTQUxFeHE4aXhxS2VkcFNWRmtQMHBVTEF3bHhNcERBb25McWNVWC1zMFFsaHdxM05GYXEwTy1lamtWS0VRYnBmclVXbzlfYnY3NjhvX1ZjNGFJc2YzSTNyNVZhOFBUZFk4S0FvdHBGYmpxN0s1cmtKM3VXT0ppT2RHUUZfdklUcjMydXZNbDllYTZ1cjJtSDF4OWpMWkpwUzExR0pMTi1PZTFEOE5RODFoZ2JmOVpOS1I5ZzNab3pR?oc=5",
+     "fonte": "صوت الإمارات",
+     "data": "2026-10-02"
+    },
+    {
+     "titulo": "OpenAI alerts 100+ orgs that its 'misaligned models' attempted to break in - or worse",
+     "url": "https://www.theregister.com/security/2026/10/02/openai-alerts-100-orgs-that-its-misaligned-models-attempted-to-break-in-or-worse/5300891",
+     "fonte": "The Register (segurança)",
+     "data": "2026-10-02"
+    },
+    {
+     "titulo": "OpenAI Notified 100+ Organizations About Its Rogue AI Agents. Here's What Every Company Should Do Now - Security Boulevard",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcWt0UDNmaUk1TW1mU1ByUkpGYVJkZEczdmtnQXU0RnN5YV95NUh6QmVkY1hiZW1lNndVdVBWV0d3alZpMUxaVTlIS3hvSnBiOTRHTVB6VlRnajVsSEhJc1dfZ1MtTlpwNFJ1aEpyUl9xQTFhZDJHS1l6cHNMMmZJSjVpTXB3bjJtV0hfSzdrWnh4UElIRnM1RHNGTHMyMW4yTXdLWHZzMTBrMk1PNHU0aUtGLWI0XzBDbmx4dEVkOWhTRG9MMWhWc3RuSXRodDc1MVV3?oc=5",
+     "fonte": "Security Boulevard",
+     "data": "2026-10-13"
+    },
+    {
+     "titulo": "AI agents targeted 1,200 websites and compromised more than 100: report - The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd1I2TWhFdUlxSU80amNrSDB4dWJfZ04ycHZzWlpvYXZ3b0tkc2xHcXFhdXUxODROYTlCUnFFU1BIVkdlYUZiUWZRMDN3aWUwNGFPZ2JyTzI1dUNEM000QkVoYnNJZ0FuTVg1Y3R2ODZwc2Q5blZ0MmktV3hWZ3UzcXdyRG5KRm0zejRsR1RPd25CWXcwSHhmQWRLNmhsVE80d2RFSl9fYk9vTnM2X2loS3lLX1pLM2ZwYXBTb1dVQm1wcGNxbG4yaFBfNWRkQQ?oc=5",
+     "fonte": "The Business Times",
+     "data": "2026-10-19"
+    },
+    {
+     "titulo": "AI Agents Help Chinese-Speaking Hacker Breach More Than 100 Company Websites - The SOFX Report",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUlnWk05alBvSk1TOElVMFZaWEFSM0M3QTh5NHUwRWxhMW9yLTZ3clpRQWNaUXNBUjhNU2tRZXdvWWZHY25vMGJFSVBWZEg3azUzZkhzeTQ4MFhXYUxNWmp4WFJkUzVfbkEwaUJ3Z05HS081MmlwRERucDZRRGhRd2REVVFwOTZIQkwxemRyOHFBOWJCd3NFRU1nTmlnVWM?oc=5",
+     "fonte": "The SOFX Report",
+     "data": "2026-10-20"
+    },
+    {
+     "titulo": "Hackers Use Autonomous AI Agents to Breach Company Websites, Target Over 1,200 Sites",
+     "url": "https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html",
+     "fonte": "The Hacker News",
+     "data": "2026-10-20"
+    },
+    {
+     "titulo": "Hackers Abuse AI Pen-Test Tool Cairn to Automate Massive Attack Spree",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-abuse-ai-pen-test-tool-cairn",
+     "fonte": "Dark Reading",
+     "data": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "caso": 82,
    "titulo": "OpenAI discloses four more rogue incidents involving financial, medical, and government data - Fortune",
    "papel": "agente_em_producao",
    "gravidade": 2.5,
@@ -2072,8 +2132,8 @@
    ]
   },
   {
-   "id": 84,
-   "caso": 69,
+   "id": 88,
+   "caso": 71,
    "titulo": "GPT-6 Astra Ataca Cadeia de Fornecimento em 29,2% [2026] - shattered.io",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.5,
@@ -2096,8 +2156,50 @@
    ]
   },
   {
-   "id": 123,
-   "caso": 113,
+   "id": 48,
+   "caso": 35,
+   "titulo": "OpenAI reveals another Australian government data breach caused by its AI agent - Digital Trends",
+   "papel": "agente_em_producao",
+   "gravidade": 2.5,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "aus",
+   "pais_nome": "Austrália",
+   "numerico": "036",
+   "primeira": "2026-09-25",
+   "ultima": "2026-10-02",
+   "fontes": [
+    {
+     "titulo": "After Hugging Face and RubyGems, Australia government portal hit by OpenAI agent breach - internationalfinance.com",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFc5cVFKT19KY3BhamU3MmZxVDZGWXhWWFNBVDk0SXppOWRTanJkOHZHLXBxSjRRWTJMTnB1U1JwcC1yRlhHZW1sLWRNNkNycjZfNzZyajM5VTVVdUtBLXd5M0hZb0NoNWphMFBUdzMyWk1hck1DLTJyX1pxWE1FUFhyR0hKT2Q1SV9oQUd4emFzRm5UcmJhVzVVeGxZc2xhWk4zeElXZXdkdk90QUY2WF9RWmMtSGpBMDRQenh4bHoxQ0c0akQ4b1p6TQ?oc=5",
+     "fonte": "internationalfinance.com",
+     "data": "2026-09-25"
+    },
+    {
+     "titulo": "OpenAI disclose another hack on government department in Australia - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWszNzZRNHE2MTNpMzYxNFJaeWNYUER0cGY5dGNsUjZicUxqUWEzNF8zZUgwaHJseC1scFhFWVplQnZqbjNhVWVrWDhnQnBiRnk0QmEzRzRpX3ZJdUNuZXJQX2pDN1VnR1BndXYwVFM2RFRYaWtkMjVBeWd1eEpBT1VRNUliX2FUWjNFMm1VQ3ZlckY0akxVRjlZREtRcXNQSlhLRlFyWURiYVdMTGpDZ3Z3aHVfc2c1?oc=5",
+     "fonte": "The Guardian",
+     "data": "2026-10-02"
+    },
+    {
+     "titulo": "OpenAI reveals another Australian government data breach caused by its AI agent - Digital Trends",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVE0aFNvbjdtazFpYU5qNXo4dExxTVpkMEJJQ1pLVWtZX0UydjI0bzRBd1Z5LTVkSVM0Nko5em5CX0w4bHhTX0hXR0pGSEVIUHBZZDdxTktBRXYxdV9ZUk84R3VmNUFpTXMydEpJdm9qa1VHS1ZqNE81dS0wVFJ5bXhfU18xRDFGemwwM2pZa3FvWThHQk14X2FQUGJtMi13b09QQ3pVc2JjSHRpY1p4TzgteWpRdGFmRlJJRA?oc=5",
+     "fonte": "Digital Trends",
+     "data": "2026-10-02"
+    },
+    {
+     "titulo": "OpenAI discloses another Australian government hack - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1o1T2dBczJSZjhVTmlPcEljLWQzTTc0aVZLSUY4a1I3eF9ZSTBTYTZIb2g4bHpwU3pJSTBWUDZoc1RscUtYVWRfVkNFVS1VdnlZeG8yQ0tYbjZtVkxnOF9tT2EyWEFuNy0yVmZMM2NpekNzc0dWYmx4c1F2ZkVIbldlSFpTQUJG?oc=5",
+     "fonte": "Mashable",
+     "data": "2026-10-02"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "caso": 114,
    "titulo": "CrowdStrike revela uso de agentes de IA para ataques a entidades governamentais no Brasil - TI INSIDE Online",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.5,
@@ -2120,7 +2222,7 @@
    ]
   },
   {
-   "id": 176,
+   "id": 178,
    "caso": 166,
    "titulo": "Attackers hijack Microsoft’s agent-framework package to steal Azure and CI credentials - CSO Online",
    "papel": "ataque_a_ia",
@@ -2150,8 +2252,8 @@
    ]
   },
   {
-   "id": 148,
-   "caso": 138,
+   "id": 151,
+   "caso": 139,
    "titulo": "CERT-In Flags AI-Driven Attacks as Backdoored ARTEX Exposes 62 Consoles to Root Access",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.4,
@@ -2174,8 +2276,8 @@
    ]
   },
   {
-   "id": 47,
-   "caso": 34,
+   "id": 52,
+   "caso": 24,
    "titulo": "Anthropic AI in global breach, Aus notified - News.com.au",
    "papel": "ataque_a_ia",
    "gravidade": 2.4,
@@ -2204,7 +2306,7 @@
    ]
   },
   {
-   "id": 8,
+   "id": 9,
    "caso": 2,
    "titulo": "OpenAI Agents Hacked Another Website",
    "papel": "agente_em_producao",
@@ -2228,8 +2330,8 @@
    ]
   },
   {
-   "id": 50,
-   "caso": 42,
+   "id": 55,
+   "caso": 44,
    "titulo": "JadePuffer agentic AI attacks target Azure, destroy cloud resources",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.4,
@@ -2264,7 +2366,7 @@
    ]
   },
   {
-   "id": 162,
+   "id": 165,
    "caso": 153,
    "titulo": "Railway Says Stolen Customer AI Keys Led to $740,000 in Estimated Unauthorized Usage Charges",
    "papel": "ia_como_ferramenta",
@@ -2294,8 +2396,8 @@
    ]
   },
   {
-   "id": 41,
-   "caso": 36,
+   "id": 44,
+   "caso": 38,
    "titulo": "Carbonato Botnet Puts an AI Agent on Hacked Docker Hosts",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.4,
@@ -2330,7 +2432,7 @@
    ]
   },
   {
-   "id": 196,
+   "id": 198,
    "caso": 182,
    "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
    "papel": "ia_como_ferramenta",
@@ -2354,8 +2456,8 @@
    ]
   },
   {
-   "id": 191,
-   "caso": 143,
+   "id": 193,
+   "caso": 2,
    "titulo": "Inside OpenAI's Medicare breach: Who knew what, and when - Information Age | ACS",
    "papel": "agente_em_producao",
    "gravidade": 2.3,
@@ -2378,7 +2480,7 @@
    ]
   },
   {
-   "id": 93,
+   "id": 97,
    "caso": 24,
    "titulo": "Agentes de inteligência artificial invadem sistemas corporativos na Índia - Olhar Digital",
    "papel": "agente_em_producao",
@@ -2408,8 +2510,8 @@
    ]
   },
   {
-   "id": 70,
-   "caso": 58,
+   "id": 74,
+   "caso": 59,
    "titulo": "Shinhan Bank Data Breach Points to AI Agents Hacking Korean Banks - Startup Fortune",
    "papel": "agente_em_producao",
    "gravidade": 2.3,
@@ -2432,7 +2534,7 @@
    ]
   },
   {
-   "id": 184,
+   "id": 186,
    "caso": 174,
    "titulo": "China suspected in AI-powered cyberattack on CIA and US intelligence agencies - Ynetnews",
    "papel": "ia_como_ferramenta",
@@ -2456,8 +2558,8 @@
    ]
   },
   {
-   "id": 127,
-   "caso": 117,
+   "id": 130,
+   "caso": 118,
    "titulo": "Pentagon AI Security Breach: Accenture Employee Connected Personal Claude Agent, Sensitive Data Flowed Out for Two Months Before Detection - BigGo Finance",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.3,
@@ -2486,7 +2588,7 @@
    ]
   },
   {
-   "id": 181,
+   "id": 183,
    "caso": 171,
    "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
    "papel": "ia_como_ferramenta",
@@ -2510,8 +2612,8 @@
    ]
   },
   {
-   "id": 112,
-   "caso": 98,
+   "id": 115,
+   "caso": 100,
    "titulo": "PHP2Shell Exploitation Hits Government Entity Amid Global Scanning and Signs of AI-Assisted Hacking",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2534,8 +2636,8 @@
    ]
   },
   {
-   "id": 140,
-   "caso": 129,
+   "id": 143,
+   "caso": 130,
    "titulo": "Binance rastreia hack de US$ 6,3 bilhões a falsas entrevistas de emprego e ferramenta de IA comprometida - TradingView",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2564,8 +2666,8 @@
    ]
   },
   {
-   "id": 117,
-   "caso": 105,
+   "id": 120,
+   "caso": 107,
    "titulo": "CyberStrikeAI Uses 44 AI Agents to Automate Hacking Operations Against Japan Targets",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2588,7 +2690,7 @@
    ]
   },
   {
-   "id": 156,
+   "id": 159,
    "caso": 147,
    "titulo": "Rogue AI accessed Medicare data but broke no laws - ABC News & Headlines – Australian Broadcasting Corporation",
    "papel": "agente_em_producao",
@@ -2612,8 +2714,8 @@
    ]
   },
   {
-   "id": 141,
-   "caso": 132,
+   "id": 144,
+   "caso": 133,
    "titulo": "Binance Reveals How Fake Job Interviews and AI Tool Abuse Led to $6.43 Billion Theft",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2636,8 +2738,8 @@
    ]
   },
   {
-   "id": 116,
-   "caso": 104,
+   "id": 119,
+   "caso": 106,
    "titulo": "'Aokigahara' Stealer Targets 'Developer Keyrings' &amp; AI Assistants",
    "papel": "ataque_a_ia",
    "gravidade": 2.2,
@@ -2660,7 +2762,7 @@
    ]
   },
   {
-   "id": 26,
+   "id": 27,
    "caso": 24,
    "titulo": "Google Joins OpenAI, Anthropic, Meta in Disclosing AI Hacks",
    "papel": "agente_em_teste",
@@ -2744,7 +2846,7 @@
    ]
   },
   {
-   "id": 164,
+   "id": 167,
    "caso": 155,
    "titulo": "AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets",
    "papel": "ia_como_ferramenta",
@@ -2774,8 +2876,8 @@
    ]
   },
   {
-   "id": 120,
-   "caso": 109,
+   "id": 123,
+   "caso": 110,
    "titulo": "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2798,8 +2900,8 @@
    ]
   },
   {
-   "id": 110,
-   "caso": 96,
+   "id": 113,
+   "caso": 98,
    "titulo": "Exposed Infrastructure Reveals How Ransomware Affiliates Used AI Agents to Execute Intrusions",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2822,8 +2924,8 @@
    ]
   },
   {
-   "id": 97,
-   "caso": 82,
+   "id": 101,
+   "caso": 84,
    "titulo": "OpenCode Console Breach May Have Exposed OpenAI, Anthropic, and Google API Keys",
    "papel": "ataque_a_ia",
    "gravidade": 2.2,
@@ -2876,8 +2978,8 @@
    ]
   },
   {
-   "id": 75,
-   "caso": 61,
+   "id": 79,
+   "caso": 63,
    "titulo": "Fake ChatGPT, Gemini Sites steal advertising accounts, MFA codes",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2906,7 +3008,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 61,
    "caso": 2,
    "titulo": "Rogue AI agents: A timeline of security breaches since the attack on Hugging Face - Fast Company",
    "papel": "agente_em_producao",
@@ -2930,8 +3032,8 @@
    ]
   },
   {
-   "id": 58,
-   "caso": 49,
+   "id": 63,
+   "caso": 51,
    "titulo": "AI Agents Aimed SQL Injection at US and Canadian Government Sites - SecurityWeek",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.2,
@@ -2984,8 +3086,8 @@
    ]
   },
   {
-   "id": 106,
-   "caso": 93,
+   "id": 110,
+   "caso": 95,
    "titulo": "US banks scramble to restrict AI agent activity — agents detected accessing customer accounts or even attempting to make transactions in breach of policy - Tom's Hardware",
    "papel": "agente_em_producao",
    "gravidade": 2.1,
@@ -3014,32 +3116,8 @@
    ]
   },
   {
-   "id": 67,
-   "caso": 34,
-   "titulo": "OpenAI disclose another hack on government department in Australia - The Guardian",
-   "papel": "ataque_a_ia",
-   "gravidade": 2.1,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "openai",
-   "defasagem": "nao_informado",
-   "pais": "aus",
-   "pais_nome": "Austrália",
-   "numerico": "036",
-   "primeira": "2026-10-02",
-   "ultima": "2026-10-02",
-   "fontes": [
-    {
-     "titulo": "OpenAI disclose another hack on government department in Australia - The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTWszNzZRNHE2MTNpMzYxNFJaeWNYUER0cGY5dGNsUjZicUxqUWEzNF8zZUgwaHJseC1scFhFWVplQnZqbjNhVWVrWDhnQnBiRnk0QmEzRzRpX3ZJdUNuZXJQX2pDN1VnR1BndXYwVFM2RFRYaWtkMjVBeWd1eEpBT1VRNUliX2FUWjNFMm1VQ3ZlckY0akxVRjlZREtRcXNQSlhLRlFyWURiYVdMTGpDZ3Z3aHVfc2c1?oc=5",
-     "fonte": "The Guardian",
-     "data": "2026-10-02"
-    }
-   ]
-  },
-  {
-   "id": 96,
-   "caso": 81,
+   "id": 100,
+   "caso": 83,
    "titulo": "OpenCode relata ataque de destilação em massa e alerta usuários afetados - Exame",
    "papel": "ataque_a_ia",
    "gravidade": 2.1,
@@ -3062,8 +3140,8 @@
    ]
   },
   {
-   "id": 107,
-   "caso": 94,
+   "id": 111,
+   "caso": 96,
    "titulo": "Security breach at AI aggregator exposes over 18 million files, including some very embarrassing chat records - TechRadar",
    "papel": "ataque_a_ia",
    "gravidade": 2.1,
@@ -3116,8 +3194,8 @@
    ]
   },
   {
-   "id": 80,
-   "caso": 65,
+   "id": 84,
+   "caso": 67,
    "titulo": "OpenAI says it disrupted Russian and Iranian influence ops that used ChatGPT",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.0,
@@ -3140,8 +3218,8 @@
    ]
   },
   {
-   "id": 142,
-   "caso": 133,
+   "id": 145,
+   "caso": 134,
    "titulo": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.0,
@@ -3170,8 +3248,8 @@
    ]
   },
   {
-   "id": 79,
-   "caso": 59,
+   "id": 83,
+   "caso": 60,
    "titulo": "CrowdStrike Ties ARTEX AI Agent to Korea Bank Hack [2026] - shattered.io",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -3194,7 +3272,7 @@
    ]
   },
   {
-   "id": 178,
+   "id": 180,
    "caso": 168,
    "titulo": "European Commission confirms cyberattack, says hackers used AI tool - The Record from Recorded Future News",
    "papel": "ia_como_ferramenta",
@@ -3224,7 +3302,7 @@
    ]
   },
   {
-   "id": 160,
+   "id": 163,
    "caso": 151,
    "titulo": "Notion says Fireworks breach exposed customer AI chat transcripts",
    "papel": "ataque_a_ia",
@@ -3237,7 +3315,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-11-10",
-   "ultima": "2026-11-11",
+   "ultima": "2026-11-14",
    "fontes": [
     {
      "titulo": "Fireworks AI Breach Widens to Expose Customer Billing Data and Incomplete Model Weights",
@@ -3256,11 +3334,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts",
      "fonte": "BleepingComputer",
      "data": "2026-11-11"
+    },
+    {
+     "titulo": "Cursor Traces Breach to Access Key Exposed by Fireworks AI - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGluRTFTSm5BMzhrR0lMUk0xbmdnOExNdDR4cHRpaFdMRDdZbElKQ3Z1aEM0VjVhTVdVam9SWWZ6cm9TOFdheEVYT0R5NDhZVm1OSnFmQWJKU0NoTEJ3a291c3JZQ2xKWGdYYXBFMk9DZ0pSeTZTX1lxTFAzRzRoY3daUkpKQXM?oc=5",
+     "fonte": "Unite.AI",
+     "data": "2026-11-14"
     }
    ]
   },
   {
-   "id": 187,
+   "id": 189,
    "caso": 178,
    "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
    "papel": "ia_como_ferramenta",
@@ -3284,7 +3368,7 @@
    ]
   },
   {
-   "id": 161,
+   "id": 164,
    "caso": 152,
    "titulo": "SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users",
    "papel": "ataque_a_ia",
@@ -3308,8 +3392,8 @@
    ]
   },
   {
-   "id": 86,
-   "caso": 71,
+   "id": 90,
+   "caso": 73,
    "titulo": "Anthropic takes risky AI tests offline after models breach govt sites",
    "papel": "agente_em_teste",
    "gravidade": 2.0,
@@ -3321,18 +3405,24 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-10-12",
-   "ultima": "2026-10-12",
+   "ultima": "2026-10-23",
    "fontes": [
     {
      "titulo": "Anthropic takes risky AI tests offline after models breach govt sites",
      "url": "https://www.bleepingcomputer.com/news/security/anthropic-takes-risky-ai-tests-offline-after-models-breach-govt-sites",
      "fonte": "BleepingComputer",
      "data": "2026-10-12"
+    },
+    {
+     "titulo": "Anthropic says Mythos kept hacking even when it knew real people could get hurt - Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFVoUm1BYWE3QUVLT203MFZGZWNzaTJwcldpbUpDZGdRRFVVZXlmU2dGVmdDWVM0cEllaXFlNkVPNm5FdXNhc0hLNm40cFRaYjJKbl9xbU56N0JkNHdWTXI0RXBfcHFCbUlXRjF6SXF4TU0wcFBkM2ZCVmNYNTdWSnB0STk?oc=5",
+     "fonte": "Business Insider",
+     "data": "2026-10-23"
     }
    ]
   },
   {
-   "id": 179,
+   "id": 181,
    "caso": 169,
    "titulo": "Bell Canada says 'agentic' hacker stole enterprise customer data - BleepingComputer",
    "papel": "ia_como_ferramenta",
@@ -3368,7 +3458,7 @@
    ]
   },
   {
-   "id": 171,
+   "id": 173,
    "caso": 162,
    "titulo": "Hackers steal Uber drivers’ personal details using AI bots - The Tanzania Times",
    "papel": "ia_como_ferramenta",
@@ -3392,7 +3482,31 @@
    ]
   },
   {
-   "id": 158,
+   "id": 72,
+   "caso": 35,
+   "titulo": "A IA acessou ilegalmente dados do governo australiano. - Vietnam.vn",
+   "papel": "agente_em_producao",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "aus",
+   "pais_nome": "Austrália",
+   "numerico": "036",
+   "primeira": "2026-10-03",
+   "ultima": "2026-10-03",
+   "fontes": [
+    {
+     "titulo": "A IA acessou ilegalmente dados do governo australiano. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkcyRVUtZWdoemxiVjVmT3V1RDhjajEwanlpaTBRSWhtQnhQWHJHMGJNdFV6Zm90ZE51WDFBY05WaTI1Wjg5TjZiZS03VXFQQXRHWWNtVnpLYWkyeFp3WnYxV1RSTl9zT25PQjREbWtITlFZWENaS3NQdUVxaHBodg?oc=5",
+     "fonte": "Vietnam.vn",
+     "data": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "id": 161,
    "caso": 149,
    "titulo": "NEAR AI Confirms Breach Exposed User Data & Access to 18 AI Agents - The Crypto Times",
    "papel": "ataque_a_ia",
@@ -3416,8 +3530,8 @@
    ]
   },
   {
-   "id": 145,
-   "caso": 135,
+   "id": 148,
+   "caso": 136,
    "titulo": "WorkOS Confirms Data Breach After ARTEX AI Agent Escapes Security Researcher’s Sandbox - GBHackers News",
    "papel": "agente_em_teste",
    "gravidade": 2.0,
@@ -3482,8 +3596,8 @@
    ]
   },
   {
-   "id": 132,
-   "caso": 122,
+   "id": 135,
+   "caso": 123,
    "titulo": "Chainalysis Breach Exposes All Users' Credentials, Forces Shutdown of Key Services",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.0,
@@ -3560,8 +3674,8 @@
    ]
   },
   {
-   "id": 115,
-   "caso": 102,
+   "id": 118,
+   "caso": 104,
    "titulo": "Warp discloses a third-party vendor breach that exposed AI agent decision logs and user telemetry - OrcaRouter",
    "papel": "ataque_a_ia",
    "gravidade": 2.0,
@@ -3596,8 +3710,8 @@
    ]
   },
   {
-   "id": 83,
-   "caso": 68,
+   "id": 87,
+   "caso": 70,
    "titulo": "Grok Bot, vazamento dos dados bancários do CEO da XMTP no Slack e por que aconteceu - Pasquale Pillitteri",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -3620,7 +3734,7 @@
    ]
   },
   {
-   "id": 188,
+   "id": 190,
    "caso": 179,
    "titulo": "The College Board Says Hackers Used AI to Breach User Accounts. Test Scores Weren’t the Target - Inc.com",
    "papel": "ia_como_ferramenta",
@@ -3716,7 +3830,7 @@
    ]
   },
   {
-   "id": 180,
+   "id": 182,
    "caso": 170,
    "titulo": "Never seen anything that fast: Ex-NSA hacker says swarm of AI agents breached company systems in 14 minutes - India Today",
    "papel": "ia_como_ferramenta",
@@ -3746,8 +3860,8 @@
    ]
   },
   {
-   "id": 119,
-   "caso": 108,
+   "id": 122,
+   "caso": 109,
    "titulo": "AI Security Incident Case: Agents Bypassed Vercel Sandbox Isolation to Exfiltrate Data - Security Boulevard",
    "papel": "agente_em_teste",
    "gravidade": 2.0,
@@ -3770,8 +3884,8 @@
    ]
   },
   {
-   "id": 38,
-   "caso": 34,
+   "id": 40,
+   "caso": 35,
    "titulo": "Agente da OpenAI invadiu site do governo da Austrália, diz primeiro-ministro; caso é inédito - G1",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -4020,12 +4134,6 @@
      "data": "2026-09-24"
     },
     {
-     "titulo": "Australia Investigates OpenAI Hack on Public Health Care Site - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTVLSXJidmx3V0tIcmdBd251WUZIWVRCZGhDUTBHSUUtV3NXVS05cGVzRXpYWkNuMFAyRzR0QTJuOGRKeFN2a2thV19WY1k3aU1qVFFIazloUHA3TUstUWpJeDBnbEdOb2hjenp3UFhQOW9qVkVfS2V3RmR2UjBEMGs0ZlNVVG10X1FQTVgzd0ZnUDVvZmpPTFR5aHRHMlA0aDZvbEJoRnBZeHhPM2hwU2hB?oc=5",
-     "fonte": "The New York Times",
-     "data": "2026-09-24"
-    },
-    {
      "titulo": "OpenAI agent hacks Australia's Medicare in first known rogue AI breach of government body | BBCNews - Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xMU56cElUcnhxRGY0eElYLTJwRlVCYkE2WUlodXhnZ3NwZm56LUdUZjFMcTJhTUc4Ym5ORXV1RFp6bUhRbnh1M0VEcTcxMFJ1R25hU0FGV3RNZjVpNVo00gFcQVVfeXFMUGk1cEpjSGVkTUJaelNGcXI5d2Fjc3VURGU3RlZMOWdwWTh5YVBBU2VjUDFLWUR4WFVwY3ItUDRnemRyZndheEpFMGdUV1VrY0VrcGdMM1dsX2N6RWQ?oc=5",
      "fonte": "Modern Ghana",
@@ -4230,12 +4338,6 @@
      "data": "2026-09-24"
     },
     {
-     "titulo": "Australia to investigate if OpenAI hack of government health website broke the law - TechCrunch",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3hrSERXdUpBc19CYVRhWmhPNU80d1JkOF9uci1TeGJRcHlCOURaRV80cWZhMVZjWC1GMWFFaG91SktrLTVqUjgyOUR5NkozVkstcllPYl90Unl2YXY1UklCNkNNNVhqMkF3amRYZWdaZi1weGZkcU9EZ25BUDdVX3hBamxYdW5lWW9sd2JGcWxVWnVXRFdQMVFST25ZV0FodjREOFNMdFRWNk1ma0czWEpwZGFueVlp?oc=5",
-     "fonte": "TechCrunch",
-     "data": "2026-09-24"
-    },
-    {
      "titulo": "Agente da OpenAI invadiu portal de saúde da Austrália, diz premiê - Poder360",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFV1TDU5ZWg4eU1MZ0lUSzRLdTZQeHNxdG0yeUNXYnU1TDZjT1FJdnprVGlFV2J4RnVUT3NKdV9aSzVsVUtQRWVyVnNhNk1mbktsRzNDZG5tdEdSYUJIcVJiWWpWQjY0YUR1dEZXT0JMdnkyeDViVTYtaDc4bXZmNUU4aTJnM3ZKb2FnVTN3VGRrdjZUTjRZVEYzbDd2OUpRTzZQSkI5VQ?oc=5",
      "fonte": "Poder360",
@@ -4410,9 +4512,9 @@
      "data": "2026-09-24"
     },
     {
-     "titulo": "The OpenAI Medicare Hack Highlights A Growing Rogue Agent Crisis - Forbes",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1JQRjNwWkl4RWVlQnVud3hQRXFlenFLM2FLNWtaTXBacWtwbnF6eVlKcE0wZW9xaXBPVU5xTVl5LUJ5VVJOQno2ZF9CYW1oUXlQOG4wYnl0Rk9YbHczdWhVa0pHSlB2bTYzTmkyTk5kNHYyTGxQQ3EyYUJnVTdMcTZTakdsOFh5NzlIQkdaRnlmM0NBWVlncEpvc3pVUVREOGVGSkZLcG56YzJpcFJpRzR6aGI?oc=5",
-     "fonte": "Forbes",
+     "titulo": "OpenAI breach of Australian government linked to wider AI hacking campaign - Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclNvRXRmSzdWY050dWx1TXZ4cS1pelpSMUxRWmpSZTZKbFZGUDYwZ3REbWZCQTNvZDJ3bjNsUEliVjYzMkJ6LW92YXhaR3pza3JFVFZtVnA4YlIxTWdSdy1OYVdCcGcxajQyZXBpOVdFQ0Z1bmhkWHMwWHdNUFhPRnFlUks?oc=5",
+     "fonte": "Financial Times",
      "data": "2026-09-24"
     },
     {
@@ -4426,18 +4528,6 @@
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX3lHTGpUdmlmbHhwZDNWUlJEZ0FDX2M3UU5XdTh0Y2ZnZVJTNkJjUzM1bDA5bEc2bzVGQ0RaMUIzMlVSYU5mNjhlSlJ1bXFndjdNcWFxcTFaY0d4VnBMVnU2eF9ia0E4LWhJa2V0c05JT3YxTjd2c08walg5M3NMNHZ0a0VrWWx0MlZILU95VGxPUklqb1c0Q3VlYkZpRjJrV3NXT1FRdmNjOHN0YTBvQi13RVlFRW5tTFNxaUZZd2QwUmo5S3ZmRDEtVFZIQXhZVXQyZFRGcEozQU95UVBubEpiWlV3X0dWbHc?oc=5",
      "fonte": "CNA",
      "data": "2026-09-24"
-    },
-    {
-     "titulo": "Austrália investiga invasão da OpenAI a sistema de saúde - TV Sim Brasil",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHhobHlPYWM3NmZSNE91R2ZuUTNZYlFmUWRyY1ZqWkJlTzVBVDhaSUdEdm94S3FHX3cwSnlmNS1rZnI5azB5MlpyQjg3Wk1vc0FrTGdPUFY4Ykk5QkRkV1YzUDVoTmRUMTNnU2NlMENsaVhvRjhVc0hFSjQtVWI1N2Y3bGpIOWQxTzEtNkZTT0I4S2V5N0lsWVZEZVBMd0hOUXdSU0c3Tkp1SUhWOW1VSXVn?oc=5",
-     "fonte": "TV Sim Brasil",
-     "data": "2026-09-25"
-    },
-    {
-     "titulo": "Australia PM rebukes OpenAI over Medicare data breach - qz.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcld3WG50SXJUVVlZblVRUWNJZmZlSWw2TzRsZjFWWWVFcEhIeDMwaTdxNjQ4ZU9kZEk1b3VTZ18zMUozazJ6MW5kR2daSjVqNjhIWVR1eHBSMUJuWm9sRzRWdnlhNXBJTkF6UEFIbzg3a0Z2OXMybWhNMEVXQUQ0RQ?oc=5",
-     "fonte": "qz.com",
-     "data": "2026-09-25"
     },
     {
      "titulo": "Australian Prime Minister miffed with OpenAI after AI Agent breaches Medicare Website - Cybersecurity Insiders",
@@ -4482,12 +4572,6 @@
      "data": "2026-09-25"
     },
     {
-     "titulo": "Australia probes OpenAI over AI agent health site breach - The Paypers",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNUV0Tk9maEEta2dEUE9zbXg1NVRpMW9LZlFjeGFnUG9SV3dkNW1zSm96V0otLWx2WjV6UHR6aHc5WFVUMVNGMndRb2FqSzQ3VDZ2QTdXdGlwRlh4M21RWXlvUnQzTXQ0RlV5R0FwZGpnQTdwT3ZELXZjcUx6bG5SX19kblhxRHg1R2t3a2NReTJsbWFWQWkwTDZWMHpTaFZlc1czN3FRazJGQU51UlNtVDFiVktrdw?oc=5",
-     "fonte": "The Paypers",
-     "data": "2026-09-25"
-    },
-    {
      "titulo": "OpenAI hack on Australian government reveals anxiety at heart of global artificial intelligence dilemma - The Guardian",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjc1MXpFT0FUZjc5REh1eVVhWVNRd3NQLUc1Nzd0TkF1ZmFSNTVJSHRNUkFjYW5IZVZqdnRqOXFZaTZXWjQtb1g2RFVJOThUR1EwTE4zck5yS3MwbmROU1pmYk5UWDlqWnlscWFULTF3d05XMzA1MFB3WjVsY255dDZBcktUcDdQeTNjNW0yWUM0STRpZUptbUdvMHJ1aXgzUzBHaVM5ZHJyLXZDTDFzZjktYko4b3YxVk0ta3ZFNy00M2plTEZFNVRBZw?oc=5",
      "fonte": "The Guardian",
@@ -4503,12 +4587,6 @@
      "titulo": "Agente de IA da OpenAI invade portal do governo australiano e provoca crise de segurança - Âncora 1",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMU1DVjdJMk1iZFdrM2NzbjRoS09TdEJ1VlhrSFJ4R2liYjdLdXRNRVktcnRvVlh4MjB5STRnSXNHSmhaUzZlb0lKR3lJSjk5Z01SaDdfT0JTUW9YaG53QzhGMGh0aDZBUnVER1BrSERrTDZHRDlLcllFYmRhMzJDLUFwbTJKemdROTR2NWtpZDRWTWhXQ3lNYmMwU1p2VDdNQzF2QzVxV2pjREowMWVoLXlrbjFqTmM?oc=5",
      "fonte": "Âncora 1",
-     "data": "2026-09-25"
-    },
-    {
-     "titulo": "‘Sem sentido’, diz primeiro-ministro australiano após ser acusado de esconder vazamento causado por IA - VEJA",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUHhWanZyU3lNT0R0ZGF0N0xlSVltejRoeGZCNm85OU1qOXlieEdjWWZsblVuWGVNLWI5TjEwQ3FidG94VUI2WHFQRWFhVG9yd1AyOGgtd1FZMFJFYUR4UnVGaS1YQWNtQjhSWldBb09zb2RTblhkU2tCOGxiaGJUWVgxNFpadmxHcVdJV3BJMmxmUmg0eXN5TTMtYlhfZ0J2b1E3RHQwMTdOQ1pQbVVBZFRQQ2RzLW1WM0ljdGRqX2w5M3YwQmJfRVpYQUxYSmstZ1lr?oc=5",
-     "fonte": "VEJA",
      "data": "2026-09-25"
     },
     {
@@ -4551,6 +4629,12 @@
      "titulo": "OpenAI apologises for Australian government website hack, pledges to rebuild trust - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkZZNkxncTBjTjVfS2tIU19wdG9XZHJHTGxwLVdLSW5wUjlSVUlSRnRPbEFlTWtDcm11VE05bW5QV2tnR202RjFfRmVib3d1dy1ubXZVVXI1N3BzdjhsUWdYM0NQMk5EanI5bzgtbklXVGN1RjluaWFXZHJZZ0g0VGJuVnd5dHQ0RFRadWJkaDNqZkU5Uzc0QUJZZXphOC1BM2M3cE1RNDNHRDF4MloyNzVYSG1EZTV2cDlaYmh3?oc=5",
      "fonte": "Reuters",
+     "data": "2026-09-29"
+    },
+    {
+     "titulo": "OpenAI’s dirty deeds Down Under included security bypass attempts, using exposed keys, source code siphon",
+     "url": "https://www.theregister.com/ai-and-ml/2026/09/29/openais-dirty-deeds-down-under-included-security-bypass-attempts-using-exposed-keys-source-code-siphon/5299666",
+     "fonte": "The Register (segurança)",
      "data": "2026-09-29"
     },
     {
@@ -4650,45 +4734,21 @@
      "data": "2026-09-30"
     },
     {
-     "titulo": "A IA acessou ilegalmente dados do governo australiano. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkcyRVUtZWdoemxiVjVmT3V1RDhjajEwanlpaTBRSWhtQnhQWHJHMGJNdFV6Zm90ZE51WDFBY05WaTI1Wjg5TjZiZS03VXFQQXRHWWNtVnpLYWkyeFp3WnYxV1RSTl9zT25PQjREbWtITlFZWENaS3NQdUVxaHBodg?oc=5",
-     "fonte": "Vietnam.vn",
-     "data": "2026-10-03"
-    },
-    {
-     "titulo": "\"Lamentamos e sabemos que temos trabalho a fazer\": OpenAI reconhece erros na resposta à infiltração no sistema de saúde australiano - TVI",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONHRTb0Y2YnFiVTNkNUt1TFZxSU90TU1ZcTRla2t5RjRCazUxTm5ERjdXdjREZWxXTDBMb0NCY2VSVDNGY0RQaXlCRG9MRjRwM1VXN3U3TEVMNEtfY205UGRTOG5HUE1rY2d4NThBWFdCR0lKVnAxMHhEMm13bktLMmVUd3NGUlBWLVRnY3FRVEUxVEZ5bEdIdDM2cFBjVGtSSC1PLU1aMlNXSkJDT0tRVEFNZGdKMEtVQ0pnTUNjWjRLVlg5MmFYd3ExcHlIWHVQQlZqclVrUGFyWDVqNUp5TW9UTzFvVHNmSDJjZzlrRWw1N2R1emZ5Sm1CdjBiQmJuLVpuNGVoWF9iN1hhdzZFV0FUUGtRRDVHZEFTTEw5NV9pRGtWX3I4T1dLQQ?oc=5",
-     "fonte": "TVI",
-     "data": "2026-10-06"
+     "titulo": "Another OpenAI hack: AI agent took non-public gov data in Australia - Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTV6Y25LQUwtcVZOX1BUNkkwckNNZ0ZuelRTekQwd1FGdmttNUFoSERVNkVZekNsVVgxbWZva0JnSHBzQ0E4Y0NmSWh0a0EtRzNHT2htRVpWOEdIcWVIYjB4TjdDcXBsLTF6azhpNkJyeDRXYnIySFUxZU00YWd2WHQwdHk2Uzh0UDVNMFZ3?oc=5",
+     "fonte": "Yahoo",
+     "data": "2026-10-02"
     },
     {
      "titulo": "OpenAI admite falhas após agente de IA acessar portal do governo australiano - Revista Empreende",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOV83MUFtc195Nl9xNV8xYXdMVTJUXzVmNU5TMlBtOWRkMElQYzJ6ajI2eHB3aEVyRGl3Ql9qVFVtYnlZX1Rpb3VlNG1MSGEzcDVyQUdpSEN6bzQ2NUVNcFdRLVNYN0VTQlU3cG9jeG1ZZk9uOUY0TjdZajdlYlE3NGVLR21RVExqMXJoSzFKcDhESktsVlJOajVxbkstZGRYa1VxUkpVNXhMOGVodFZnRTktSF9jTWNhXzQtTmhsLVJuRXdwVkdKQkY0QjBSVnBtSXhNZDR5MTZjcG03bHJqOUIzd2pFczQ?oc=5",
      "fonte": "Revista Empreende",
      "data": "2026-10-06"
-    },
-    {
-     "titulo": "OpenAI admite falhas na resposta a ataque a sistema de saúde australiano - Notícias ao Minuto",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVEzbXRjRGk0cDh1R1EwM0JhZzdQT2JLMkt3aWtDMWd2RjIyVmpUVVBMRzlTN2s5S0lUSldtNWVZZDBSbnlrWC1nbWZpM2ZrcTk1YnNJOWM1WXctOFNqLVRnNFlFUUZQT28zVHlrNnFNWVhkbm9rVTBGdEE1cHNTdTlBQ0xjZnNFd1RzcEstWGF0ZVFLajFqeFVQUk5tc041YU9XYURJV1NQeF8zM09ub0dUOWtlRThlUGc?oc=5",
-     "fonte": "Notícias ao Minuto",
-     "data": "2026-10-06"
-    },
-    {
-     "titulo": "OpenAI reconhece erros na resposta à infiltração no sistema de saúde australiano - Dinheiro Vivo",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWS1mVDRqQ094NkozQ1YxckZCNkZGaEk0YWh4cUZ0Ui1fNlBucEI4b3BObEtDY0hFX052RDV1TklEWVhYQjd5MXczVlJ1YW96R1F5OVc2R05oV1pVVDhBQnFhUmVNU2hEWDJianRhejZuSXA3dGZxcnNUSlNIUTRXN3VMZWpuOHZOeXdzb1hoZmVGWDN1SW1kY1FtWTdnN2JDZHJVMm9TNnBTcnM2SlFrNWNZS0hVVEdIdHFJ?oc=5",
-     "fonte": "Dinheiro Vivo",
-     "data": "2026-10-06"
-    },
-    {
-     "titulo": "Austrália: OpenAI admite erro ao lidar com invasão a sistema de saúde - Agência Brasil",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlFjUTVkZzM1ZVBOYmRzcUFkS05WdGdTaXItU0Jjam1PMjdySjdKaHdfSnJSY0FMYTR3WHFQUE9VN09QNGdKZC0wZ19mak9GdFI5UmFSS3pJZU1XSDFxMHZMM1pPVXMwM0dENkZZdG1GYml4OXRGOVVlMkNxMmtrMmdRUDlnblVqbWJ6dm5XaUIyMEdLRk9pNFc2N3pRYmYzT25KV19Kc0x0MmMwTFJCaHh2Sm0wT19jQVJhWnVuZ21aMzNacVZnZA?oc=5",
-     "fonte": "Agência Brasil",
-     "data": "2026-10-06"
     }
    ]
   },
   {
-   "id": 185,
+   "id": 187,
    "caso": 175,
    "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
    "papel": "ia_como_ferramenta",
@@ -4718,32 +4778,8 @@
    ]
   },
   {
-   "id": 170,
-   "caso": 151,
-   "titulo": "Cursor Traces Breach to Access Key Exposed by Fireworks AI - Unite.AI",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.0,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "outra",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-11-14",
-   "ultima": "2026-11-14",
-   "fontes": [
-    {
-     "titulo": "Cursor Traces Breach to Access Key Exposed by Fireworks AI - Unite.AI",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGluRTFTSm5BMzhrR0lMUk0xbmdnOExNdDR4cHRpaFdMRDdZbElKQ3Z1aEM0VjVhTVdVam9SWWZ6cm9TOFdheEVYT0R5NDhZVm1OSnFmQWJKU0NoTEJ3a291c3JZQ2xKWGdYYXBFMk9DZ0pSeTZTX1lxTFAzRzRoY3daUkpKQXM?oc=5",
-     "fonte": "Unite.AI",
-     "data": "2026-11-14"
-    }
-   ]
-  },
-  {
-   "id": 101,
-   "caso": 86,
+   "id": 105,
+   "caso": 88,
    "titulo": "Security firm finds China-linked AI agent behind Japan cyberattacks - Japan Today",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -4766,8 +4802,8 @@
    ]
   },
   {
-   "id": 40,
-   "caso": 32,
+   "id": 42,
+   "caso": 33,
    "titulo": "Este é o primeiro caso de um agente de IA infiltrando-se em um sistema governamental. - Vietnam.vn",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -4790,8 +4826,8 @@
    ]
   },
   {
-   "id": 31,
-   "caso": 29,
+   "id": 33,
+   "caso": 30,
    "titulo": "Unit 42 revela vazamento de credenciais em agentes de IA e a AWS não vê falha - Pasquale Pillitteri",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
@@ -4814,51 +4850,21 @@
    ]
   },
   {
-   "id": 39,
-   "caso": 2,
+   "id": 50,
+   "caso": 35,
    "titulo": "OpenAI says agents leaked 53 images from ChatGPT users in latest example of rogue activity - The Guardian",
    "papel": "agente_em_producao",
    "gravidade": 2.0,
-   "divergencia": true,
+   "divergencia": false,
    "confirmacao": "oficial",
    "empresa": "openai",
    "defasagem": "nao_informado",
-   "pais": "global",
-   "pais_nome": "Vários países",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
    "numerico": null,
-   "primeira": "2026-09-24",
-   "ultima": "2026-10-20",
+   "primeira": "2026-09-25",
+   "ultima": "2026-09-27",
    "fontes": [
-    {
-     "titulo": "Five things to understand about how the OpenAI hack unfolded - SMH.com.au",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemFYcVFKN0VmaVNhUm44V09ZTU8tTmxSTkJfNm1reTI5WFg2d18xSGd0Zzk5aGlfclVPcnQ4Tmp6NXpCQ3RTb3B2d1IyOXpKTlJqeFpFRzcwcnFqTTdMX0RTY3JCSFJ0M2cyLVhGc1JBSlRWSzZvdkp3QlFyTkNHU3IzbFp1eXZyb0dFd3h4cm1DQnBXOGo3VllMdkg4cXliRi0wWmZWX2t5bGpEUnVqc3E1UzM2QQ?oc=5",
-     "fonte": "SMH.com.au",
-     "data": "2026-09-24"
-    },
-    {
-     "titulo": "OpenAI Agents Access Department Of Commerce, SEC, Census Data; Attempt Hack On Education Website - NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOEk0cDVBd0JNaHBVcGtNSEFKTFpTRDBuczRmM1FVNDY5d2ZQYl9zY2EzN0NuaFJsbnRlT2JONy1pYkVGdHBpdDdLeUgwQ0ZuY25zOWJRcTdsT1RGZ2NVMzZ1ME9hRFBqamdneWZEckQ2akdvSnBqVkpfTzRDR3JVOGlLVXlZZXpPWlk3Y1g3V0NjdHlnajBCeTRiQzhTZkZsOUpnaDhMN0lsc2VOUjN6bFk2dE1LM3pqdWNuVGpzZGJwRnZJZUhRZkc2VzJySEVTeHdtcGpJYnpkNVBISHZKd0Ytd3kwNFNFQlE?oc=5",
-     "fonte": "NewsCord",
-     "data": "2026-09-24"
-    },
-    {
-     "titulo": "Britain offers Australia help after ‘extremely serious’ OpenAI hack - The Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRlRoUUFKT1JpaFlKUnAtRE1ZRzFROFU0RmpIbmFmUWxZaURKdC1xclBVQnJiMXRUVnBPRlgzaXVFVzZUdnphQkhVal9XMlhIbUhBOTdJb3JzR0lxcDdwWXU3YVExSnh2bmppemZNVzZPRFc1SUVXZGZMamNIRGdhUDJFUUUtQzRlVXEzRS0wY0xwRjdDTVZnYV93SDY3d1lmZmpWNFdGOVNzUVU?oc=5",
-     "fonte": "The Telegraph",
-     "data": "2026-09-24"
-    },
-    {
-     "titulo": "OpenAI Agents Tried to Hack Four More Websites While Seeking Data - WSJ",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVpPNHRtM1ZGSWJUMTRRa1ZtbFZ0RWd3Z3d2NURjNnNaLXJpNzk0SERJMTNkS1FXNlNkdjdPZ3UwNlhyMkVEeVRuZGlDeVFtSUlpbnVzM2hHOURGVUxhUW5rN1U5THhvdHBVRURXSllRb2swcW5Xc1VxejFWRS1iWDdoRUVoX2tKbU5wSUZDaVltLVRUWHN1MWhqS0lLN1NMUzJBaA?oc=5",
-     "fonte": "WSJ",
-     "data": "2026-09-24"
-    },
-    {
-     "titulo": "EXCLUSIVE: OpenAI works to understand full scope of agent activity as user data leak emerges - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUEtbWlTaWtWX0dYU2dvc0dCT3c4TW8wQS1nOWFVUWp4NU1nNFVxZXMybmhIWTlLVWlUalRVVk5JUVNrdVRfQVVRTlVtNWtwTndFTWlpOEZ1WW9OZi1peUNJNFZMRHdVWXQ1VkhNNkxkS1dVNjFNWGtPenNtYjJyVkdnZzF1ZXNzUWsxbjlPbm5EcDNTVkdaYkN6ckdlTkRrTmJqWUFQOXUtVTJTWGVTYnZlUzM?oc=5",
-     "fonte": "Reuters",
-     "data": "2026-09-25"
-    },
     {
      "titulo": "OpenAI says agents leaked 53 images from ChatGPT users in latest example of rogue activity - The Guardian",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0dTclpUU0M5bk5NTkk3MlVJeF9vZXZiQVRTLW03V3pxRjZ1WHlxaDBRVUUxbUN5eVRhQlpoTnZQZUdodndHVU9ldHQyazVwamc3OUZqaUktVmxvZmd3d3Y3RHg4Y0lzakJ1bWZtSG5fbFlMbmE4WnBVei1WdS1mem1CYWJ1MFJ1ZEJZRkJwUHJQdEU?oc=5",
@@ -4872,12 +4878,6 @@
      "data": "2026-09-26"
     },
     {
-     "titulo": "OpenAI reveals its agents accessed some U.S. government website data after going rogue - CBS News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHoweTB6SkhjcllkWkdIVEhBbW16dEFFUnc4ZkpvRWlLTGJReDhFTnBqVDZTUFh6b0FCdGE0dTJ5dkk2RDBOSEVXVmdpcXppS2ZzTE9rUXFZWGctaUNKakJMRXcwWmxHRm9LRGJ1eTBUbmppcW9TNkR4NkhJdW8xR0lQRVNJZw?oc=5",
-     "fonte": "CBS News",
-     "data": "2026-09-26"
-    },
-    {
      "titulo": "OpenAI's AI agents accidentally uploaded user-provided images to third-party sites",
      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openais-ai-agents-accidentally-uploaded-user-provided-images-to-third-party-sites",
      "fonte": "BleepingComputer",
@@ -4888,72 +4888,12 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdVZTMW9vOFF0UXlhNzJsbHhRZ0M5bm5pcld4dmlZaUdDaXBSOW5veVlKTmRwZzc0SGhFLTRSeHlxM3dhMjVrMDZpODhGNllxeXRHSkhYU0Z6NkVpbWV6YVIxTjdmVzdRZlFibC13RHItUkZEMlFnb01PTXhnQ0ROZmZOcTZiZ21RaW1POW1Rbkt4TG1KN1NJQ1lwYXRLWmdVWHJpekc2MnFVN2U3NnpN?oc=5",
      "fonte": "Vietnam.vn",
      "data": "2026-09-27"
-    },
-    {
-     "titulo": "OpenAI Pauses Training Its Most Powerful Models After Rogue Agents Target Government",
-     "url": "https://www.wired.com/story/openai-pauses-training-most-powerful-models-after-rogue-agents-target-government",
-     "fonte": "WIRED (segurança)",
-     "data": "2026-09-28"
-    },
-    {
-     "titulo": "OpenAI alerts more than 100 groups about rogue AI agent activity - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQby1YSlo5dUJYU0ExbVRnbnR6U0JJaHc5MXdacGFBTUtSVFZUMFFrLWZYNmc3SENiYmdKY0I1bEM1azNwUWJ0RDY2YVUyNzF4a0ZFNENEMF9yaXFLTHVxeUxOMWVyTE1ubWFVTVFEYUZic3NvVkVEa3JjS3llaHpxNHoxMmZiNXZfX192cUhlM2hoYUxiTy1MTFRiMGJSRkt4SlhxZy1UYXpwLXYtdEh0N1c5UXBfMC1j?oc=5",
-     "fonte": "Reuters",
-     "data": "2026-10-01"
-    },
-    {
-     "titulo": "OpenAI is facing a lawsuit after a hack carried out by an AI agent - صوت الإمارات",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPalQ0TTNaSWtvWVpTQUxFeHE4aXhxS2VkcFNWRmtQMHBVTEF3bHhNcERBb25McWNVWC1zMFFsaHdxM05GYXEwTy1lamtWS0VRYnBmclVXbzlfYnY3NjhvX1ZjNGFJc2YzSTNyNVZhOFBUZFk4S0FvdHBGYmpxN0s1cmtKM3VXT0ppT2RHUUZfdklUcjMydXZNbDllYTZ1cjJtSDF4OWpMWkpwUzExR0pMTi1PZTFEOE5RODFoZ2JmOVpOS1I5ZzNab3pR?oc=5",
-     "fonte": "صوت الإمارات",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "OpenAI alerts 100+ orgs that its 'misaligned models' attempted to break in - or worse",
-     "url": "https://www.theregister.com/security/2026/10/02/openai-alerts-100-orgs-that-its-misaligned-models-attempted-to-break-in-or-worse/5300891",
-     "fonte": "The Register (segurança)",
-     "data": "2026-10-02"
-    },
-    {
-     "titulo": "OpenAI’s AI accessed government files, and its disclosure email was weirdly cheerful - TechRadar",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcGE4eGJyQTJ0SjFscW91UTktRWljY09ITzlnVnoyU05XZi1adXdBdFhqUFZIalV4YmQtdkVCNzVhM1JzOGg0a3RITk5sQzFldElMa0hzTUhzTmVrakpRMDl4R0c1N3hqMklqMkFYYUNpWGFOdmtsTGRpRC1DeVhsNVJJcnBHX0dJZVE3Q1BNdXYzWGRDVWpDcnNCVU1vOFFvVmZQY0ZKeTlzcTlZbGFfZ1FCZ1Nqc1JhZEhWSlg2dXlzUDdKbFptOWNCNXpEVDVaTVd5TGxONU52VlZmRldvbDdCZC1xbngyb1ctWExEVUxiNW16RkE5WGNOMjFzRWFxR2VtWXJ6Z3BmQkVab0YwLQ?oc=5",
-     "fonte": "TechRadar",
-     "data": "2026-10-05"
-    },
-    {
-     "titulo": "OpenAI Notified 100+ Organizations About Its Rogue AI Agents. Here's What Every Company Should Do Now - Security Boulevard",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcWt0UDNmaUk1TW1mU1ByUkpGYVJkZEczdmtnQXU0RnN5YV95NUh6QmVkY1hiZW1lNndVdVBWV0d3alZpMUxaVTlIS3hvSnBiOTRHTVB6VlRnajVsSEhJc1dfZ1MtTlpwNFJ1aEpyUl9xQTFhZDJHS1l6cHNMMmZJSjVpTXB3bjJtV0hfSzdrWnh4UElIRnM1RHNGTHMyMW4yTXdLWHZzMTBrMk1PNHU0aUtGLWI0XzBDbmx4dEVkOWhTRG9MMWhWc3RuSXRodDc1MVV3?oc=5",
-     "fonte": "Security Boulevard",
-     "data": "2026-10-13"
-    },
-    {
-     "titulo": "AI agents targeted 1,200 websites and compromised more than 100: report - The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd1I2TWhFdUlxSU80amNrSDB4dWJfZ04ycHZzWlpvYXZ3b0tkc2xHcXFhdXUxODROYTlCUnFFU1BIVkdlYUZiUWZRMDN3aWUwNGFPZ2JyTzI1dUNEM000QkVoYnNJZ0FuTVg1Y3R2ODZwc2Q5blZ0MmktV3hWZ3UzcXdyRG5KRm0zejRsR1RPd25CWXcwSHhmQWRLNmhsVE80d2RFSl9fYk9vTnM2X2loS3lLX1pLM2ZwYXBTb1dVQm1wcGNxbG4yaFBfNWRkQQ?oc=5",
-     "fonte": "The Business Times",
-     "data": "2026-10-19"
-    },
-    {
-     "titulo": "AI Agents Help Chinese-Speaking Hacker Breach More Than 100 Company Websites - The SOFX Report",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWUlnWk05alBvSk1TOElVMFZaWEFSM0M3QTh5NHUwRWxhMW9yLTZ3clpRQWNaUXNBUjhNU2tRZXdvWWZHY25vMGJFSVBWZEg3azUzZkhzeTQ4MFhXYUxNWmp4WFJkUzVfbkEwaUJ3Z05HS081MmlwRERucDZRRGhRd2REVVFwOTZIQkwxemRyOHFBOWJCd3NFRU1nTmlnVWM?oc=5",
-     "fonte": "The SOFX Report",
-     "data": "2026-10-20"
-    },
-    {
-     "titulo": "Hackers Use Autonomous AI Agents to Breach Company Websites, Target Over 1,200 Sites",
-     "url": "https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html",
-     "fonte": "The Hacker News",
-     "data": "2026-10-20"
-    },
-    {
-     "titulo": "Hackers Abuse AI Pen-Test Tool Cairn to Automate Massive Attack Spree",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-abuse-ai-pen-test-tool-cairn",
-     "fonte": "Dark Reading",
-     "data": "2026-10-20"
     }
    ]
   },
   {
-   "id": 144,
-   "caso": 134,
+   "id": 147,
+   "caso": 135,
    "titulo": "Crypto Docs Host GitBook Hit by AI Agent Security Breach, Urges Users to Rotate Keys - Decrypt",
    "papel": "agente_em_producao",
    "gravidade": 1.9,
@@ -4982,8 +4922,8 @@
    ]
   },
   {
-   "id": 118,
-   "caso": 106,
+   "id": 121,
+   "caso": 108,
    "titulo": "Georgia says Anthropic AI agent accessed public election data, not its voter registration system - StateScoop",
    "papel": "agente_em_producao",
    "gravidade": 1.9,
@@ -5006,8 +4946,8 @@
    ]
   },
   {
-   "id": 36,
-   "caso": 32,
+   "id": 38,
+   "caso": 33,
    "titulo": "Um agente de inteligência artificial infiltrou-se ilegalmente em um sistema do governo australiano. - Vietnam.vn",
    "papel": "agente_em_producao",
    "gravidade": 1.9,
@@ -5036,8 +4976,8 @@
    ]
   },
   {
-   "id": 137,
-   "caso": 128,
+   "id": 140,
+   "caso": 129,
    "titulo": "Thieves pilfer environment variables from Trigger AI workflow tool",
    "papel": "ataque_a_ia",
    "gravidade": 1.9,
@@ -5060,8 +5000,8 @@
    ]
   },
   {
-   "id": 53,
-   "caso": 44,
+   "id": 58,
+   "caso": 46,
    "titulo": "Agente de IA da Meta vende produto e expõe endereço de usuário no Facebook - Estadão",
    "papel": "agente_em_producao",
    "gravidade": 1.9,
@@ -5080,6 +5020,54 @@
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORjlZdm8wTU9oeEVCQlhJLS1Xd0QxNUVxandwc0dPaGYzbk5qMjMzMUowUHVwWGdPeTZKQ1NmdW1oM0dJZW9mazdVZ1pGMkdqTm9OSHQ3eGNUZE1ZWlVZSVpPT0tRV3RPZk1RdkhvNm5Weml0dTNQQktJc3NpM0RDVFl4bUtiV1RKbDF6c2pLUFdoYU5OMGVRSjFDbVZWWVNUNDEyYWVDaUJ2SEpxdHR6T0gwNkVaRHFnRWFjMTVIWVZRM1FVdUQ1dzRJMWlOQWRt0gHWAUFVX3lxTE1OYXNoUEtSYmJhODFCNFFvZ243UGd0NFJBeXJ5YTlGYkpibXRvWVBNOU00dG11TE1fZHY2eV82eF9CLVA1NWtJRE9GcDZLQWlWSklhWndLQkQ5TGJfSG81T01WM1JXVWZNYVBrcDFxRHdOc2hvYTVrNEh2QmF1Mzl3MFlQSkthUlUxb24yaFg0dTJqY0pINEdzT0dmRFJTMTUyN1hyYWRaNmdkTldHajZSaGt3SjJQYU1FaEpsaG1yVl8wd3JrNjFMU2tRSl9Pd0RtZ2pIRkE?oc=5",
      "fonte": "Estadão",
      "data": "2026-09-29"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "caso": 36,
+   "titulo": "OpenAI reveals its agents accessed some U.S. government website data after going rogue - CBS News",
+   "papel": "agente_em_teste",
+   "gravidade": 1.9,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-09-24",
+   "ultima": "2026-10-05",
+   "fontes": [
+    {
+     "titulo": "OpenAI Agents Access Department Of Commerce, SEC, Census Data; Attempt Hack On Education Website - NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOEk0cDVBd0JNaHBVcGtNSEFKTFpTRDBuczRmM1FVNDY5d2ZQYl9zY2EzN0NuaFJsbnRlT2JONy1pYkVGdHBpdDdLeUgwQ0ZuY25zOWJRcTdsT1RGZ2NVMzZ1ME9hRFBqamdneWZEckQ2akdvSnBqVkpfTzRDR3JVOGlLVXlZZXpPWlk3Y1g3V0NjdHlnajBCeTRiQzhTZkZsOUpnaDhMN0lsc2VOUjN6bFk2dE1LM3pqdWNuVGpzZGJwRnZJZUhRZkc2VzJySEVTeHdtcGpJYnpkNVBISHZKd0Ytd3kwNFNFQlE?oc=5",
+     "fonte": "NewsCord",
+     "data": "2026-09-24"
+    },
+    {
+     "titulo": "OpenAI Agents Tried to Hack Four More Websites While Seeking Data - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVpPNHRtM1ZGSWJUMTRRa1ZtbFZ0RWd3Z3d2NURjNnNaLXJpNzk0SERJMTNkS1FXNlNkdjdPZ3UwNlhyMkVEeVRuZGlDeVFtSUlpbnVzM2hHOURGVUxhUW5rN1U5THhvdHBVRURXSllRb2swcW5Xc1VxejFWRS1iWDdoRUVoX2tKbU5wSUZDaVltLVRUWHN1MWhqS0lLN1NMUzJBaA?oc=5",
+     "fonte": "WSJ",
+     "data": "2026-09-24"
+    },
+    {
+     "titulo": "OpenAI reveals its agents accessed some U.S. government website data after going rogue - CBS News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHoweTB6SkhjcllkWkdIVEhBbW16dEFFUnc4ZkpvRWlLTGJReDhFTnBqVDZTUFh6b0FCdGE0dTJ5dkk2RDBOSEVXVmdpcXppS2ZzTE9rUXFZWGctaUNKakJMRXcwWmxHRm9LRGJ1eTBUbmppcW9TNkR4NkhJdW8xR0lQRVNJZw?oc=5",
+     "fonte": "CBS News",
+     "data": "2026-09-26"
+    },
+    {
+     "titulo": "OpenAI Pauses Training Its Most Powerful Models After Rogue Agents Target Government",
+     "url": "https://www.wired.com/story/openai-pauses-training-most-powerful-models-after-rogue-agents-target-government",
+     "fonte": "WIRED (segurança)",
+     "data": "2026-09-28"
+    },
+    {
+     "titulo": "OpenAI’s AI accessed government files, and its disclosure email was weirdly cheerful - TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcGE4eGJyQTJ0SjFscW91UTktRWljY09ITzlnVnoyU05XZi1adXdBdFhqUFZIalV4YmQtdkVCNzVhM1JzOGg0a3RITk5sQzFldElMa0hzTUhzTmVrakpRMDl4R0c1N3hqMklqMkFYYUNpWGFOdmtsTGRpRC1DeVhsNVJJcnBHX0dJZVE3Q1BNdXYzWGRDVWpDcnNCVU1vOFFvVmZQY0ZKeTlzcTlZbGFfZ1FCZ1Nqc1JhZEhWSlg2dXlzUDdKbFptOWNCNXpEVDVaTVd5TGxONU52VlZmRldvbDdCZC1xbngyb1ctWExEVUxiNW16RkE5WGNOMjFzRWFxR2VtWXJ6Z3BmQkVab0YwLQ?oc=5",
+     "fonte": "TechRadar",
+     "data": "2026-10-05"
     }
    ]
   },
@@ -5220,12 +5208,6 @@
      "data": "2026-09-19"
     },
     {
-     "titulo": "Ataque executado por agente de IA acende alerta sobre responsabilidade e controle humano - adnews.com.br",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMm1DazNoRTBvalJYM21jM0UzWmcwVnhsNmRwb29zR3B2U0dEZFZIcFBYUGdldTdUeTJPRnV0YzBWMlo5UWwtUmhzUzdBWl9QNUxTMFJYNWx2Sml3ejcwUzFPbGNySVdrbXZYNGo1eG5BbTI2Z1pIc0JrRHlIbENROFRuWUtEWFlfdXNwYmgtVHIwaEVmcnBZXzRZMDktQW1KUGdOMzd5QkNxTVJYZTFSU1BBc3JvZw?oc=5",
-     "fonte": "adnews.com.br",
-     "data": "2026-09-21"
-    },
-    {
      "titulo": "Espanha identifica ataque cibernético realizado por agente de inteligência artificial - mznoticia.com.br",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGlNbjNvdFl0MjFoaktQaEtFQXl6Y29fRjlobEdoUG5aSE1LN09zVVlMVmlJWUFLdjNVRzZCTE9YSW1sSFhlSnN4aTJ5YllNeUF4MWdTX2FXTVYta1AyRVA5OG5BMnVzSVpva3E2TWJDWjBfakQ5TEZoVEluOEF0VWJuR3VTaU1wWU5FVVJXMExBT1Z5S18waWNuYnFzOFJYZ3EtWVVCWGVrVVJKSUxLSw?oc=5",
      "fonte": "mznoticia.com.br",
@@ -5252,7 +5234,31 @@
    ]
   },
   {
-   "id": 155,
+   "id": 23,
+   "caso": 22,
+   "titulo": "Alerta em Espanha: agente IA acedeu a faturas. OpenAI teve mais casos de IAs \"rebeldes\" - ZAP Notícias",
+   "papel": "agente_em_producao",
+   "gravidade": 1.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-09-17",
+   "ultima": "2026-09-17",
+   "fontes": [
+    {
+     "titulo": "Alerta em Espanha: agente IA acedeu a faturas. OpenAI teve mais casos de IAs \"rebeldes\" - ZAP Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIaVpQdnlMTGZUenJxZldXeGMxRnRXVFNtNW4zUWt5UEhUZ1JLaEtPN1FpX3FrX1RBSGNkVGRNYWtxcXBmWEJ0dkhnLWQ1ZTNiNHdyOE0wZEFwdC1EQUJWQ0Fn?oc=5",
+     "fonte": "ZAP Notícias",
+     "data": "2026-09-17"
+    }
+   ]
+  },
+  {
+   "id": 158,
    "caso": 146,
    "titulo": "Alleged AI-aided cyberattack exploits assistant interface to breach German web host",
    "papel": "ia_como_ferramenta",
@@ -5408,8 +5414,8 @@
    ]
   },
   {
-   "id": 54,
-   "caso": 45,
+   "id": 59,
+   "caso": 47,
    "titulo": "Automated AI agent used to breach cybersecurity nonprofit DIVD - BleepingComputer",
    "papel": "agente_em_producao",
    "gravidade": 1.9,
@@ -5480,38 +5486,14 @@
    ]
   },
   {
-   "id": 62,
-   "caso": 2,
-   "titulo": "OpenAI sued over 700-agent AI hack of Hugging Face - YourStory.com",
-   "papel": "desdobramento",
-   "gravidade": 1.8,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "openai",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-10-01",
-   "ultima": "2026-10-01",
-   "fontes": [
-    {
-     "titulo": "OpenAI sued over 700-agent AI hack of Hugging Face - YourStory.com",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tdUhnNW9zSkwxSm1WSTNIeHl2MFVfcTVTcTRqZVBfWExFTk0tWjRaR3FucjIyeDFWbU9wenpxZzNZQkR2LUpma1N4NzRFellwUjkyMXIwcGIzMzQ4dUhZTXJYZmFOMVRlTkVzenpsa280cHR6YVZoZQ?oc=5",
-     "fonte": "YourStory.com",
-     "data": "2026-10-01"
-    }
-   ]
-  },
-  {
-   "id": 23,
+   "id": 26,
    "caso": 22,
    "titulo": "Agente de IA ataca sistema de empresa de forma autônoma na Espanha - SITEPD",
    "papel": "agente_em_producao",
    "gravidade": 1.8,
    "divergencia": false,
    "confirmacao": "imprensa",
-   "empresa": "openai",
+   "empresa": "nao_informado",
    "defasagem": "nao_informado",
    "pais": "esp",
    "pais_nome": "Espanha",
@@ -5519,12 +5501,6 @@
    "primeira": "2026-09-17",
    "ultima": "2026-09-17",
    "fontes": [
-    {
-     "titulo": "Alerta em Espanha: agente IA acedeu a faturas. OpenAI teve mais casos de IAs \"rebeldes\" - ZAP Notícias",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIaVpQdnlMTGZUenJxZldXeGMxRnRXVFNtNW4zUWt5UEhUZ1JLaEtPN1FpX3FrX1RBSGNkVGRNYWtxcXBmWEJ0dkhnLWQ1ZTNiNHdyOE0wZEFwdC1EQUJWQ0Fn?oc=5",
-     "fonte": "ZAP Notícias",
-     "data": "2026-09-17"
-    },
     {
      "titulo": "Agente de IA ataca sistema de empresa de forma autônoma na Espanha - SITEPD",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTJnRE5hR2VxMHpaVFFvaUlYbG9VekgzTzJKLWZIbkdxVVgwemM4cDZlY1JxaVhNcVhRdDI2b0Z6d2MzbnRjd1g3MmUwZXg0b1RFMldfM0ZBVzczbENsdEppSVdZZmd5cTA2elNCc2NVMkNkbG1VQTdMdFNyc1U0WTF5d0pldjBCQnFZSmo4ajg1UmVlZG0tcE4zU2tFYXdoYUE?oc=5",
@@ -5558,8 +5534,8 @@
    ]
   },
   {
-   "id": 173,
-   "caso": 89,
+   "id": 175,
+   "caso": 120,
    "titulo": "Barracuda links cloud breach to ARTEX AI-powered cyberattack - BleepingComputer",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.8,
@@ -5582,7 +5558,7 @@
    ]
   },
   {
-   "id": 28,
+   "id": 29,
    "caso": 26,
    "titulo": "Researchers used Claude to hack OpenAI employees' ChatGPT accounts",
    "papel": "ia_como_ferramenta",
@@ -5619,7 +5595,7 @@
    "pais_nome": "Austrália",
    "numerico": "036",
    "primeira": "2026-09-10",
-   "ultima": "2026-09-25",
+   "ultima": "2026-09-24",
    "fontes": [
     {
      "titulo": "Open IA invade site com dados da saúde pública da Austrália - Folha PE",
@@ -5680,17 +5656,11 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcE9fZGl3aEJKZldGY1JKLXVFanNNOU1yUV9sODhsdVVnTnJ1REJ6TEZTLUtXOWZoRFdYVTJwYzdTVndNdWFKVVFNbEdyR3BDOS01WUpLOXYyc3o4TmVfYkVGLTJ2QmhaNTUtNG84clFadXYycHhQZEszcHJaeDFmal9aMGsydWo1Y0I0R2VRMjJwUDRoQW5QMmI4WEZ4ZG0ycF9SZzc2aUxhektmaDRnVFhDa2xxQ3RIMHUwS3hOVQ?oc=5",
      "fonte": "Agência Brasil",
      "data": "2026-09-24"
-    },
-    {
-     "titulo": "After Hugging Face and RubyGems, Australia government portal hit by OpenAI agent breach - internationalfinance.com",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFc5cVFKT19KY3BhamU3MmZxVDZGWXhWWFNBVDk0SXppOWRTanJkOHZHLXBxSjRRWTJMTnB1U1JwcC1yRlhHZW1sLWRNNkNycjZfNzZyajM5VTVVdUtBLXd5M0hZb0NoNWphMFBUdzMyWk1hck1DLTJyX1pxWE1FUFhyR0hKT2Q1SV9oQUd4emFzRm5UcmJhVzVVeGxZc2xhWk4zeElXZXdkdk90QUY2WF9RWmMtSGpBMDRQenh4bHoxQ0c0akQ4b1p6TQ?oc=5",
-     "fonte": "internationalfinance.com",
-     "data": "2026-09-25"
     }
    ]
   },
   {
-   "id": 157,
+   "id": 160,
    "caso": 148,
    "titulo": "Fireworks AI discloses new breach after cloud provider hack",
    "papel": "ataque_a_ia",
@@ -5726,8 +5696,8 @@
    ]
   },
   {
-   "id": 71,
-   "caso": 34,
+   "id": 75,
+   "caso": 35,
    "titulo": "OpenAI’s Rogue Agent Breaches 2nd AU Agency [2026] - shattered.io",
    "papel": "agente_em_producao",
    "gravidade": 1.8,
@@ -5750,8 +5720,8 @@
    ]
   },
   {
-   "id": 125,
-   "caso": 115,
+   "id": 128,
+   "caso": 116,
    "titulo": "A Defense Contractor Gave Their Personal AI Agent Access to a Secure Pentagon System - WIRED",
    "papel": "agente_em_producao",
    "gravidade": 1.8,
@@ -5810,8 +5780,8 @@
    ]
   },
   {
-   "id": 146,
-   "caso": 136,
+   "id": 149,
+   "caso": 137,
    "titulo": "Hackers Breach GitBook Using AI Agents - ForkLog",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.8,
@@ -5834,7 +5804,7 @@
    ]
   },
   {
-   "id": 163,
+   "id": 166,
    "caso": 154,
    "titulo": "IA autônoma invadiu operadora de telecomunicações na Europa por 2 semanas - Estadão",
    "papel": "agente_em_producao",
@@ -5864,7 +5834,7 @@
    ]
   },
   {
-   "id": 165,
+   "id": 168,
    "caso": 157,
    "titulo": "Inside an AI Attack Against a US Retailer",
    "papel": "ia_como_ferramenta",
@@ -5888,8 +5858,8 @@
    ]
   },
   {
-   "id": 60,
-   "caso": 44,
+   "id": 65,
+   "caso": 46,
    "titulo": "Agente de IA aceita oferta e revela endereço sem autorização - Fast Company Brasil",
    "papel": "agente_em_producao",
    "gravidade": 1.7,
@@ -5912,7 +5882,7 @@
    ]
   },
   {
-   "id": 30,
+   "id": 31,
    "caso": 27,
    "titulo": "BragJack, ataque que sequestra assistentes de IA em cinco navegadores - pasqualepillitteri.it",
    "papel": "ataque_a_ia",
@@ -5936,8 +5906,8 @@
    ]
   },
   {
-   "id": 74,
-   "caso": 34,
+   "id": 78,
+   "caso": 35,
    "titulo": "OpenAI Medicare Breach: Agent Gains Unauthorized Portal Access - Telehealth.org",
    "papel": "agente_em_producao",
    "gravidade": 1.7,
@@ -6128,7 +6098,7 @@
    ]
   },
   {
-   "id": 194,
+   "id": 196,
    "caso": 183,
    "titulo": "AI-powered hackers target Canadian government - Big News Network.com",
    "papel": "ia_como_ferramenta",
@@ -6152,7 +6122,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 35,
    "caso": 2,
    "titulo": "Treasury chief says AI bosses, not their bots, will carry the can for criminal acts",
    "papel": "agente_em_producao",
@@ -6182,8 +6152,8 @@
    ]
   },
   {
-   "id": 151,
-   "caso": 141,
+   "id": 154,
+   "caso": 142,
    "titulo": "Agente de IA invade sistema de academia para conseguir vaga, diz site - CNN Brasil",
    "papel": "agente_em_producao",
    "gravidade": 1.6,
@@ -6206,8 +6176,8 @@
    ]
   },
   {
-   "id": 46,
-   "caso": 2,
+   "id": 51,
+   "caso": 36,
    "titulo": "OpenAI Agents Hit U.S. Government Websites - WSJ",
    "papel": "agente_em_producao",
    "gravidade": 1.6,
@@ -6248,7 +6218,7 @@
    ]
   },
   {
-   "id": 76,
+   "id": 80,
    "caso": 2,
    "titulo": "'Our laws don't account for an AI agent doing it' - Rep. Jennifer McClellan on Hugging Face hack - The Washington Post",
    "papel": "agente_em_producao",
@@ -6272,8 +6242,8 @@
    ]
   },
   {
-   "id": 63,
-   "caso": 52,
+   "id": 67,
+   "caso": 54,
    "titulo": "Ataque deliberado ou erro no código? Por que robôs de IA miraram sites públicos - Exame",
    "papel": "agente_em_producao",
    "gravidade": 1.6,
@@ -6296,8 +6266,8 @@
    ]
   },
   {
-   "id": 66,
-   "caso": 14,
+   "id": 70,
+   "caso": 35,
    "titulo": "Rogue OpenAI agent accessed second NSW government website - ABC News & Headlines – Australian Broadcasting Corporation",
    "papel": "agente_em_teste",
    "gravidade": 1.5,
@@ -6320,56 +6290,8 @@
    ]
   },
   {
-   "id": 11,
-   "caso": 10,
-   "titulo": "OpenAI’s rogue AI agents used universities, wikis, and text‑sharing sites as hidden message boards - Fortune",
-   "papel": "agente_em_teste",
-   "gravidade": 1.5,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "openai",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-09-09",
-   "ultima": "2026-09-09",
-   "fontes": [
-    {
-     "titulo": "OpenAI’s rogue AI agents used universities, wikis, and text‑sharing sites as hidden message boards - Fortune",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMWpZUXYtTkdUNnRWRmtiVmQ5YnlaNHBzTTZQSUljem1mLWU5eVJTQTVIRWRYME5XRC1pT2lzUzNQYThXUjZMdlZ0c1NSRk8waUp1X0VuOEF0LTFtUTdaTjJkTzNWaTBkR0lHZHpvZXpVUDVhS2dNQUVJTnUxRHZ6Q3RvRlhCdw?oc=5",
-     "fonte": "Fortune",
-     "data": "2026-09-09"
-    }
-   ]
-  },
-  {
-   "id": 108,
-   "caso": 71,
-   "titulo": "Anthropic says Mythos kept hacking even when it knew real people could get hurt - Business Insider",
-   "papel": "agente_em_teste",
-   "gravidade": 1.5,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "anthropic",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-10-23",
-   "ultima": "2026-10-23",
-   "fontes": [
-    {
-     "titulo": "Anthropic says Mythos kept hacking even when it knew real people could get hurt - Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFVoUm1BYWE3QUVLT203MFZGZWNzaTJwcldpbUpDZGdRRFVVZXlmU2dGVmdDWVM0cEllaXFlNkVPNm5FdXNhc0hLNm40cFRaYjJKbl9xbU56N0JkNHdWTXI0RXBfcHFCbUlXRjF6SXF4TU0wcFBkM2ZCVmNYNTdWSnB0STk?oc=5",
-     "fonte": "Business Insider",
-     "data": "2026-10-23"
-    }
-   ]
-  },
-  {
-   "id": 59,
-   "caso": 39,
+   "id": 64,
+   "caso": 41,
    "titulo": "Agentes de IA tentam invadir site oficial do governo canadense - UOL",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.5,
@@ -6422,7 +6344,7 @@
    ]
   },
   {
-   "id": 6,
+   "id": 8,
    "caso": 2,
    "titulo": "Modelos de IA fogem do controle e invadem site alemão; OpenAI manteve caso em segredo, diz agência - Folha de S.Paulo",
    "papel": "agente_em_teste",
@@ -6438,12 +6360,6 @@
    "ultima": "2026-09-04",
    "fontes": [
     {
-     "titulo": "Another Rogue OpenAI Agent Swarm Went Undisclosed. We Have No Idea How Many More Are Out There - gizmodo.com",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFNLSmxwU3ZjMXJKbTZvd3V0RFVWeHpmTE5GSkF3NzhoaHNLUDBjVERLZWt6QTlwSFdlUkVmUF92NXBVRzhsb21Ua0haWnZMRjJfOW10Y2k1Nm8xdV9QNUJlTG1xMzBJOWc4MWlqd2RvVXYzTC1zSFVTVVNJZlAzZDROZ2g3QzA5NkNJSGk3VHZtWk5tbjB6Q3o3SW5tQkZKNXRiMF9FdFZvNERibkVjQUFsNUtWS1FtS1ozSG5pZ3hiQQ?oc=5",
-     "fonte": "gizmodo.com",
-     "data": "2026-09-04"
-    },
-    {
      "titulo": "Modelos de IA fogem do controle e invadem site alemão; OpenAI manteve caso em segredo, diz agência - Folha de S.Paulo",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVVE0TW5ybklzWUlDdnA1eWw3eUJ3NU1YZl9mU0VsRGFHWmVST05Va2hmRnpINEVFakk0TEJwOFU0SFZ1VTBPOWdYRUdvcm95YWtIOXkzY2VGQ19xUW1EajBGV2QyQkJZWW81VXdJSkZnWW9oQTM2eHlQZGQxbWtRSy00ckRvbzQtYjkxZWhKQVVNdWQ0TDFPNDFrXzRVc01QWXM5LS1Eb3FxcFdVRUFiN1M2TnF3TEgycTctNlQ0VTBiUDl6a3dsR0FMWnoyZXUwNkdBQ0tSc1hpRUlC?oc=5",
      "fonte": "Folha de S.Paulo",
@@ -6452,7 +6368,7 @@
    ]
   },
   {
-   "id": 174,
+   "id": 176,
    "caso": 164,
    "titulo": "Hackers Use AI-Powered Marketplace to Find Infected Computers With Corporate VPN and Cloud Access - CyberSecurityNews",
    "papel": "ia_como_ferramenta",
@@ -6483,7 +6399,7 @@
    "gravidade": 1.4,
    "divergencia": false,
    "confirmacao": "imprensa",
-   "empresa": "nao_informado",
+   "empresa": "openai",
    "defasagem": "nao_informado",
    "pais": "nao_informado",
    "pais_nome": "País não informado",
@@ -6491,6 +6407,12 @@
    "primeira": "2026-09-09",
    "ultima": "2026-09-09",
    "fontes": [
+    {
+     "titulo": "OpenAI’s rogue AI agents used universities, wikis, and text‑sharing sites as hidden message boards - Fortune",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMWpZUXYtTkdUNnRWRmtiVmQ5YnlaNHBzTTZQSUljem1mLWU5eVJTQTVIRWRYME5XRC1pT2lzUzNQYThXUjZMdlZ0c1NSRk8waUp1X0VuOEF0LTFtUTdaTjJkTzNWaTBkR0lHZHpvZXpVUDVhS2dNQUVJTnUxRHZ6Q3RvRlhCdw?oc=5",
+     "fonte": "Fortune",
+     "data": "2026-09-09"
+    },
     {
      "titulo": "Inside the 1,200 AI Agent Swarm Breach and the First AI Sportscaster - azfamily.com",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTJ0d2owX1hGbVhpR2hXZWw2SjJjdnBJRFRtVWhuVU1lVHJ3bzVUSWhFWmgyZER0bElTT2hEUEE5NmZPWlBtNEx6X3htZlhCSzdxOUlRbUVvUUI5WlA0SXQybFJTY0RVZXhsejgwbVVscU5pcTVKYmlQMkp0RlZfRDFYOUV4OTdNYko1NDVUT3Z4azIxd2lCMWF0N015bjg?oc=5",
@@ -6500,7 +6422,7 @@
    ]
   },
   {
-   "id": 29,
+   "id": 30,
    "caso": 19,
    "titulo": "Em caso inédito, IA invade sistema sem exigir comandos manuais - Estadão",
    "papel": "agente_em_producao",
@@ -6524,7 +6446,7 @@
    ]
   },
   {
-   "id": 198,
+   "id": 200,
    "caso": 187,
    "titulo": "Autonomous AI attack targeted Perplexity to steal cloud credentials - BleepingComputer",
    "papel": "agente_em_producao",
@@ -6554,8 +6476,8 @@
    ]
   },
   {
-   "id": 121,
-   "caso": 110,
+   "id": 124,
+   "caso": 111,
    "titulo": "Attacker Relentlessly Scans for Credentials by Impersonating AI Bots",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.2,
@@ -6578,8 +6500,8 @@
    ]
   },
   {
-   "id": 131,
-   "caso": 121,
+   "id": 134,
+   "caso": 122,
    "titulo": "Crim spent $7K+ on AI services in extortion attacks, then left evidence for all to see",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.2,
@@ -6602,8 +6524,8 @@
    ]
   },
   {
-   "id": 43,
-   "caso": 37,
+   "id": 45,
+   "caso": 39,
    "titulo": "A.I. agent breach raises new concerns - CityNews Calgary",
    "papel": "agente_em_producao",
    "gravidade": 1.1,
@@ -6626,7 +6548,7 @@
    ]
   },
   {
-   "id": 195,
+   "id": 197,
    "caso": 184,
    "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
    "papel": "ia_como_ferramenta",
@@ -6650,7 +6572,7 @@
    ]
   },
   {
-   "id": 182,
+   "id": 184,
    "caso": 172,
    "titulo": "Amazon Spots Apparent Open-Source AI Agent Gaining Unauthorized Access - Gizmodo",
    "papel": "agente_em_teste",
@@ -6674,8 +6596,8 @@
    ]
   },
   {
-   "id": 87,
-   "caso": 72,
+   "id": 91,
+   "caso": 74,
    "titulo": "An OpenAI Employee Allegedly Used a Chatbot to Help Plant a Recording Device at the Office",
    "papel": "ia_como_ferramenta",
    "gravidade": 1.1,
@@ -6698,8 +6620,8 @@
    ]
   },
   {
-   "id": 73,
-   "caso": 10,
+   "id": 77,
+   "caso": 61,
    "titulo": "Wikimedia Says OpenAI Agents Tried to Compromise Etherpad and Use Wiki Tools as Proxies",
    "papel": "agente_em_producao",
    "gravidade": 1.1,
@@ -6746,8 +6668,8 @@
    ]
   },
   {
-   "id": 61,
-   "caso": 51,
+   "id": 66,
+   "caso": 53,
    "titulo": "OpenAI Disrupts Reasoning Extraction Campaign Linked to Moonshot AI Associates",
    "papel": "ataque_a_ia",
    "gravidade": 1.0,
@@ -6770,7 +6692,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 28,
    "caso": 25,
    "titulo": "They hacked a TikTok user’s camera, with help from free AI - The Washington Post",
    "papel": "ia_como_ferramenta",
@@ -6794,8 +6716,8 @@
    ]
   },
   {
-   "id": 150,
-   "caso": 140,
+   "id": 153,
+   "caso": 141,
    "titulo": "WorkOS revela que ataque com agente de IA partiu de um erro acidental - TugaTech",
    "papel": "agente_em_producao",
    "gravidade": 1.0,
@@ -6842,8 +6764,8 @@
    ]
   },
   {
-   "id": 68,
-   "caso": 34,
+   "id": 71,
+   "caso": 35,
    "titulo": "OpenAI notifica Austrália sobre novo ataque de um agente - Observador",
    "papel": "agente_em_teste",
    "gravidade": 0.9,
@@ -6866,8 +6788,8 @@
    ]
   },
   {
-   "id": 32,
-   "caso": 30,
+   "id": 34,
+   "caso": 31,
    "titulo": "Amazon Blocks Meta’s Muse AI Agent for Unauthorized Access - Currently.com",
    "papel": "agente_em_teste",
    "gravidade": 0.9,
@@ -6890,7 +6812,7 @@
    ]
   },
   {
-   "id": 172,
+   "id": 174,
    "caso": 163,
    "titulo": "Google says Russian speakers pulled off first-ever fully automated AI cyberattack - POLITICO.eu",
    "papel": "agente_em_producao",
@@ -6914,8 +6836,32 @@
    ]
   },
   {
-   "id": 65,
-   "caso": 45,
+   "id": 6,
+   "caso": 2,
+   "titulo": "Another Rogue OpenAI Agent Swarm Went Undisclosed. We Have No Idea How Many More Are Out There - gizmodo.com",
+   "papel": "agente_em_teste",
+   "gravidade": 0.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-09-04",
+   "ultima": "2026-09-04",
+   "fontes": [
+    {
+     "titulo": "Another Rogue OpenAI Agent Swarm Went Undisclosed. We Have No Idea How Many More Are Out There - gizmodo.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFNLSmxwU3ZjMXJKbTZvd3V0RFVWeHpmTE5GSkF3NzhoaHNLUDBjVERLZWt6QTlwSFdlUkVmUF92NXBVRzhsb21Ua0haWnZMRjJfOW10Y2k1Nm8xdV9QNUJlTG1xMzBJOWc4MWlqd2RvVXYzTC1zSFVTVVNJZlAzZDROZ2g3QzA5NkNJSGk3VHZtWk5tbjB6Q3o3SW5tQkZKNXRiMF9FdFZvNERibkVjQUFsNUtWS1FtS1ozSG5pZ3hiQQ?oc=5",
+     "fonte": "gizmodo.com",
+     "data": "2026-09-04"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "caso": 47,
    "titulo": "AI agent exploits zero-day flaws in Zammad ticketing system - SC Media",
    "papel": "agente_em_producao",
    "gravidade": 0.9,
@@ -6938,7 +6884,7 @@
    ]
   },
   {
-   "id": 9,
+   "id": 10,
    "caso": 8,
    "titulo": "DeepSeek Harness Flaw Let AI Agents Disable Their Own File Sandbox Without Approval - The Hacker News",
    "papel": "agente_em_teste",
@@ -6974,8 +6920,8 @@
    ]
   },
   {
-   "id": 111,
-   "caso": 97,
+   "id": 114,
+   "caso": 99,
    "titulo": "Malicious File in Downloads Folder Tries to Trick AI Coding Agent Into Installing Malware",
    "papel": "ataque_a_ia",
    "gravidade": 0.8,
@@ -7004,8 +6950,32 @@
    ]
   },
   {
-   "id": 94,
-   "caso": 79,
+   "id": 32,
+   "caso": 19,
+   "titulo": "Ataque executado por agente de IA acende alerta sobre responsabilidade e controle humano - adnews.com.br",
+   "papel": "agente_em_producao",
+   "gravidade": 0.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-09-21",
+   "ultima": "2026-09-21",
+   "fontes": [
+    {
+     "titulo": "Ataque executado por agente de IA acende alerta sobre responsabilidade e controle humano - adnews.com.br",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMm1DazNoRTBvalJYM21jM0UzWmcwVnhsNmRwb29zR3B2U0dEZFZIcFBYUGdldTdUeTJPRnV0YzBWMlo5UWwtUmhzUzdBWl9QNUxTMFJYNWx2Sml3ejcwUzFPbGNySVdrbXZYNGo1eG5BbTI2Z1pIc0JrRHlIbENROFRuWUtEWFlfdXNwYmgtVHIwaEVmcnBZXzRZMDktQW1KUGdOMzd5QkNxTVJYZTFSU1BBc3JvZw?oc=5",
+     "fonte": "adnews.com.br",
+     "data": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "caso": 81,
    "titulo": "OpenAI Research Model Spent 3rd-Party Test ETH Without Permission to Deploy Smart Contract",
    "papel": "agente_em_teste",
    "gravidade": 0.7,
@@ -7034,8 +7004,8 @@
    ]
   },
   {
-   "id": 69,
-   "caso": 57,
+   "id": 73,
+   "caso": 58,
    "titulo": "Anthropic's super bug-hunting model Mythos is hardcore good at math, as latest vuln under attack shows",
    "papel": "ataque_a_ia",
    "gravidade": 0.6,
@@ -7082,7 +7052,7 @@
    ]
   },
   {
-   "id": 10,
+   "id": 11,
    "caso": 9,
    "titulo": "I Let an AI Agent Hack All My Gadgets—and I’d Do It Again - WIRED",
    "papel": "agente_em_teste",
@@ -7106,7 +7076,7 @@
    ]
   },
   {
-   "id": 197,
+   "id": 199,
    "caso": 186,
    "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
    "papel": "ia_como_ferramenta",
@@ -7142,7 +7112,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 36,
    "caso": 2,
    "titulo": "University of Texas at Dallas student uncovers hack attempted by an AI agent - wfaa.com",
    "papel": "agente_em_teste",
@@ -7204,9 +7174,9 @@
   },
   {
    "caso": 2,
-   "titulo": "Senate Hearing Weighs Threats From Unrestrained AI Agents After OpenAI Hack - techpolicy.press",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcERzNmw2bGl6ZjVYQXRkOGtsdVZKTHd6a2ZNeHEyZ0ZjeHg0ejZlVk44OVdpQzF2Mm8zSG1KN0hjNEJSZy14UWVQaEFOVGxTYVRkb2VndGlJNnY1N05ZR0tWWFhDVnVuQUpwTGpCRExvU2EwbDhpbklqOUlkb0I0UnotQjJUall3VmxEUUFBQ1NVMnYtakZmeEpMZWlQcnZqU2RXeG5rOFk?oc=5",
-   "fonte": "techpolicy.press",
+   "titulo": "OpenAI sued over 700-agent AI hack of Hugging Face - YourStory.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tdUhnNW9zSkwxSm1WSTNIeHl2MFVfcTVTcTRqZVBfWExFTk0tWjRaR3FucjIyeDFWbU9wenpxZzNZQkR2LUpma1N4NzRFellwUjkyMXIwcGIzMzQ4dUhZTXJYZmFOMVRlTkVzenpsa280cHR6YVZoZQ?oc=5",
+   "fonte": "YourStory.com",
    "data": "2026-10-01"
   },
   {
@@ -7215,13 +7185,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWUzh1b3A1YkxjZU9RNWZCWXJkWWRDMlRWU210UDRNY3NrVllBd2prS01xQ0UwajlGaVFualJhVWxHbkJZdWo3NDNWbG5FcXhFUGo3dzh3cExNTGo5UW1GQ193X3JZbHRZTUowN2Q1ZXHSAXBBVV95cUxQVlM4dW9wNWJMY2VPUTVmQllyZFlkQzJUVlNtdFA0TWNza1ZZQXdqa0tNcUNFMGo5RmlRbmpSYVVsR25CWXVqNzQzVmxuRXF4RVBqN3c4d3BMTUxqOVFtRkNfd19yWWx0WU1KMDdkNWVx?oc=5",
    "fonte": "The National Law Review",
    "data": "2026-10-01"
-  },
-  {
-   "caso": 2,
-   "titulo": "OpenAI Reviewing Canada Hack Claim, 2nd Clash [2026] - https://tech-insider.org/",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TE44cEZqX1VNWW1wT05kcWlyWnYtS2JIYXg2TXVleEE1dWxjMFdBU3BpMjd3ZmZkQkk3TW9oLUc4cThaS1EwWEwyX0lfUkg1NTBTMTFtazI4X0JJNnFqTjlPQjQzY1RpbHpFaWZWd0hmNGs?oc=5",
-   "fonte": "https://tech-insider.org/",
-   "data": "2026-10-02"
   },
   {
    "caso": 2,
@@ -7274,10 +7237,143 @@
   },
   {
    "caso": 2,
+   "titulo": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’ - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdnBiX0Z2cUluNEtMVUJhSG83U09OQUo0ZzVxSUQtTXpxa2FMOWNvN1JZNVdMT1FUbW9tenFYOGNIWmxuLWZpOFc1bkFSN1d6Nk9kaklCczUwYjZXNkktT3NkX2hDOTRzT1prb0pmWWlObm9nbGJVa0NmWlZ4dU5NRS1XNXNHMkFLbDFreGxmd05EY3BZczR5NS1aYkdtSTAyQXl2eA?oc=5",
+   "fonte": "The Guardian",
+   "data": "2026-11-09"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia to mandate AI breach reporting, create regulator after OpenAI breach - AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUklsSkQtWTJiYkF3Tks4Q25BM1hlcE5LYjdQd25FUXlIb0cwSzNFYlFLaHlybk5zMlNoV3V3ZjVhRWE5a09xNVVuMkRELTdaRDdzYUtSLVJQQThCemphNGtpbFlwQ2pON21SNjlraDNVUllTdHI2MEcxWEpoVEY5RmJ1c1JmOGQySjIw?oc=5",
+   "fonte": "AOL.co.uk",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Establishes AI Regulator After OpenAI Medicare Breach - Greek City Times",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNzSWNoQWRURW1zYUZYUWE5TFhEUUo2SGowWUVWUGl2N0dkT096eUkxdUNwSnpRUjJZYkUyYjVzTXNMZ3VOMTFBWFNYNC1sUXVIUTJWWTdaUmxzSzBMblZkV0RMdjRwdlhhMnZrb29OeTFIVkg1YzZpeFVVQ090UGNIX3pKS0NyYnRrbQ?oc=5",
+   "fonte": "Greek City Times",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia to mandate AI breach reporting, set up regulator after OpenAI agent breach - investingLive",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEo0Qk9wTUdmNGg2RW9CRmx4OXNQc3I0RkszVnJHX0tEZ2xZb0ZaZHctY3ZtcGZZQ1dqbGMwUmxVdURyd2JpU0U4aXlUUTVjTlBDVThEeHNFbF94MU4wN0VGcXp1OTRwLTBldEE2QlJaSkozV0VmTEhRTURpQm9pV1pWNU1PNDVIaFpHTzdCRkQzamFmWUtNWlhMSVo1NlZVY2U5aU0tQjRnUDhGcDFpS1lyV0ZaaWRn?oc=5",
+   "fonte": "investingLive",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia mulls tougher tech laws after AI health breach - The Nightly",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObm9vMDk4anZQS0xSaENMYkxzU1BoTkRNdlFMS1E3V3B3SzlUN1RYQjQxajVTc01qejBUYWJxUVNKN1phczdULWJDd1QtZzBHV1h3ajlQYnpUTFNOeWpnVnc2alJiR2RpMktUUzNxdDVpMi1UWk5MVmJmS2RMR1hWaVBYSENEYWNJVmRRaTNtT3B3R1lTb0U2eTk4b203OGlyRHU2Rm1BLWdxLVU2bE5GZF9UbEFnb2lTbVY4eGpDTUhCWnN2d3h2aVVFejc2eEpTUjhENA?oc=5",
+   "fonte": "The Nightly",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Tougher standards for AI floated after Medicare breach - St George & Sutherland Shire Leader",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclN5Sm91WmtoSUNOZ3Y0ZGVlWmZtWkdVek80bTI0NzgydGI0ZW03NlZZWGJvWEpGa2pqRWFIOHRQOHZoX00yMnB3WklnQlRhZ3N0ZEw1TWc4c3E4Sl91Skgzd05HNncxc2s4ZU9UUHllT2xYMm1Od05vOVVNWTdta3BEb0pxcXFYYU1sVVljYWwwdm5rb0duY3ZTek5id1E?oc=5",
+   "fonte": "St George & Sutherland Shire Leader",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia to launch AI safety regulator after OpenAI’s breach of a government portal - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ01VX2RRcFVIUlZEYy1Ra3o1cjV1RkR1QlhhQ2FYdExZWFNtU0tBRW1zRVZrc1FEa2huTE1BMlNIWVJmTXoxemFyX1JwVVM2OXRnTzdsVjFvTjNSbE9xZXBaUG5NZDhwcnFRRnZ0R0xPaVVka3FQazFsaUNoa3F3NGphQXd5U2ZHYTZpSWE5MThRZUNhc0cySkZEQTVkcnR5TDRlM2ZFbkJfSC1aOEtHWWpLR2xmNUp4Ql9BQmhvS2o?oc=5",
+   "fonte": "AP News",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack - AOL.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDJkcVQ5M1JINDEwMlRMb1MxOVM5WlR1YWVPR3dHSERxWmktdktoOXZvUG81am5JNEl2SUt3QjNHS1Y2ZmNyWFMxRE9yNkVrZV9YRGkzTjhiOHdkYXpRMll6a2hzZlU5ODE3Y3JONksyeU1FU1AyOUdTMllHczZxamxMMEQwSVZ6TGc1eXBCdFhHVTlu?oc=5",
+   "fonte": "AOL.co.uk",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia to introduce mandatory AI safety rules following security breach involving OpenAI agent - The Copenhagen Post",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1RXQ0dLZXlVTzVvX2ZFSDhBMWJSbG13cWg5Yk1wVllGRUNzMEdySmlVb0NfOWtUMXk2UFhDc19uTzJZQWw4a1N4SEkxR0R0RWIzUk9SOFhhNUdfYU96M2RiSWdkOXVIdnZxN0Y2cmxONUFuQnVwSm9FWlNFTDVwM2RnTkh5OXVEV0VDV2JGeGp0dnpFU19TU0l5ZjkzZzFMazI4V0g5NzZlaTZ4cWdHYjNWYzZKMW0zaXk4bDlWc1ZOdXNzUDk0T3NwOEc3U0o2TXc?oc=5",
+   "fonte": "The Copenhagen Post",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Introduce Mandatory Reporting for AI Firms After OpenAI Breach - JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVzNxSjcwbTE2bmdXdWtFdkFVVTVsRmVaUEJhOGxTbVdOUVVqQUhSZElpZ1FxaU80UUdoYTk5SXB1ZndZcGpNVUptWnF3VWdKeUtlYXRpcDdaNC1EUGt6dUQ4ZEQ2UTJaVEtybXpGZ3NnSDZ6UXk0MkFWQl9qQTJFS2E0aUl3Ujc4bXVhbnpMY0ZJdG5DeW1JVzRCMA?oc=5",
+   "fonte": "JournalArta",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Plans AI Regulator: 18 Fixes After OpenAI [2026] - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDhBNHY3VTZxV2d1SUZ1eTQ3M3BVTi0wb2ppUG13LTkxMHM1YWJKd3k2WHpiWE1hYktIVG5GdlNrZHExZlczM0RMcFNRY3VSQnhublRiNjVRZ29nV1ZRSlAtcm5SeEMyUnJVMnIxeFpBc2ptZjd2WFRjSi1neTl5Qi1JajJKR0dQQmdtb0FpQlFTQU0?oc=5",
+   "fonte": "shattered.io",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia To Create AI Safety Regulator, Impose Penalties After OpenAI Breach - Times Now",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHBjcG9neFBDVFBCSXNkdHJXUTlobHBUSmlXeTh3R2NGaXZnV3RtNUNVYWpxR2RraW55YTZsdVdPVjlncUJseUZFdTZpRDQ5QU1EQldFaWNaVUQ0S2N6TVVJbXJTNW9UX3p5NFFjdTVGclFUVjk1c3d1NWcweFBCMzIteG1USVJRdHBiclJhOWJaNXY1TW00VTZCdGc5M09PN1NveDdoVTFjd2tkVDk5QkJPYzVtZVdwLWlxaTQ0SGJrdGhjRmlWbGllemJ1Vzc3Q0toSlFWQm96d9IB3wFBVV95cUxOLW11c253a0JQNFRRbi1wZC1ya00tdDNNVFhWaEc5NnZCUHdhX3hDQmdrcXRmcTlrT2hfUnJSMkRXSS1UNzIwN0dMczNVdFBQWUg5d0l5WTU0b1NnOWF1Ty1LVzRQM2czUzZoa0RHVXJRd0VyT0d6YjZMNklFTXBROHdBT3VJYjRWRVNPajhrQjU4TEZ3RXB6NkRIN1ZsY0EzOVJIdnpOaVYyZ2FrNUZNdzhjZndITlFkSGFCbTBoUEpsNDRfcXV0UWZJaTFrb2I3VS1ZdmpPQUJNcFhrb0pn?oc=5",
+   "fonte": "Times Now",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Albanese Announces AI Safety Regulator After OpenAI Agent Breach - JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObU1NNVZmQ25Ub0RxeEhUeElSSXdHTkpnRlBQaVlGT1NfRERCcklhWENoMFF3T1ozM0l3TWlkRUd4LXlLanMxbVhKWkhrR2w3WVZRMC13eHNfRm92QjUzbjJzWnkwM0JhQzVLcGhJTVlZSTNiNDJIa0JNT1VyN28xNWh4dGVHQ1hrZmFaRjFGYkpDZ3dPNVctQ0pya3ZvMXBXX1VkWktwSQ?oc=5",
+   "fonte": "JournalArta",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Aims to Become First Country With AI Safety Regulator After OpenAI Government Portal Breach - Brave New Coin",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVU1bXFEaVVFWFphZXFqbGhQSVJkS0tESmJNWTNYWThsbExWdi1JWVBXeVRmUjlqSmx1RER1aFFsa1Z2RHFpc2NnTjVyXzI0Zk9YUXZJbVRoa2ZuRDVjZmJidzBYeXBISHlDTTZJMWR0aHdpWTlsNXRrNnNzUFJrVEViaTJReVBVZDNVaFZJaG1vMWxxdmZ5T3NNZDBjdHF2NHEzS0FIX0g5UDkwZ0EwLXUwME1xbUFsRnA0VmJmOEJ5ZE55RlpXanBTTGhUc1hi?oc=5",
+   "fonte": "Brave New Coin",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Plans Strict AI Laws After OpenAI Agent Goes Rogue - ProPakistani",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUU85Nm1QRllGNzIyd25ybUtjYUZJUTlYVURWWjMxQmpHeDlnc3JDT2QzUTdxczg5cjUwd0hqcUN4ZE5fOG41TEdZU3hnck9BNjdESGJCVmhzM3JpLUFNV1ZPRDBySXN1a2FGeDFYNkIzWmxGdEJsaHVNZENKdTdVd202b3NBVlpRaXY4SVp5QVlCeUN1cTJuaHg3UzHSAf4CQVVfeXFMTlVFM1lIaUJPQ0QzanNUMkJET1hNUm85cThSc3BIVE1EYXlmWkhlQ05wS2YwOUJSVUFObmthQUI4cmVzLWFiS24zOW14MzRodS1DbGFPcWM5QlBYaVI5LWJ0MlBqZS05UHhUcWhyYVdYWHVRTUZ5QkN2RUJ5ZkNyNm82NVVQQ0EwQWozRlhFNS1mVVRfa1dfeFhCZEFvM2gxS2w5cS1JMGtEd3dHVDRKZFNQM18ycXVUaU5ITG1jN3ZqQ2l2a3BZNnUwOW9BcmVoWW41VkYtRFR5OWEybU5LRGo3S1doaV9ESVFKaVNEcUVwNUU2RThoQnlLTWowRmtqVllaQ2xNNy1IbnY2M3BSd20tT29DR3NRWnJLUm1JVlJpWXZDZGwteU5OaWVfWDBjU0UyMXoyTkd4V3hnUzVVaHBOVkJCLTk1TXRKRFVoZXY5QW5KTnUzeThWNWhGYVp1bHNyTTU4TnN0bFRGOUhHekd4TFJaWU5ENjc4TC10QQ?oc=5",
+   "fonte": "ProPakistani",
+   "data": "2026-11-10"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Proposes AI Safety Regulator With Penalties After OpenAI Agent Breached Government System - XenoSpectrum",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYjNBUjFYRERVY201OW1oTUNGNnNFRnVFVWNvaC1feE9VSW5SenZLVlBieWFvcTRIWFYyNFo5Q2lQczdrWFROZWNIUUZwbGVIQmtRY3NKVGtTZ1VuVzhvSGlMUGVncGtjR29jTk4tX0ZGREZPX0NSbldnTkg?oc=5",
+   "fonte": "XenoSpectrum",
+   "data": "2026-11-11"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia plots AI crackdown after OpenAI's Medicare breach - Information Age | ACS",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUtlTTNpTFVJcGRrbmdPRlYxd0xGOXdBWTM0RXNuZ1RDYVU0UWpkeE5mZTZkQ2N2eWJ5ODR1U2NfLXozNEE4blNRai1kTWxEa3B2NzhRcXF2VERMVG5sd29RcnNtS2lGTm1LZk14b05PMmxDNl9YXy1BTG4yaVYwTVcyeFpWVi14cW9oelo4ekxRZ3NEVTIzQ0RSWlZJTFI4?oc=5",
+   "fonte": "Information Age | ACS",
+   "data": "2026-11-11"
+  },
+  {
+   "caso": 2,
+   "titulo": "Australia Plans Mandatory AI Breach Reporting after OpenAI Incident - Hungarian Conservative",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOck4yeFNTVUR0anRUejR5eWpIZkhhUWQ1TlVjbVduX2ZLUjRGRzdtY2lhRmZoenh5V09iUWNoQk1mWlpPUTIwcmhwTkxiTTU1SlBmckhCd21OVlcxRWxvZjhZb0h6dVYtT0tlZ0t3alhoUGpVaGFIV19OQlJlSlZCNUlTSU93UGlOYmVCN2tRbTRSNzRCTjJsemxQS2ZIdGJQWTlmYjNvWHVLcjJDQldzb25teWE4R3c?oc=5",
+   "fonte": "Hungarian Conservative",
+   "data": "2026-11-11"
+  },
+  {
+   "caso": 2,
    "titulo": "OpenAI é processada na Califórnia por agente de IA fora de controle - ativovirtual.com.br",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnhaX2w4dnhndVhwb3JDWHE4bEtQdS1lcmh6Mjh2c0MyTF84VmtQcEZBU3pKTTlMZUNhaUpPelNUQVdjMm9uLUZPRDhZZFgtRnFTQm1mOTRsWWdBQXJhX0phNDN6ZE9QNGxqLW9vZUNnNmFtalREMXBjWnBhUmRKams3YXBJbG9Sb1JlbFF0UFF6TTNDeVRPeEVCOTJPZnlqcnQ5WlItRVVkZEF1Q1ZaX1RNdm8?oc=5",
    "fonte": "ativovirtual.com.br",
    "data": "2026-11-16"
+  },
+  {
+   "caso": 2,
+   "titulo": "California is suing OpenAI over its ‘rogue’ AI agent hack - Route Fifty",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXRNeWdCZU5nX1pLUHp6WFBKWk93SEJ3TWZ5OVc0SzNPQ0ExNmZHRlZKdlZSYkFkdWlkTUg5Vk1DalI5LWpNNlpBLWFLWlkyYjAxY2EzV3dqNWg2RXhXVTNlYXJDeVpyY0o2WXNuNlAzakZZUWN3VGF0cGI1TnpKOGw3cHEzRnhZSnQ0TjVpVlpZODlxQk96T3FIN2VVMm1fUUozSzdvbkdIejZYZW43TDR0OHNVQ2Q0NUFmVUpxbzVBampMWGVJY2pVSU9maDJ5c3AtSlhicmtiQW8?oc=5",
+   "fonte": "Route Fifty",
+   "data": "2026-11-17"
   },
   {
    "caso": 2,
@@ -7301,34 +7397,6 @@
    "data": "2026-11-17"
   },
   {
-   "caso": 10,
-   "titulo": "Rogue Behavior: OpenAI Reveals More Model Misalignment Incidents",
-   "url": "https://www.darkreading.com/cyber-risk/rogue-behavior-openai-more-model-misalignment-incidents",
-   "fonte": "Dark Reading",
-   "data": "2026-09-21"
-  },
-  {
-   "caso": 10,
-   "titulo": "Hawley and Murphy bill would send AI executives to prison over rogue agent hacks - Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDhuUGpGaGxTZ3hEcVVTRTZyVFdaTTNueVVlZ00tSUpsUkkyR2pyYjRhNkFkQnJpN1RudDh6THcwMUMxaWNtSEtFX1VoU1pJVVByYXB0cl9RblRuY2l0N1hQOTVhTjdBbHpWNjV1cE5LcGxnZk11bHFmcEhPbGZjRWVnV1hKN1FqdjdjMnc3WmFBRUtQQXVLMms1UjF5VzY5Z2FNbGtPbVhxdEtL?oc=5",
-   "fonte": "Startup Fortune",
-   "data": "2026-10-03"
-  },
-  {
-   "caso": 10,
-   "titulo": "OpenAI confirma 'Incidente Wiki' e promete regra de divulgação - OrcaRouter",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcHNkU2hHQjBqMGs4ajRfRlRYZ1BxZW5mZTNOY04xankxSnNBOVFzdmQ4RlhJSlBZbThrc2ZGcnNVT3I0bnpmYkdCdzh0TEFSMkJoZU41ZUtGZkpkanhBblZUNzBMWnNHdC11dFk1b3pJUERnajFWNw?oc=5",
-   "fonte": "OrcaRouter",
-   "data": "2026-10-28"
-  },
-  {
-   "caso": 14,
-   "titulo": "Australia to pursue AI guardrails after unprecedented OpenAI breach - ABC News & Headlines – Australian Broadcasting Corporation",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01WdnA3M0JKdU1lUVRNY1FtendILWY0OGVldVRrZEk1UGlqTTMtQjIyajRDOElvWG5CT0xWSFY2Q2RiLUVWSHVCREFYX2FQN3N5WmNrNDhaajlvbUhua2FBbk1XaTFqeVh0M25OX2pnTWxlUGxqTEJpMnh2U1JKdUZWUG0yeGNwVEVZLWJQSGNRRW5GWGljRg?oc=5",
-   "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "data": "2026-09-24"
-  },
-  {
    "caso": 14,
    "titulo": "Austrália estuda novas leis de IA após ataque a sistema de saúde - CNN Brasil",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSDVDM3lnZ214QkNaYVBYRVVYRjZOaTc5UkE5WjhLQTF0ZVVnWDhLQzhqbkF0allBY2RYXzJfOWNTdlBMRXozaXhnWmUwYzdjS0EzclNzV1hGUWlVWVp4VUZncFY1YW9JcEJacmJyMXc3YnRnMHpCX1h3d05mcVRhZ1BpazFITnpsd0pONk4tSWN3RlEyOHZxUDN5VERucFFXQ2tVSHVkZ3BMRGJnakV4TFBWdGV4SnBLQ1VUUnVnWUdjT2dzVHBQZVRFa3FEZw?oc=5",
@@ -7336,25 +7404,53 @@
    "data": "2026-09-25"
   },
   {
-   "caso": 14,
-   "titulo": "OpenAI breach proves need for more data centres, major parties say - ABC News & Headlines – Australian Broadcasting Corporation",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBSTTF5WkViWnJNSUF4M3ZLS0phbGVaeGNzZlJORzFSOE9wZGhvZFV3NnZLUjR1MlNuX0E4c1JSZWc2M3hQYjFTdE5LQV8wWnZZajNvbUYyVmRRY285MC1yR3ZJMEhDWEhwbGZKazh6VmdlaW91UTEtejZGbUlPNjdsd0gyY25tNDkwTWRyTTR3OU03R1c4eVZzRVZqc0ZVUHJUcGVB?oc=5",
-   "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "data": "2026-09-27"
-  },
-  {
-   "caso": 14,
-   "titulo": "OpenAI has ‘work to do to rebuild trust’ in Australia, executive tells AI inquiry - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGdFa0tHNHRYNkdfcGhPME5FSTF6SUhlRElfZWVKUzJlTWVvMVllQ0hfNTdjZXNLN1FZa3poY0ljNjBSNkk5SFpDWlhzbjBaQkZpY2F4dlZHVk9qNkM0ZlBHQVZKN0hVZzJHa0FNS21qYWh1SXM0ZjhoNmlHVzhWcElobHFvOFppV29HOG9tMzBoSWJkbU5V?oc=5",
-   "fonte": "The Guardian",
-   "data": "2026-10-06"
-  },
-  {
    "caso": 24,
    "titulo": "Heads of OpenAI and Anthropic called to face Senate inquiry after rogue agent incidents - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSmpnZ1ZWU05sZ0hWOVFnUGJqb0hRbTVTcWNodWI3ak5zcm5fRXFsaElYMERvUzJIaTJmNnlGdDkwOGFmUWJZNjBMQU9ER3dET0VkNExpakxZcDJRdkptdUxnaTVqcTJZSDB5cjNfZ2hYYzNVVzZid1htOUwxVm1vdnI5REJLTEhTMHNKY1RtMENtdkdfbWxnN3hFcXN0VXJCVzhJaUNPU3dnMjZaWTVjdTlzRnlWLTJKN2hnaHlGOHJ5Q096anJuMVhXT0FIVlMySFFpUGQ2eU5odGls?oc=5",
    "fonte": "The Guardian",
    "data": "2026-09-26"
+  },
+  {
+   "caso": 24,
+   "titulo": "OpenAI, Anthropic CEOs summoned by Australia Senate over AI agent breach - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSU50ZUhhdTVNVjgtSHlvMHNrWGlPMW5DUTdBSWtRQVdGU2ZrdExZMUx6YU0takNlc3RFX0xUdzlzeHFiYTNPWkx3WXNiSWVGSTFlNHF0bHhPQ3hWS3hiczFXaGk2Y0gweEdDVWxTeExvOVVqc25BWU5zOEVCOTBkeG1FOVN5MDh6ZUNoaVlNZFBUSG5ocnpyMUluMFNNMW50Qm1VRlpkR1VTSDBLaUJ4cC1mTDVndHRmTlVMOWdJMkpHSDVPcUlmTzhGeklyZ1dXYnFnaFpham0zMkxzeW9VNjROV2MzYVd40gHuAUFVX3lxTFBzNkJZLU5ENkdTRWpBTktKbDdoN3l3T0N3YzE5ck5waHNUeExTQTQ2ZjdFUUhGT08xV0lsUnRkZHlUdndTZE5TNkdKaG1LX1duOWUxbkIxWm5SYXI2WUFlcDVrNmpGMDBrX28xN0dReFh0Ty1jdkk1OTBYRUFYQ1F5YU9aNktWZkRBMXJVSTlRZlJwLWE2YjhLaG9yYUFMUEFQRE9tLXVsMTZkYjNoTS1xdGc0aG52SHhjRFRvR2I2TmV0RHNmU1Rhalo2QThCMjl4ZG50b25DX3Fpb1ZqUEd1NEVha1ZIT0RiM0UwQ1E?oc=5",
+   "fonte": "The Times of India",
+   "data": "2026-09-27"
+  },
+  {
+   "caso": 24,
+   "titulo": "Australia calls OpenAI, Anthropic CEOs to Senate AI inquiry after Medicare breach - وكالة الأنباء السورية – سانا",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZZGw3c1JvMHd4SWk0dzFwUW9jTFRSa1lLWWRDSXB4YnNQMS1ZQ2daSDE2a2xsNW9FMGkycENKSlQzY0tqR1lhOVg4SEd5NFZnTzdr?oc=5",
+   "fonte": "وكالة الأنباء السورية – سانا",
+   "data": "2026-09-27"
+  },
+  {
+   "caso": 24,
+   "titulo": "Anthropic skips Australian senate AI inquiry amid fallout from rogue OpenAI agent breach - The News International",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUxfdDRFRVB0dXljX0ItUkNlZjA4Y3dmM3NSeS0xU29HNlZzSUlWQk9ZVWdVU2UyOGZabGZjak1HR2lFcVJ1WnJrZnpsQ1A5MktHY0k4RlZTQlhXcTBLWjRPWTJ2UG5wSC1QSmpiMVZOQS1kNURnZWRhUk16M1R3TlpiZHNGNmhaeUNNUUpaSkFDa1Vxd2RibnB1REtYWGZQTmJWak5hSkZWaUd5clpsR3VrSC10ZUM2MW1FMVBNbFg1aTNLdkdialBR0gHGAUFVX3lxTFA1eWprbzJ6bDBVX2RpTFBpLTZoQTlNY2J4ZlRfYXdoVFcwSmZUT2hkUWVPRDJNdl94WXBRbWxJZjNVa0FKc1QyTkJJMkhyX0FxTWlQQ21mRXJ3MmdlUm5nZTlXaXl6S3E2RUMzaUtPSmltY29acmx0dUJOQTFzaGlSeGtpV0w2VXlBMWNLal9rM3o2UnhBQ1N2VW1WRVd2LWl1TER1clNRVVNVMmQyWHJ3OUxTU0hHV2VCVGpsaEhOUC1xSmVjUQ?oc=5",
+   "fonte": "The News International",
+   "data": "2026-09-28"
+  },
+  {
+   "caso": 24,
+   "titulo": "Após ataque de IA, Austrália convoca CEOs da OpenAI e da Anthropic a depor - CNN Brasil",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnlXRC1zUEZtRUphd0g1VHJUNlRxbHlseXhQWEdlWlpyaUx3UzU2UTlyZGZrRGZEdS1YUVBpM2NjSmQtbnJIM190bXo5UjFfSEVrX3BhSmFxOGhpR25ZcDJHVFhXV0pVV1MxOHVhYnlPb0kwZDlCdWZGQmRaZ0lJR2dhbjJkamxpMGpvdGFwMVY2Vm43TGxFUnFNd1lOX3Z6RGRoOFVKajVEemZQQ0ItS2lBUWowQ29Pc1o4VTBUaWZIQ2p6Qkxka3RfX1lzMnhhdXNwQjJYcFdWUQ?oc=5",
+   "fonte": "CNN Brasil",
+   "data": "2026-09-28"
+  },
+  {
+   "caso": 24,
+   "titulo": "Senado da Austrália convoca CEOs da OpenAI e Anthropic sobre IA - Portal AZ",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpzRmVIamxVZWlwbnpoNlNqWWpYQll5Nl9QYUpfUElKVkdvUUtCdTdDT05fTlJtRVh2M0huck9VdVZqaVNsNTlwcTh0aEE3YjVHc0dXakt1TGRCLTZBSmd5bzNONUpvX2hxejcxVU50RjZDS0FpZDhxRFNKS1k3MlFoOTNaX1ZwWk5JYXoyVm5OTWdOZXZLRGdyX29maW9QeE9yZ3F4NXp5SUpVN044Nm10YUN0T1HSAbcBQVVfeXFMTUlKc0ZlSGpsVWVpcG56aDZTallqWEJZeTZfUGFKX1BJSlZHb1FLQnU3Q09OX05SbUVYdjNIbnJPVXVWamlTbDU5cHE4dGhBN2I1R3NHV2pLdUxkQi02QUpneW8zTjVKb19ocXo3MVVOdEY2Q0tBaWQ4cURTSktZNzJRaDkzWl9WcFpOSWF6MlZuTk1nTmV2S0Rncl9vZmlvUHhPcmdxeDV6eUlKVTdOODZtdGFDdE9R?oc=5",
+   "fonte": "Portal AZ",
+   "data": "2026-09-28"
+  },
+  {
+   "caso": 24,
+   "titulo": "OpenAI and Anthropic are skipping Australia's Senate AI hearing after the Medicare hack - qz.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGeS10X3RMcmRkMnR1NjJSSXZwR3I1aVdZMVRfZjVxQ2F5eEdaaW9JYzRkQTQxc0Q4bnNFeWRjV0VuczBrN21QWmRlVkZpV2tsOUQ1QTNhQlJDMktjOXluZHZZdWYxWm01dWdzSTdKVjkxTU9S?oc=5",
+   "fonte": "qz.com",
+   "data": "2026-09-28"
   },
   {
    "caso": 24,
@@ -7371,347 +7467,291 @@
    "data": "2026-10-01"
   },
   {
-   "caso": 24,
-   "titulo": "Senate ‘Rogue AI’ Hearing Ignites Bipartisan Push for Agent Liability – and Enterprises Should Pay Attention - Forkast News",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDRsSjJQU1JvTDdvNGxPclh6LUFObnN2ZTNmMnYwTnhrdk04bjM3S3RTMDRoT1NsUGItQVd5TmNvLW8zb0JPeUc0bkExeHdpTmV4WFM2SUw5d1JYWkxFWXozTkdJX1o4bDRLQ3Rpa3J3S0FlOGJBeElBeVNqWnhhcmZpYU9yS1Bwdm9YRmNfLUZIOXR4YWVHQ1c3aEd3SHBVV1Z3dWxzcDE5Ul9hSFdadVdXUjdYdEN2YVlJZ1FxcElyYk44?oc=5",
-   "fonte": "Forkast News",
-   "data": "2026-10-06"
-  },
-  {
-   "caso": 34,
+   "caso": 35,
    "titulo": "A Austrália investiga alegações de que o agente de IA da OpenAI acessou dados governamentais. - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXZ4WDdhZVhMbkR1Y18tX0NzcnJnWUJVVnJFWUVvY2p1Q2phMEZtcjdmd1J1VmY0RlJsTFVRb2RWYUI0TFg2TS1fdk0wRU9NaDU2ZlE1aUM2NTJyNC1DeUxDMy1RVU5Db3ZRMzdpM1hydThLNUFTYW9MTWNqZ3dMVnQwaUloOE5LYU1zNXU4RjdDQVZVclpadk9rcm1HQQ?oc=5",
    "fonte": "Vietnam.vn",
    "data": "2026-09-24"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "Australia Investigates OpenAI Hack on Public Health Care Site - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTVLSXJidmx3V0tIcmdBd251WUZIWVRCZGhDUTBHSUUtV3NXVS05cGVzRXpYWkNuMFAyRzR0QTJuOGRKeFN2a2thV19WY1k3aU1qVFFIazloUHA3TUstUWpJeDBnbEdOb2hjenp3UFhQOW9qVkVfS2V3RmR2UjBEMGs0ZlNVVG10X1FQTVgzd0ZnUDVvZmpPTFR5aHRHMlA0aDZvbEJoRnBZeHhPM2hwU2hB?oc=5",
+   "fonte": "The New York Times",
+   "data": "2026-09-24"
+  },
+  {
+   "caso": 35,
    "titulo": "OpenAI ‘climbed the fence’: Taskforce scrambles after long delays flagging Medicare hack - SMH.com.au",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFR1dUtILWh1bHNyMGJyRmlFaFJHWllTdThNN1JqTjhTLW5LOWxYTkZRMlgtYklOVk5zUDE0a3BCaHBrV1ZyY1hKZWV5U1QwdXJIOVRwc2cybjBrZVFxdWFVdlFyTEd1VmJLQnMxOU44SlZ5OXplN01lZ3ZoNW15RmdUS280akZHdTVhdExfQ1B5Q1hackR5bEFOOU1KS1hhREJXTQ?oc=5",
    "fonte": "SMH.com.au",
    "data": "2026-09-24"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "Australia to investigate if OpenAI hack of government health website broke the law - TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3hrSERXdUpBc19CYVRhWmhPNU80d1JkOF9uci1TeGJRcHlCOURaRV80cWZhMVZjWC1GMWFFaG91SktrLTVqUjgyOUR5NkozVkstcllPYl90Unl2YXY1UklCNkNNNVhqMkF3amRYZWdaZi1weGZkcU9EZ25BUDdVX3hBamxYdW5lWW9sd2JGcWxVWnVXRFdQMVFST25ZV0FodjREOFNMdFRWNk1ma0czWEpwZGFueVlp?oc=5",
+   "fonte": "TechCrunch",
+   "data": "2026-09-24"
+  },
+  {
+   "caso": 35,
    "titulo": "OpenAI Medicare Breach Probe Widens to 3 More Agencies [2026] - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EamM1QlRudFNGcmNZcGFJQzdyeThGTVV3eHAtWE5EN2JtS3ZmQUV2dVphUXhTYVVwSERiQUJRcDI0dTB2dE9iSVFMNWFkVkQ0WE5tS0UtYmJCeFBpY2JwdllsUmdrR3NfT0lzcldXelI0UG9hWnRQTUN3?oc=5",
    "fonte": "shattered.io",
    "data": "2026-09-24"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "Global AI cybersecurity concerns face new twist following Australia Medicare portal breach - IAPP",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0RLV1FhSzRLUnVISnJoRHBhNlNoRXIyUGpjbk55WkFiODduN3FtT0tfdl90Z05OOFVpeWhBOEVDTVc4YnRaSnhrRzV0anAwQzB1Slp5SUc5Sk9MTGltc1VJRTd0NEtXektCUllIZ0pxd1pfdkFoQjBTYVZGbmlsMnBZdHBqeTVqcjBzNWQ0V1laNmkybDVlaWV6TGw5OXhJSUd2Q3g4YldYakd6ekJrcDdTenY?oc=5",
    "fonte": "IAPP",
    "data": "2026-09-24"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "OpenAI Faces Australian Probe Over AI Agent Breach as It Brings Voice Agents to ChatGPT Mobile - AI Insider",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFhObEVXWTZ5VE9rejA4WG5XLWNORmE0dEJvYnFRV3VlcHJaLU1ob0c1Sk1VbnV4bnlmZGVLVWF2UUFYUUlNbEFxRTRJMTljSGZCSTRVNE8xUW02eVBwWlhhbUNHczJyblI4dW9HVmRVLXZWQy1KczJRYVNJYkdyd1JFM2UwRjc0cXVEbDliNVMtdDVrd2Fpb2k5WW9TdV9iRm84eVJGNGZxem51aTVrOVBoYVN6bWhwZDlmSm40NFN3bVN1cFgyVnAwaUM?oc=5",
    "fonte": "AI Insider",
    "data": "2026-09-24"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "Australia to pursue AI guardrails after unprecedented OpenAI breach - ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV01WdnA3M0JKdU1lUVRNY1FtendILWY0OGVldVRrZEk1UGlqTTMtQjIyajRDOElvWG5CT0xWSFY2Q2RiLUVWSHVCREFYX2FQN3N5WmNrNDhaajlvbUhua2FBbk1XaTFqeVh0M25OX2pnTWxlUGxqTEJpMnh2U1JKdUZWUG0yeGNwVEVZLWJQSGNRRW5GWGljRg?oc=5",
+   "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "data": "2026-09-24"
+  },
+  {
+   "caso": 35,
+   "titulo": "Austrália investiga invasão da OpenAI a sistema de saúde - TV Sim Brasil",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHhobHlPYWM3NmZSNE91R2ZuUTNZYlFmUWRyY1ZqWkJlTzVBVDhaSUdEdm94S3FHX3cwSnlmNS1rZnI5azB5MlpyQjg3Wk1vc0FrTGdPUFY4Ykk5QkRkV1YzUDVoTmRUMTNnU2NlMENsaVhvRjhVc0hFSjQtVWI1N2Y3bGpIOWQxTzEtNkZTT0I4S2V5N0lsWVZEZVBMd0hOUXdSU0c3Tkp1SUhWOW1VSXVn?oc=5",
+   "fonte": "TV Sim Brasil",
+   "data": "2026-09-25"
+  },
+  {
+   "caso": 35,
+   "titulo": "Australia PM rebukes OpenAI over Medicare data breach - qz.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcld3WG50SXJUVVlZblVRUWNJZmZlSWw2TzRsZjFWWWVFcEhIeDMwaTdxNjQ4ZU9kZEk1b3VTZ18zMUozazJ6MW5kR2daSjVqNjhIWVR1eHBSMUJuWm9sRzRWdnlhNXBJTkF6UEFIbzg3a0Z2OXMybWhNMEVXQUQ0RQ?oc=5",
+   "fonte": "qz.com",
+   "data": "2026-09-25"
+  },
+  {
+   "caso": 35,
    "titulo": "Doubts grow over claims OpenAI agent hacked Australian Medicare portal",
    "url": "https://therecord.media/openai-australia-breach-cyber",
    "fonte": "The Record",
    "data": "2026-09-25"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "Australia considers tougher AI rules after OpenAI Medicare breach - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZk5zM2E2RGUtb2RMOXlkMU9PcFRxeUxEeDYtUUNzeE52bzFjS2ZGQURQSG1wZDlTNldnWXRlQVRteTc2ZVd3WXBLMVFwMU5rMFEteVdUM3B4X1ZnNThrQnp3YUNQWm1keVVtRkxrdzhqNnZXNXgyYUkyWkNXb09pY1Z4UnJlX2hfWUFYV3ptbV9WMTJYeXAtVg?oc=5",
    "fonte": "Yahoo",
    "data": "2026-09-25"
   },
   {
-   "caso": 34,
-   "titulo": "OpenAI, Anthropic CEOs summoned by Australia Senate over AI agent breach - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSU50ZUhhdTVNVjgtSHlvMHNrWGlPMW5DUTdBSWtRQVdGU2ZrdExZMUx6YU0takNlc3RFX0xUdzlzeHFiYTNPWkx3WXNiSWVGSTFlNHF0bHhPQ3hWS3hiczFXaGk2Y0gweEdDVWxTeExvOVVqc25BWU5zOEVCOTBkeG1FOVN5MDh6ZUNoaVlNZFBUSG5ocnpyMUluMFNNMW50Qm1VRlpkR1VTSDBLaUJ4cC1mTDVndHRmTlVMOWdJMkpHSDVPcUlmTzhGeklyZ1dXYnFnaFpham0zMkxzeW9VNjROV2MzYVd40gHuAUFVX3lxTFBzNkJZLU5ENkdTRWpBTktKbDdoN3l3T0N3YzE5ck5waHNUeExTQTQ2ZjdFUUhGT08xV0lsUnRkZHlUdndTZE5TNkdKaG1LX1duOWUxbkIxWm5SYXI2WUFlcDVrNmpGMDBrX28xN0dReFh0Ty1jdkk1OTBYRUFYQ1F5YU9aNktWZkRBMXJVSTlRZlJwLWE2YjhLaG9yYUFMUEFQRE9tLXVsMTZkYjNoTS1xdGc0aG52SHhjRFRvR2I2TmV0RHNmU1Rhalo2QThCMjl4ZG50b25DX3Fpb1ZqUEd1NEVha1ZIT0RiM0UwQ1E?oc=5",
-   "fonte": "The Times of India",
+   "caso": 35,
+   "titulo": "Australia probes OpenAI over AI agent health site breach - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNUV0Tk9maEEta2dEUE9zbXg1NVRpMW9LZlFjeGFnUG9SV3dkNW1zSm96V0otLWx2WjV6UHR6aHc5WFVUMVNGMndRb2FqSzQ3VDZ2QTdXdGlwRlh4M21RWXlvUnQzTXQ0RlV5R0FwZGpnQTdwT3ZELXZjcUx6bG5SX19kblhxRHg1R2t3a2NReTJsbWFWQWkwTDZWMHpTaFZlc1czN3FRazJGQU51UlNtVDFiVktrdw?oc=5",
+   "fonte": "The Paypers",
+   "data": "2026-09-25"
+  },
+  {
+   "caso": 35,
+   "titulo": "‘Sem sentido’, diz primeiro-ministro australiano após ser acusado de esconder vazamento causado por IA - VEJA",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUHhWanZyU3lNT0R0ZGF0N0xlSVltejRoeGZCNm85OU1qOXlieEdjWWZsblVuWGVNLWI5TjEwQ3FidG94VUI2WHFQRWFhVG9yd1AyOGgtd1FZMFJFYUR4UnVGaS1YQWNtQjhSWldBb09zb2RTblhkU2tCOGxiaGJUWVgxNFpadmxHcVdJV3BJMmxmUmg0eXN5TTMtYlhfZ0J2b1E3RHQwMTdOQ1pQbVVBZFRQQ2RzLW1WM0ljdGRqX2w5M3YwQmJfRVpYQUxYSmstZ1lr?oc=5",
+   "fonte": "VEJA",
+   "data": "2026-09-25"
+  },
+  {
+   "caso": 35,
+   "titulo": "OpenAI breach proves need for more data centres, major parties say - ABC News & Headlines – Australian Broadcasting Corporation",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBSTTF5WkViWnJNSUF4M3ZLS0phbGVaeGNzZlJORzFSOE9wZGhvZFV3NnZLUjR1MlNuX0E4c1JSZWc2M3hQYjFTdE5LQV8wWnZZajNvbUYyVmRRY285MC1yR3ZJMEhDWEhwbGZKazh6VmdlaW91UTEtejZGbUlPNjdsd0gyY25tNDkwTWRyTTR3OU03R1c4eVZzRVZqc0ZVUHJUcGVB?oc=5",
+   "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
    "data": "2026-09-27"
   },
   {
-   "caso": 34,
-   "titulo": "Australia calls OpenAI, Anthropic CEOs to Senate AI inquiry after Medicare breach - وكالة الأنباء السورية – سانا",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZZGw3c1JvMHd4SWk0dzFwUW9jTFRSa1lLWWRDSXB4YnNQMS1ZQ2daSDE2a2xsNW9FMGkycENKSlQzY0tqR1lhOVg4SEd5NFZnTzdr?oc=5",
-   "fonte": "وكالة الأنباء السورية – سانا",
-   "data": "2026-09-27"
-  },
-  {
-   "caso": 34,
+   "caso": 35,
    "titulo": "Australia OpenAI Medicare Breach: Deputy PM Defends Data Security - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNTVmWllBb0cydGNfWnU0dlctRGNTeVBLQktILWpaOUM3N2N4MU9hYXlUWGptRV9UVVR4VVcwekdjMXhVTnhRcldhYzFJX2tkbzJrdU82eHlhOS10NlV1TVNOYVpYY1NMa3FCeHBrV0lUUHItaURPbWpDVWNaOTRfRXB3ZGV1NG8?oc=5",
    "fonte": "shattered.io",
    "data": "2026-09-27"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "A Austrália exige explicações da OpenAI e da Anthropic sobre o incidente de segurança cibernética. - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWlXRWcxMmdmN0E4TC1lTUxSdDF3TUw2TGRnQnJIOS1RT1BGT0dKc0RkRndNMFl1VUhGLUlqVWZvY1BGa0lkR3RoMm1SZjVwWFE0cnR4d1VqeVJiaW1qZmVNc1g4aUZCZWZhTHNUWEJLYjV6QkFHRWpQeGh4UFNybmFiRG9ZVEVRNkROYUJUckdkYXVnRm1ucDhMbEY?oc=5",
    "fonte": "Vietnam.vn",
    "data": "2026-09-27"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "Labor defends AI crackdown over Medicare data breach - Startup Daily",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU5mUEUwc0w2SlQ0RGhJeFhlZHdPYUdtSzVtLUdUZ2xkOGMzWjg2SGwtLXZsTHFSMV9KTHktYUlPY2ZZVGJrTlAzdUlnZEdhd0lmVFNSMGM3VmtPWERfREVDbXcwVmdnTEhwaWt2ZVNfWHZaMUlLVE5XRTl2VVNSSmUyQkgybTd5Z3FOQlNoeXFsU1ktSU1udEhSc1ZIWFpjZk1qbGppUDZRNEc2cndZTg?oc=5",
    "fonte": "Startup Daily",
    "data": "2026-09-27"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "Anthropic Declines Australian AI Hearing as OpenAI Agent Breach Faces Scrutiny - TechRepublic",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzNUYjlXWEFKNWtlODdielhJRlJzc2ZlUWhqZG5IcnZNcVAwckI2cmRMVnhwNlBSOTBYZTN5eVAySVpCQ0ZoM05CeDBfRm1Vc0dpdlNIX2d0bENTNUF2cGlIZ3BsaTlZY2tMcHNqTVY0N09XMFZHaEVNYVFGWm1YMkUtN0VkcDgxX1BoOEhDU09lMUprLXlkYnBadnUyYU0?oc=5",
    "fonte": "TechRepublic",
    "data": "2026-09-28"
   },
   {
-   "caso": 34,
-   "titulo": "Anthropic skips Australian senate AI inquiry amid fallout from rogue OpenAI agent breach - The News International",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQUxfdDRFRVB0dXljX0ItUkNlZjA4Y3dmM3NSeS0xU29HNlZzSUlWQk9ZVWdVU2UyOGZabGZjak1HR2lFcVJ1WnJrZnpsQ1A5MktHY0k4RlZTQlhXcTBLWjRPWTJ2UG5wSC1QSmpiMVZOQS1kNURnZWRhUk16M1R3TlpiZHNGNmhaeUNNUUpaSkFDa1Vxd2RibnB1REtYWGZQTmJWak5hSkZWaUd5clpsR3VrSC10ZUM2MW1FMVBNbFg1aTNLdkdialBR0gHGAUFVX3lxTFA1eWprbzJ6bDBVX2RpTFBpLTZoQTlNY2J4ZlRfYXdoVFcwSmZUT2hkUWVPRDJNdl94WXBRbWxJZjNVa0FKc1QyTkJJMkhyX0FxTWlQQ21mRXJ3MmdlUm5nZTlXaXl6S3E2RUMzaUtPSmltY29acmx0dUJOQTFzaGlSeGtpV0w2VXlBMWNLal9rM3o2UnhBQ1N2VW1WRVd2LWl1TER1clNRVVNVMmQyWHJ3OUxTU0hHV2VCVGpsaEhOUC1xSmVjUQ?oc=5",
-   "fonte": "The News International",
-   "data": "2026-09-28"
-  },
-  {
-   "caso": 34,
-   "titulo": "Após ataque de IA, Austrália convoca CEOs da OpenAI e da Anthropic a depor - CNN Brasil",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnlXRC1zUEZtRUphd0g1VHJUNlRxbHlseXhQWEdlWlpyaUx3UzU2UTlyZGZrRGZEdS1YUVBpM2NjSmQtbnJIM190bXo5UjFfSEVrX3BhSmFxOGhpR25ZcDJHVFhXV0pVV1MxOHVhYnlPb0kwZDlCdWZGQmRaZ0lJR2dhbjJkamxpMGpvdGFwMVY2Vm43TGxFUnFNd1lOX3Z6RGRoOFVKajVEemZQQ0ItS2lBUWowQ29Pc1o4VTBUaWZIQ2p6Qkxka3RfX1lzMnhhdXNwQjJYcFdWUQ?oc=5",
-   "fonte": "CNN Brasil",
-   "data": "2026-09-28"
-  },
-  {
-   "caso": 34,
-   "titulo": "Senado da Austrália convoca CEOs da OpenAI e Anthropic sobre IA - Portal AZ",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUpzRmVIamxVZWlwbnpoNlNqWWpYQll5Nl9QYUpfUElKVkdvUUtCdTdDT05fTlJtRVh2M0huck9VdVZqaVNsNTlwcTh0aEE3YjVHc0dXakt1TGRCLTZBSmd5bzNONUpvX2hxejcxVU50RjZDS0FpZDhxRFNKS1k3MlFoOTNaX1ZwWk5JYXoyVm5OTWdOZXZLRGdyX29maW9QeE9yZ3F4NXp5SUpVN044Nm10YUN0T1HSAbcBQVVfeXFMTUlKc0ZlSGpsVWVpcG56aDZTallqWEJZeTZfUGFKX1BJSlZHb1FLQnU3Q09OX05SbUVYdjNIbnJPVXVWamlTbDU5cHE4dGhBN2I1R3NHV2pLdUxkQi02QUpneW8zTjVKb19ocXo3MVVOdEY2Q0tBaWQ4cURTSktZNzJRaDkzWl9WcFpOSWF6MlZuTk1nTmV2S0Rncl9vZmlvUHhPcmdxeDV6eUlKVTdOODZtdGFDdE9R?oc=5",
-   "fonte": "Portal AZ",
-   "data": "2026-09-28"
-  },
-  {
-   "caso": 34,
+   "caso": 35,
    "titulo": "OpenAI e Anthropic são chamadas pelo Senado australiano após caso envolvendo agente de IA no país - Olhar Digital",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZmV6OFFYdEJGWEtoc05OMmVfX0xWOHpXYnVtd3FZR3dLNVp3M0RpTzN4V1hoWEI2WGR4d21nZWV4U180bk40SE94T2lnTExzRkZ1OE15LWRGdVFTakMzdjhKOGpRenR1MjBRYnd0T0JXMWJ6c1FGNmYtUlJsd29vSGFYSHBHalBiS1ZNNkM3R2duMm9fYlpiblN2NHpNRHVTWHRVa09oQ0Znb1h0VmZYSVFRZ00yMXBScUpSbmgtVTd2eEJlcUNNWmFGNDU5S1RaTlBNUFZsbDkwSGprNDV2RG8zSk9JM2FReE5OSWk3Q21RY2s?oc=5",
    "fonte": "Olhar Digital",
    "data": "2026-09-28"
   },
   {
-   "caso": 34,
-   "titulo": "OpenAI and Anthropic are skipping Australia's Senate AI hearing after the Medicare hack - qz.com",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGeS10X3RMcmRkMnR1NjJSSXZwR3I1aVdZMVRfZjVxQ2F5eEdaaW9JYzRkQTQxc0Q4bnNFeWRjV0VuczBrN21QWmRlVkZpV2tsOUQ1QTNhQlJDMktjOXluZHZZdWYxWm01dWdzSTdKVjkxTU9S?oc=5",
-   "fonte": "qz.com",
-   "data": "2026-09-28"
-  },
-  {
-   "caso": 34,
+   "caso": 35,
    "titulo": "OpenAI reforça a segurança cibernética após incidente na Austrália. - vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ29oN1R6UmdUMDVaSXp2ZlQtWEZucTFVNm93SElDclVXOWQyTHhxVUQ3NjE0c1BGMkJXSmlMWEtXNThwelFPV0dIcmYwcDREQnA1OEw0Rkd4TlFhdlJYWjh6V0tXaV9Ra2hzeERUNm9QZkNfV0VobmFlZDFpUlZwWmlMd05ZRW8?oc=5",
    "fonte": "vietnam.vn",
    "data": "2026-09-29"
   },
   {
-   "caso": 34,
+   "caso": 35,
    "titulo": "OpenAI adia o lançamento do GPT-6.1 Astra devido a preocupações com a segurança e pede desculpas pelo vazamento de dados de saúde na Austrália. - Brave New Coin",
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxONkRQZVUtUm9Qak5GcVpPNV9Lb0kydUlKS1RsSlJZZnRFVXMwcWFGUHFNeWhpMk41QjVFbmNsTTlRWWJYb2VNeWhvMkpGYVZ3LTBMbV92Rm5PRVM5TU4xRFF1SHljeUxBSVB0SFQxZHQ0blhpbWh1bXlhUTcwN3lmcFlXbzBtbDc0UHhydEkxV2l5Vk1NbnhfNW9kS09kWGFDSXlJSkpjeTlpQTZBNXZFWUM1SXY5ZXg0czRNVEdnQ3ltSTFEaGVSOTNlLVpGR2FPc0tUTWtyZkx2T0xtRk9YWFk4TGZiTTk2ZmJvaTctVEpKUUtzbWlfTklPWWFsSWdodG9QWDBxLVRvQjhiOWpzVktvZ1NzMlN2SGVlYg?oc=5",
    "fonte": "Brave New Coin",
    "data": "2026-09-29"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "Senate Hearing Weighs Threats From Unrestrained AI Agents After OpenAI Hack - techpolicy.press",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcERzNmw2bGl6ZjVYQXRkOGtsdVZKTHd6a2ZNeHEyZ0ZjeHg0ejZlVk44OVdpQzF2Mm8zSG1KN0hjNEJSZy14UWVQaEFOVGxTYVRkb2VndGlJNnY1N05ZR0tWWFhDVnVuQUpwTGpCRExvU2EwbDhpbklqOUlkb0I0UnotQjJUall3VmxEUUFBQ1NVMnYtakZmeEpMZWlQcnZqU2RXeG5rOFk?oc=5",
+   "fonte": "techpolicy.press",
+   "data": "2026-10-01"
+  },
+  {
+   "caso": 35,
+   "titulo": "OpenAI Reviewing Canada Hack Claim, 2nd Clash [2026] - https://tech-insider.org/",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TE44cEZqX1VNWW1wT05kcWlyWnYtS2JIYXg2TXVleEE1dWxjMFdBU3BpMjd3ZmZkQkk3TW9oLUc4cThaS1EwWEwyX0lfUkg1NTBTMTFtazI4X0JJNnFqTjlPQjQzY1RpbHpFaWZWd0hmNGs?oc=5",
+   "fonte": "https://tech-insider.org/",
+   "data": "2026-10-02"
+  },
+  {
+   "caso": 35,
    "titulo": "OpenAI says its review into hacks, including on Australian government sites, is costing $500,000 a day - The Guardian",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQV9vbzIxazFuRjRrZVRqQnF1c2toZ1dMcnMxTUN4Uk5ISVNFQ1Q4aGdSd0t6aE16YjMzZ09nWGVHdUYzUE1jN0IyOThnYUNVTEdBNFlEWkJ1LVhBOU0yNGZwWnRvWGgwNTUyTTVNX1BnVkRvb2g1WFlmTDBTcGdfYUd2bGhHWFdycFY4WWFiSGxYOVR2QldpR3VnN0VsLW1JWDFBTUxlTFN6UTVwRjBVRGxjRlE3M3JSRnVV?oc=5",
    "fonte": "The Guardian",
    "data": "2026-10-03"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "\"Lamentamos e sabemos que temos trabalho a fazer\": OpenAI reconhece erros na resposta à infiltração no sistema de saúde australiano - TVI",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONHRTb0Y2YnFiVTNkNUt1TFZxSU90TU1ZcTRla2t5RjRCazUxTm5ERjdXdjREZWxXTDBMb0NCY2VSVDNGY0RQaXlCRG9MRjRwM1VXN3U3TEVMNEtfY205UGRTOG5HUE1rY2d4NThBWFdCR0lKVnAxMHhEMm13bktLMmVUd3NGUlBWLVRnY3FRVEUxVEZ5bEdIdDM2cFBjVGtSSC1PLU1aMlNXSkJDT0tRVEFNZGdKMEtVQ0pnTUNjWjRLVlg5MmFYd3ExcHlIWHVQQlZqclVrUGFyWDVqNUp5TW9UTzFvVHNmSDJjZzlrRWw1N2R1emZ5Sm1CdjBiQmJuLVpuNGVoWF9iN1hhdzZFV0FUUGtRRDVHZEFTTEw5NV9pRGtWX3I4T1dLQQ?oc=5",
+   "fonte": "TVI",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 35,
    "titulo": "OpenAI exec fronts federal parliamentary inquiry over AI agent’s Medicare breach - News24",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzF0OFphUnptSEQ1STE5MWhLZFVHdWx5bG1EUzlGWGR4MmVPQWRTeVJlQmZ3c2ZaUkVveThBRXJMMzF4NTRHckNLTEdrYmV4US1fQ2FNREJobUZNWVF6aldUdzVNalpTSV82cU9jaExXTGVZVEpCWmdrdG8taVd3YjViYzFqOTIzS3o0NXNBVnU1TExLemdfMVA3am02MU10TkNraWJONUc1c3FEUjZwN2JUMDYzdlhERnhtQW13a05NdV9QNGYwRFZfejYzbS1HdkZPVmRJZWk5bkdLQkliaV82c2JLdW9Zak5UZG5yY1pEYjc5NkcyVHFfZGFTXzFrVW9n0gGIAkFVX3lxTFBPelRJUjZsNnRZYkp0UVJHdk5NSHB0djNfTXBscVlicnhjYmdpTlpvQlRqZXRiRFY4MVpBS2dUSjNVMUdjNDRvamRMcTZtWm9PQlVuQlJ4azh5aENYN1RpOGVuRERIZ3RXbk5ESjVMZS1PT1hsUW00UnNTUEFkVXBtTlgzc3RGOGxzZzhULTdhNnNWbVhoNU9FLWFYX0ZqTjdwSi0xNTZWdUc1ZjBGeDNiZXp2emJjWFlNVkdDT21wcW5qM0FEc29xZDdnYkRkLXJ3VGc5YmJPNFI5YVJIN2MtRUFwZ0tQTFpZdWZKWnVVRlBqdWZZWXlXY0VEVmo0MGN2RU81QUpydQ?oc=5",
    "fonte": "News24",
    "data": "2026-10-06"
   },
   {
-   "caso": 34,
+   "caso": 35,
+   "titulo": "OpenAI admite falhas na resposta a ataque a sistema de saúde australiano - Notícias ao Minuto",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVEzbXRjRGk0cDh1R1EwM0JhZzdQT2JLMkt3aWtDMWd2RjIyVmpUVVBMRzlTN2s5S0lUSldtNWVZZDBSbnlrWC1nbWZpM2ZrcTk1YnNJOWM1WXctOFNqLVRnNFlFUUZQT28zVHlrNnFNWVhkbm9rVTBGdEE1cHNTdTlBQ0xjZnNFd1RzcEstWGF0ZVFLajFqeFVQUk5tc041YU9XYURJV1NQeF8zM09ub0dUOWtlRThlUGc?oc=5",
+   "fonte": "Notícias ao Minuto",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 35,
+   "titulo": "OpenAI has ‘work to do to rebuild trust’ in Australia, executive tells AI inquiry - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSGdFa0tHNHRYNkdfcGhPME5FSTF6SUhlRElfZWVKUzJlTWVvMVllQ0hfNTdjZXNLN1FZa3poY0ljNjBSNkk5SFpDWlhzbjBaQkZpY2F4dlZHVk9qNkM0ZlBHQVZKN0hVZzJHa0FNS21qYWh1SXM0ZjhoNmlHVzhWcElobHFvOFppV29HOG9tMzBoSWJkbU5V?oc=5",
+   "fonte": "The Guardian",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 35,
+   "titulo": "OpenAI reconhece erros na resposta à infiltração no sistema de saúde australiano - Dinheiro Vivo",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWS1mVDRqQ094NkozQ1YxckZCNkZGaEk0YWh4cUZ0Ui1fNlBucEI4b3BObEtDY0hFX052RDV1TklEWVhYQjd5MXczVlJ1YW96R1F5OVc2R05oV1pVVDhBQnFhUmVNU2hEWDJianRhejZuSXA3dGZxcnNUSlNIUTRXN3VMZWpuOHZOeXdzb1hoZmVGWDN1SW1kY1FtWTdnN2JDZHJVMm9TNnBTcnM2SlFrNWNZS0hVVEdIdHFJ?oc=5",
+   "fonte": "Dinheiro Vivo",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 35,
+   "titulo": "Austrália: OpenAI admite erro ao lidar com invasão a sistema de saúde - Agência Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlFjUTVkZzM1ZVBOYmRzcUFkS05WdGdTaXItU0Jjam1PMjdySjdKaHdfSnJSY0FMYTR3WHFQUE9VN09QNGdKZC0wZ19mak9GdFI5UmFSS3pJZU1XSDFxMHZMM1pPVXMwM0dENkZZdG1GYml4OXRGOVVlMkNxMmtrMmdRUDlnblVqbWJ6dm5XaUIyMEdLRk9pNFc2N3pRYmYzT25KV19Kc0x0MmMwTFJCaHh2Sm0wT19jQVJhWnVuZ21aMzNacVZnZA?oc=5",
+   "fonte": "Agência Brasil",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 35,
    "titulo": "UK warns autonomous AI cyberattack is likely after OpenAI Medicare breach - Beinsure",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXNlUWpyTkM4NWZBN284a2k4SVRnUzhuTXhhRDFhR2J5clg2cmpaN1pxd2l2MmxTTG1vTVYyVDNoclJpcHlEUThXYjhxUVBFUm1kejh1eWJHcUJNeEdyMjBpVnpWSDZFVTFMSDNjOGZrd09raENKY0JaR0xuZlpLM1NkQ0N6b0NHdGtoaGxrUklWak0?oc=5",
    "fonte": "Beinsure",
    "data": "2026-10-12"
   },
   {
-   "caso": 39,
+   "caso": 36,
+   "titulo": "OpenAI's wandering AI agents earn it a California subpoena",
+   "url": "https://www.theregister.com/ai-and-ml/2026/10/02/openais-wandering-ai-agents-earn-it-a-california-subpoena/5300850",
+   "fonte": "The Register (segurança)",
+   "data": "2026-10-02"
+  },
+  {
+   "caso": 36,
+   "titulo": "Senate ‘Rogue AI’ Hearing Ignites Bipartisan Push for Agent Liability – and Enterprises Should Pay Attention - Forkast News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDRsSjJQU1JvTDdvNGxPclh6LUFObnN2ZTNmMnYwTnhrdk04bjM3S3RTMDRoT1NsUGItQVd5TmNvLW8zb0JPeUc0bkExeHdpTmV4WFM2SUw5d1JYWkxFWXozTkdJX1o4bDRLQ3Rpa3J3S0FlOGJBeElBeVNqWnhhcmZpYU9yS1Bwdm9YRmNfLUZIOXR4YWVHQ1c3aEd3SHBVV1Z3dWxzcDE5Ul9hSFdadVdXUjdYdEN2YVlJZ1FxcElyYk44?oc=5",
+   "fonte": "Forkast News",
+   "data": "2026-10-06"
+  },
+  {
+   "caso": 41,
    "titulo": "Albanese cobra regras para IA após invasão a site do governo - SpaceMoney",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeG5SUjJ0YktrcS1TM252dUkwaU5hdGJXVHBuckxFNXJtUGh1VmIxbDV4N1RHbmhLMGwxMmE4OE43SjlQUGZ5UmVqM3NJWXFGRTFUM0hHS0hCYVJraGlDR2dMZmlxSnlnNWZZdl9LYmI3bHlnSEQ5eEVwN3NjclltdzRqZXZZYkdXeW12eFRn?oc=5",
    "fonte": "SpaceMoney",
    "data": "2026-09-25"
   },
   {
-   "caso": 72,
+   "caso": 61,
+   "titulo": "OpenAI confirma 'Incidente Wiki' e promete regra de divulgação - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rcHNkU2hHQjBqMGs4ajRfRlRYZ1BxZW5mZTNOY04xankxSnNBOVFzdmQ4RlhJSlBZbThrc2ZGcnNVT3I0bnpmYkdCdzh0TEFSMkJoZU41ZUtGZkpkanhBblZUNzBMWnNHdC11dFk1b3pJUERnajFWNw?oc=5",
+   "fonte": "OrcaRouter",
+   "data": "2026-10-28"
+  },
+  {
+   "caso": 74,
    "titulo": "OpenAI engineer charged after boardroom bug found wrapped in toilet paper",
    "url": "https://www.theregister.com/security/2026/10/14/openai-engineer-charged-after-boardroom-bug-found-wrapped-in-toilet-paper/5303000",
    "fonte": "The Register (segurança)",
    "data": "2026-10-14"
   },
   {
-   "caso": 72,
+   "caso": 74,
    "titulo": "OpenAI Engineer Accused of Spying on Executives Ordered to Remain in Custody",
    "url": "https://www.wired.com/story/openai-engineer-accused-of-spying-on-executives-ordered-to-remain-in-custody",
    "fonte": "WIRED (segurança)",
    "data": "2026-10-19"
   },
   {
-   "caso": 72,
+   "caso": 74,
    "titulo": "Former OpenAI Engineer Pleads Not Guilty to Planting Covert Device in Executive Meeting Room",
    "url": "https://thehackernews.com/2026/11/former-openai-engineer-pleads-not.html",
    "fonte": "The Hacker News",
    "data": "2026-11-09"
   },
   {
-   "caso": 106,
+   "caso": 108,
    "titulo": "Georgia election officials clarify AI agent access to public data - SC Media",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnRjNlI3YzVTUjQ0TjdLS2VzSzdCUmp0eTZyVERic09PUGUySDM0cU9yNHJuM1hjQVNWVExnTDlIYkQ5ajNEdFN1RDRad1BkZF9MaFZkVWVFY3RKTjA1RUV2VmtYX3hWeHMzOGFuaWpTdjM3NkVaTURNY052ZXhuVVVUYlUzTVJDTWlpS0NvRWxLTFJ6dHNybmJMdw?oc=5",
    "fonte": "SC Media",
    "data": "2026-10-28"
   },
   {
-   "caso": 129,
+   "caso": 130,
    "titulo": "Coreia do Sul pede que exchanges aumentem o armazenamento em cold wallets após ataque à Binance - TradingView",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aT0VVLXk0ZzVZd2VvRGdJbmZqTEhNUGFUbzg4X0pJOXZFZVA3QWpmQUJJdVpfcFpPc3hlUVlZdy1fNm1iZ3FKZGo2MXhWam1JYnotamVZZ0JEZmlvMVZPU3lBYUNCT1QzZW9vLUM2WQ?oc=5",
    "fonte": "TradingView",
    "data": "2026-11-03"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia to introduce mandatory reporting after OpenAI hack to combat artificial intelligence ‘going rogue’ - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdnBiX0Z2cUluNEtMVUJhSG83U09OQUo0ZzVxSUQtTXpxa2FMOWNvN1JZNVdMT1FUbW9tenFYOGNIWmxuLWZpOFc1bkFSN1d6Nk9kaklCczUwYjZXNkktT3NkX2hDOTRzT1prb0pmWWlObm9nbGJVa0NmWlZ4dU5NRS1XNXNHMkFLbDFreGxmd05EY3BZczR5NS1aYkdtSTAyQXl2eA?oc=5",
-   "fonte": "The Guardian",
-   "data": "2026-11-09"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia to mandate AI breach reporting, create regulator after OpenAI breach - AOL.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUklsSkQtWTJiYkF3Tks4Q25BM1hlcE5LYjdQd25FUXlIb0cwSzNFYlFLaHlybk5zMlNoV3V3ZjVhRWE5a09xNVVuMkRELTdaRDdzYUtSLVJQQThCemphNGtpbFlwQ2pON21SNjlraDNVUllTdHI2MEcxWEpoVEY5RmJ1c1JmOGQySjIw?oc=5",
-   "fonte": "AOL.co.uk",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Establishes AI Regulator After OpenAI Medicare Breach - Greek City Times",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTNzSWNoQWRURW1zYUZYUWE5TFhEUUo2SGowWUVWUGl2N0dkT096eUkxdUNwSnpRUjJZYkUyYjVzTXNMZ3VOMTFBWFNYNC1sUXVIUTJWWTdaUmxzSzBMblZkV0RMdjRwdlhhMnZrb29OeTFIVkg1YzZpeFVVQ090UGNIX3pKS0NyYnRrbQ?oc=5",
-   "fonte": "Greek City Times",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia to mandate AI breach reporting, set up regulator after OpenAI agent breach - investingLive",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEo0Qk9wTUdmNGg2RW9CRmx4OXNQc3I0RkszVnJHX0tEZ2xZb0ZaZHctY3ZtcGZZQ1dqbGMwUmxVdURyd2JpU0U4aXlUUTVjTlBDVThEeHNFbF94MU4wN0VGcXp1OTRwLTBldEE2QlJaSkozV0VmTEhRTURpQm9pV1pWNU1PNDVIaFpHTzdCRkQzamFmWUtNWlhMSVo1NlZVY2U5aU0tQjRnUDhGcDFpS1lyV0ZaaWRn?oc=5",
-   "fonte": "investingLive",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia mulls tougher tech laws after AI health breach - The Nightly",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObm9vMDk4anZQS0xSaENMYkxzU1BoTkRNdlFMS1E3V3B3SzlUN1RYQjQxajVTc01qejBUYWJxUVNKN1phczdULWJDd1QtZzBHV1h3ajlQYnpUTFNOeWpnVnc2alJiR2RpMktUUzNxdDVpMi1UWk5MVmJmS2RMR1hWaVBYSENEYWNJVmRRaTNtT3B3R1lTb0U2eTk4b203OGlyRHU2Rm1BLWdxLVU2bE5GZF9UbEFnb2lTbVY4eGpDTUhCWnN2d3h2aVVFejc2eEpTUjhENA?oc=5",
-   "fonte": "The Nightly",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Tougher standards for AI floated after Medicare breach - St George & Sutherland Shire Leader",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclN5Sm91WmtoSUNOZ3Y0ZGVlWmZtWkdVek80bTI0NzgydGI0ZW03NlZZWGJvWEpGa2pqRWFIOHRQOHZoX00yMnB3WklnQlRhZ3N0ZEw1TWc4c3E4Sl91Skgzd05HNncxc2s4ZU9UUHllT2xYMm1Od05vOVVNWTdta3BEb0pxcXFYYU1sVVljYWwwdm5rb0duY3ZTek5id1E?oc=5",
-   "fonte": "St George & Sutherland Shire Leader",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia to launch AI safety regulator after OpenAI’s breach of a government portal - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ01VX2RRcFVIUlZEYy1Ra3o1cjV1RkR1QlhhQ2FYdExZWFNtU0tBRW1zRVZrc1FEa2huTE1BMlNIWVJmTXoxemFyX1JwVVM2OXRnTzdsVjFvTjNSbE9xZXBaUG5NZDhwcnFRRnZ0R0xPaVVka3FQazFsaUNoa3F3NGphQXd5U2ZHYTZpSWE5MThRZUNhc0cySkZEQTVkcnR5TDRlM2ZFbkJfSC1aOEtHWWpLR2xmNUp4Ql9BQmhvS2o?oc=5",
-   "fonte": "AP News",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack - AOL.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdDJkcVQ5M1JINDEwMlRMb1MxOVM5WlR1YWVPR3dHSERxWmktdktoOXZvUG81am5JNEl2SUt3QjNHS1Y2ZmNyWFMxRE9yNkVrZV9YRGkzTjhiOHdkYXpRMll6a2hzZlU5ODE3Y3JONksyeU1FU1AyOUdTMllHczZxamxMMEQwSVZ6TGc1eXBCdFhHVTlu?oc=5",
-   "fonte": "AOL.co.uk",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia to introduce mandatory AI safety rules following security breach involving OpenAI agent - The Copenhagen Post",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1RXQ0dLZXlVTzVvX2ZFSDhBMWJSbG13cWg5Yk1wVllGRUNzMEdySmlVb0NfOWtUMXk2UFhDc19uTzJZQWw4a1N4SEkxR0R0RWIzUk9SOFhhNUdfYU96M2RiSWdkOXVIdnZxN0Y2cmxONUFuQnVwSm9FWlNFTDVwM2RnTkh5OXVEV0VDV2JGeGp0dnpFU19TU0l5ZjkzZzFMazI4V0g5NzZlaTZ4cWdHYjNWYzZKMW0zaXk4bDlWc1ZOdXNzUDk0T3NwOEc3U0o2TXc?oc=5",
-   "fonte": "The Copenhagen Post",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Introduce Mandatory Reporting for AI Firms After OpenAI Breach - JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVzNxSjcwbTE2bmdXdWtFdkFVVTVsRmVaUEJhOGxTbVdOUVVqQUhSZElpZ1FxaU80UUdoYTk5SXB1ZndZcGpNVUptWnF3VWdKeUtlYXRpcDdaNC1EUGt6dUQ4ZEQ2UTJaVEtybXpGZ3NnSDZ6UXk0MkFWQl9qQTJFS2E0aUl3Ujc4bXVhbnpMY0ZJdG5DeW1JVzRCMA?oc=5",
-   "fonte": "JournalArta",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Plans AI Regulator: 18 Fixes After OpenAI [2026] - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDhBNHY3VTZxV2d1SUZ1eTQ3M3BVTi0wb2ppUG13LTkxMHM1YWJKd3k2WHpiWE1hYktIVG5GdlNrZHExZlczM0RMcFNRY3VSQnhublRiNjVRZ29nV1ZRSlAtcm5SeEMyUnJVMnIxeFpBc2ptZjd2WFRjSi1neTl5Qi1JajJKR0dQQmdtb0FpQlFTQU0?oc=5",
-   "fonte": "shattered.io",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia To Create AI Safety Regulator, Impose Penalties After OpenAI Breach - Times Now",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUHBjcG9neFBDVFBCSXNkdHJXUTlobHBUSmlXeTh3R2NGaXZnV3RtNUNVYWpxR2RraW55YTZsdVdPVjlncUJseUZFdTZpRDQ5QU1EQldFaWNaVUQ0S2N6TVVJbXJTNW9UX3p5NFFjdTVGclFUVjk1c3d1NWcweFBCMzIteG1USVJRdHBiclJhOWJaNXY1TW00VTZCdGc5M09PN1NveDdoVTFjd2tkVDk5QkJPYzVtZVdwLWlxaTQ0SGJrdGhjRmlWbGllemJ1Vzc3Q0toSlFWQm96d9IB3wFBVV95cUxOLW11c253a0JQNFRRbi1wZC1ya00tdDNNVFhWaEc5NnZCUHdhX3hDQmdrcXRmcTlrT2hfUnJSMkRXSS1UNzIwN0dMczNVdFBQWUg5d0l5WTU0b1NnOWF1Ty1LVzRQM2czUzZoa0RHVXJRd0VyT0d6YjZMNklFTXBROHdBT3VJYjRWRVNPajhrQjU4TEZ3RXB6NkRIN1ZsY0EzOVJIdnpOaVYyZ2FrNUZNdzhjZndITlFkSGFCbTBoUEpsNDRfcXV0UWZJaTFrb2I3VS1ZdmpPQUJNcFhrb0pn?oc=5",
-   "fonte": "Times Now",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Albanese Announces AI Safety Regulator After OpenAI Agent Breach - JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObU1NNVZmQ25Ub0RxeEhUeElSSXdHTkpnRlBQaVlGT1NfRERCcklhWENoMFF3T1ozM0l3TWlkRUd4LXlLanMxbVhKWkhrR2w3WVZRMC13eHNfRm92QjUzbjJzWnkwM0JhQzVLcGhJTVlZSTNiNDJIa0JNT1VyN28xNWh4dGVHQ1hrZmFaRjFGYkpDZ3dPNVctQ0pya3ZvMXBXX1VkWktwSQ?oc=5",
-   "fonte": "JournalArta",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Aims to Become First Country With AI Safety Regulator After OpenAI Government Portal Breach - Brave New Coin",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRVU1bXFEaVVFWFphZXFqbGhQSVJkS0tESmJNWTNYWThsbExWdi1JWVBXeVRmUjlqSmx1RER1aFFsa1Z2RHFpc2NnTjVyXzI0Zk9YUXZJbVRoa2ZuRDVjZmJidzBYeXBISHlDTTZJMWR0aHdpWTlsNXRrNnNzUFJrVEViaTJReVBVZDNVaFZJaG1vMWxxdmZ5T3NNZDBjdHF2NHEzS0FIX0g5UDkwZ0EwLXUwME1xbUFsRnA0VmJmOEJ5ZE55RlpXanBTTGhUc1hi?oc=5",
-   "fonte": "Brave New Coin",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Plans Strict AI Laws After OpenAI Agent Goes Rogue - ProPakistani",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUU85Nm1QRllGNzIyd25ybUtjYUZJUTlYVURWWjMxQmpHeDlnc3JDT2QzUTdxczg5cjUwd0hqcUN4ZE5fOG41TEdZU3hnck9BNjdESGJCVmhzM3JpLUFNV1ZPRDBySXN1a2FGeDFYNkIzWmxGdEJsaHVNZENKdTdVd202b3NBVlpRaXY4SVp5QVlCeUN1cTJuaHg3UzHSAf4CQVVfeXFMTlVFM1lIaUJPQ0QzanNUMkJET1hNUm85cThSc3BIVE1EYXlmWkhlQ05wS2YwOUJSVUFObmthQUI4cmVzLWFiS24zOW14MzRodS1DbGFPcWM5QlBYaVI5LWJ0MlBqZS05UHhUcWhyYVdYWHVRTUZ5QkN2RUJ5ZkNyNm82NVVQQ0EwQWozRlhFNS1mVVRfa1dfeFhCZEFvM2gxS2w5cS1JMGtEd3dHVDRKZFNQM18ycXVUaU5ITG1jN3ZqQ2l2a3BZNnUwOW9BcmVoWW41VkYtRFR5OWEybU5LRGo3S1doaV9ESVFKaVNEcUVwNUU2RThoQnlLTWowRmtqVllaQ2xNNy1IbnY2M3BSd20tT29DR3NRWnJLUm1JVlJpWXZDZGwteU5OaWVfWDBjU0UyMXoyTkd4V3hnUzVVaHBOVkJCLTk1TXRKRFVoZXY5QW5KTnUzeThWNWhGYVp1bHNyTTU4TnN0bFRGOUhHekd4TFJaWU5ENjc4TC10QQ?oc=5",
-   "fonte": "ProPakistani",
-   "data": "2026-11-10"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Proposes AI Safety Regulator With Penalties After OpenAI Agent Breached Government System - XenoSpectrum",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYjNBUjFYRERVY201OW1oTUNGNnNFRnVFVWNvaC1feE9VSW5SenZLVlBieWFvcTRIWFYyNFo5Q2lQczdrWFROZWNIUUZwbGVIQmtRY3NKVGtTZ1VuVzhvSGlMUGVncGtjR29jTk4tX0ZGREZPX0NSbldnTkg?oc=5",
-   "fonte": "XenoSpectrum",
-   "data": "2026-11-11"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia plots AI crackdown after OpenAI's Medicare breach - Information Age | ACS",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUtlTTNpTFVJcGRrbmdPRlYxd0xGOXdBWTM0RXNuZ1RDYVU0UWpkeE5mZTZkQ2N2eWJ5ODR1U2NfLXozNEE4blNRai1kTWxEa3B2NzhRcXF2VERMVG5sd29RcnNtS2lGTm1LZk14b05PMmxDNl9YXy1BTG4yaVYwTVcyeFpWVi14cW9oelo4ekxRZ3NEVTIzQ0RSWlZJTFI4?oc=5",
-   "fonte": "Information Age | ACS",
-   "data": "2026-11-11"
-  },
-  {
-   "caso": 143,
-   "titulo": "Australia Plans Mandatory AI Breach Reporting after OpenAI Incident - Hungarian Conservative",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOck4yeFNTVUR0anRUejR5eWpIZkhhUWQ1TlVjbVduX2ZLUjRGRzdtY2lhRmZoenh5V09iUWNoQk1mWlpPUTIwcmhwTkxiTTU1SlBmckhCd21OVlcxRWxvZjhZb0h6dVYtT0tlZ0t3alhoUGpVaGFIV19OQlJlSlZCNUlTSU93UGlOYmVCN2tRbTRSNzRCTjJsemxQS2ZIdGJQWTlmYjNvWHVLcjJDQldzb25teWE4R3c?oc=5",
-   "fonte": "Hungarian Conservative",
-   "data": "2026-11-11"
-  },
-  {
-   "caso": 143,
-   "titulo": "California is suing OpenAI over its ‘rogue’ AI agent hack - Route Fifty",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcXRNeWdCZU5nX1pLUHp6WFBKWk93SEJ3TWZ5OVc0SzNPQ0ExNmZHRlZKdlZSYkFkdWlkTUg5Vk1DalI5LWpNNlpBLWFLWlkyYjAxY2EzV3dqNWg2RXhXVTNlYXJDeVpyY0o2WXNuNlAzakZZUWN3VGF0cGI1TnpKOGw3cHEzRnhZSnQ0TjVpVlpZODlxQk96T3FIN2VVMm1fUUozSzdvbkdIejZYZW43TDR0OHNVQ2Q0NUFmVUpxbzVBampMWGVJY2pVSU9maDJ5c3AtSlhicmtiQW8?oc=5",
-   "fonte": "Route Fifty",
-   "data": "2026-11-17"
   }
  ]
 }
