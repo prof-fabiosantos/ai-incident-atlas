@@ -43,6 +43,9 @@ def fontes_de(con, incidente_id=None, caso_id=None):
 
 
 def exportar(con, saida=SAIDA):
+    corrigidas = ob.aplicar_correcoes(con)      # correções feitas à mão valem sobre o Jev
+    if corrigidas:
+        print(f'{corrigidas} notícia(s) com papel corrigido por {ob.CORRECOES.name}')
     tab = ob.tabela_incidentes(con)
     incidentes = []
     for incidente_id, inc in tab.iterrows():

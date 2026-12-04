@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       acao:
-        description: 'coletar: busca notícias novas. reagrupar: refaz incidentes e casos do acervo (cobra as comparações do Jev)'
+        description: 'coletar: busca notícias novas. reagrupar: refaz incidentes e casos do acervo (cobra as comparações do Jev). revisar-papel: pergunta de novo só o papel da IA das notícias de agente'
         type: choice
-        options: [coletar, reagrupar]
+        options: [coletar, reagrupar, revisar-papel]
         default: coletar
       maximo:
         description: 'Máximo de notícias novas nesta coleta'
@@ -42,7 +42,7 @@ jobs:
         run: pip install requests feedparser pandas
 
       - name: Coletar e classificar
-        if: github.event.inputs.acao != 'reagrupar'
+        if: github.event.inputs.acao != 'reagrupar' && github.event.inputs.acao != 'revisar-papel'
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           MAXIMO_NOTICIAS: ${{ github.event.inputs.maximo || '40' }}
@@ -53,6 +53,12 @@ jobs:
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
         run: python observatorio.py reagrupar --sim
+
+      - name: Revisar o papel da IA
+        if: github.event.inputs.acao == 'revisar-papel'
+        env:
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
+        run: python observatorio.py revisar-papel --sim
 
       - name: Exportar o JSON do site
         run: python exportar.py site
@@ -67,6 +73,8 @@ jobs:
           else
             if [ "${{ github.event.inputs.acao }}" = 'reagrupar' ]; then
               git commit -m "dados: acervo reagrupado em $(date -u +%Y-%m-%d)"
+            elif [ "${{ github.event.inputs.acao }}" = 'revisar-papel' ]; then
+              git commit -m "dados: papel da IA revisado em $(date -u +%Y-%m-%d)"
             else
               git commit -m "dados: coleta automática de $(date -u +%Y-%m-%d)"
             fi

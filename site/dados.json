@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T23:54:11+00:00",
+ "gerado_em": "2026-12-04T00:52:09+00:00",
  "totais": {
   "incidentes": 225,
   "casos": 181,
@@ -1679,7 +1679,7 @@
    "id": 133,
    "caso": 121,
    "titulo": "Agente de IA invade órgãos do governo brasileiro em novos ataques - Canaltech",
-   "papel": "agente_em_producao",
+   "papel": "ia_como_ferramenta",
    "gravidade": 2.9,
    "divergencia": false,
    "confirmacao": "imprensa",

@@ -1,0 +1,10 @@
+# Correções de curadoria. Valem sobre a classificação do Jev e são aplicadas a cada exportação
+# (python exportar.py site), inclusive depois de reagrupar ou reclassificar o acervo.
+#
+# url:        o link da notícia, como aparece no site ao abrir o incidente
+# papel:      agente_em_teste, agente_em_producao, ia_como_ferramenta ou ataque_a_ia
+# observacao: por que a correção foi feita
+#
+# A correção vale para o incidente inteiro a que a notícia pertence.
+url,papel,observacao
+https://news.google.com/rss/articles/CBMitgFBVV95cUxNRXIydmJ3NEd4eHdsU0k0ZUE4bDNUandQYnZXallxdHoxUVNWWlNpSG16VmNoT0NlQmV3dnBQWmJlLW5KNjlYMFRjVWhqNmNjQTk4dHlRUEZnS1p2Z2RkbHZLUUo4Y21nX0VLWS1VT1JPSUw1bWxNLUVfV0lJSHd4UVREOWtKcFZTQ0lpekJLN2ZpUnYzaUZXeDRGVlNJWGFCYUpNTHVyQ09hRl9ndWp2VWRra0huZw?oc=5,ia_como_ferramenta,"Hackers usaram agentes de IA contra órgãos do governo brasileiro; não foi um agente agindo por conta própria."

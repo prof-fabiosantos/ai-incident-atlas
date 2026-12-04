@@ -79,6 +79,16 @@ python observatorio.py reclassificar 50  # só as 50 mais recentes
 python exportar.py site                  # e então atualiza o site
 ```
 
+### Corrigindo uma classificação à mão
+
+Quando o Jev erra o papel da IA num incidente, acrescente uma linha a `correcoes.csv` com o link da
+notícia (como aparece no site), o papel certo e o motivo. A correção vale para o incidente inteiro e é
+aplicada a cada exportação, então sobrevive a reagrupamentos e reclassificações.
+
+Para revisar de uma vez o papel das notícias classificadas como ataque de agente, depois de mudar as
+instruções, use `python observatorio.py revisar-papel` (ou a ação **revisar-papel** no *Run workflow*):
+uma pergunta por notícia, sem refazer o agrupamento.
+
 ## Coleta automática
 
 O workflow `.github/workflows/atualizar.yml` roda de hora em hora, coleta, classifica, exporta e faz

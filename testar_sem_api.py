@@ -172,7 +172,28 @@ with patch('requests.post', side_effect=post_simulado), patch('requests.get', si
     caminho = ob.copia_de_seguranca()
     res.append(ok(caminho and caminho.exists(), f'cópia de segurança criada ({caminho and caminho.name})'))
 
-    print('6. Painel')
+    print('6. Correções manuais e revisão do papel')
+    inc_hf = con.execute("SELECT incidente_id, url FROM noticias WHERE fonte = 'Poynter'").fetchone()
+    arquivo = Path(tempfile.mkdtemp()) / 'correcoes.csv'
+    arquivo.write_text('# comentário ignorado\nurl,papel,observacao\n'
+                       f'{inc_hf[1]}?utm_source=x,ia_como_ferramenta,teste\n', encoding='utf-8')
+    alteradas = ob.aplicar_correcoes(con, arquivo)
+    papeis_hf = {p for (p,) in con.execute('SELECT papel FROM noticias WHERE incidente_id = ?', (inc_hf[0],))}
+    res.append(ok(alteradas >= 2 and papeis_hf == {'ia_como_ferramenta'},
+                  f'correção vale para o incidente inteiro, mesmo com utm no link ({alteradas} notícias)'))
+    res.append(ok(ob.tabela_incidentes(con).loc[inc_hf[0], 'papel'] == 'ia_como_ferramenta',
+                  'o incidente corrigido muda de categoria na exportação'))
+    arquivo.write_text('url,papel,observacao\nhttps://x.test/a,inventado,erro\n', encoding='utf-8')
+    try:
+        ob.aplicar_correcoes(con, arquivo)
+        res.append(ok(False, 'papel inválido no arquivo de correções é recusado'))
+    except ValueError:
+        res.append(ok(True, 'papel inválido no arquivo de correções é recusado'))
+    revisadas, mudancas = ob.revisar_papel(con, 'chave-falsa', papeis=('ia_como_ferramenta',))
+    res.append(ok(revisadas >= 2 and all(depois in ob.PAPEIS_DE_ATAQUE for _, depois, _ in mudancas),
+                  f'revisar-papel só troca entre papéis de ataque ({revisadas} revisadas, {len(mudancas)} mudaram)'))
+
+    print('7. Painel')
     at = AppTest.from_file(str(PASTA / 'painel.py'), default_timeout=60).run()
     metricas = {m.label: m.value for m in at.metric}
     res.append(ok(not at.exception, 'painel renderizou sem exceções'))

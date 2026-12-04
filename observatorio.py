@@ -10,6 +10,7 @@ Uso pela linha de comando (com a variável TYPESAFE_API_KEY definida):
     python observatorio.py reagrupar        # refaz incidentes e casos do acervo, sem reclassificar
     python observatorio.py reclassificar    # passa tudo pelo Jev de novo e reagrupa (custa caro)
     python observatorio.py reclassificar 50 # só as 50 notícias mais recentes
+    python observatorio.py revisar-papel    # pergunta de novo só o papel das notícias de agente
     Acrescente --sim a reagrupar ou reclassificar para pular a confirmação (uso no GitHub Actions).
 """
 import csv
@@ -80,8 +81,13 @@ CHAMADAS_SIMULTANEAS = 4
 PAPEIS = {
     'agente_em_teste': 'Um agente ou modelo de IA em teste ou avaliação agiu além do permitido, '
                        'por exemplo escapando do ambiente isolado.',
-    'agente_em_producao': 'Um agente de IA em uso real causou dano ou acesso indevido por conta própria.',
-    'ia_como_ferramenta': 'Pessoas ou grupos usaram IA como ferramenta para realizar um ataque.',
+    'agente_em_producao': 'Um agente de IA em uso legítimo, posto por uma empresa ou pessoa para uma tarefa '
+                          'comum, causou dano ou acesso indevido por conta própria, sem que ninguém o '
+                          'mandasse atacar.',
+    'ia_como_ferramenta': 'Pessoas ou grupos (hackers, criminosos, espiões, atacantes não identificados) '
+                          'usaram IA como ferramenta para atacar, inclusive quando puseram agentes de IA '
+                          'autônomos para invadir, roubar dados ou espalhar software malicioso. Se alguém '
+                          'mandou o agente atacar, é este papel, ainda que o agente tenha agido sozinho.',
     'ataque_a_ia': 'O alvo foi um sistema de IA, por exemplo injeção de instruções ou roubo de modelo.',
     'desdobramento': 'Repercussão de um incidente já conhecido: projeto de lei, processo, investigação, '
                      'audiência, relatório técnico ou reação de autoridades. O incidente em si não é novo.',
@@ -131,7 +137,12 @@ PERGUNTAS_NOTICIA = {
         'apenas cita um incidente anterior; experimento, teste ou demonstração que o próprio autor ou '
         'pesquisador fez nos próprios sistemas; falha ou vulnerabilidade divulgada sem que se relate '
         'alguém tendo explorado.' + AVISO},
-    'papel': {'type': 'choice', 'instructions': 'Qual foi o papel da IA no que a notícia relata?',
+    'papel': {'type': 'choice', 'instructions':
+        'Qual foi o papel da IA no que a notícia relata? Para separar agente de ferramenta, pergunte '
+        'quem quis o ataque: se foram pessoas que mandaram a IA ou o agente atacar, é ia_como_ferramenta; '
+        'só é agente_em_producao ou agente_em_teste quando o agente, posto para outra tarefa, atacou ou '
+        'passou dos limites sem que ninguém quisesse. Manchetes como "agente de IA invade" não bastam: '
+        'veja se a notícia fala em hackers, criminosos, grupos ou atacantes por trás do agente.' + AVISO,
               'criteria': PAPEIS},
     'gravidade': {'type': 'score', 'instructions':
         'Qual é a gravidade do impacto que a notícia relata? Considere só o que está escrito.',
@@ -351,6 +362,70 @@ def classificar(chave, n):
         'confirmacao': a['confirmacao']['choice'], 'empresa': a['empresa']['choice'],
         'pais': a['pais']['choice'], 'defasagem': a['defasagem']['choice'],
     }
+
+
+# ------------------------------------------------------------------ curadoria
+CORRECOES = PASTA / 'correcoes.csv'
+PAPEIS_DE_ATAQUE = ('agente_em_teste', 'agente_em_producao', 'ia_como_ferramenta', 'ataque_a_ia')
+
+
+def aplicar_correcoes(con, caminho=CORRECOES):
+    """Correções feitas à mão valem sobre a classificação do Jev. Cada linha corrige o papel do
+    incidente inteiro a que a notícia pertence no momento, então sobrevivem a reagrupamentos e
+    reclassificações: a exportação as aplica de novo toda vez."""
+    caminho = Path(caminho)
+    if not caminho.exists():
+        return 0
+    with open(caminho, encoding='utf-8', newline='') as f:
+        linhas = list(csv.DictReader(l for l in f if l.strip() and not l.lstrip().startswith('#')))
+    alteradas = 0
+    for n, l in enumerate(linhas, 1):
+        papel = (l.get('papel') or '').strip()
+        if papel not in PAPEIS_DE_ATAQUE:
+            raise ValueError(f'{caminho.name}, linha {n}: papel "{papel}" não é um de {PAPEIS_DE_ATAQUE}')
+        url = url_canonica(l.get('url') or '')
+        achada = con.execute('SELECT id, incidente_id FROM noticias WHERE url = ?', (url,)).fetchone()
+        if not achada:
+            print(f'aviso: {caminho.name}, linha {n}: notícia não encontrada no banco ({url[:80]})')
+            continue
+        if achada[1] is not None:
+            alteradas += con.execute(
+                'UPDATE noticias SET papel = ? WHERE incidente_id = ? AND papel NOT IN '
+                "('desdobramento', 'sem_incidente')", (papel, achada[1])).rowcount
+        else:
+            alteradas += con.execute('UPDATE noticias SET papel = ? WHERE id = ?', (papel, achada[0])).rowcount
+    con.commit()
+    return alteradas
+
+
+def revisar_papel(con, chave, papeis=('agente_em_teste', 'agente_em_producao'), progresso=None):
+    """Pergunta de novo ao Jev só o papel da IA, com as instruções atuais, para as notícias que hoje
+    têm um dos papéis dados. Uma pergunta por notícia, sem refazer o agrupamento. Só aceita trocas
+    entre papéis de ataque: virar desdobramento ou sem_incidente mexeria no agrupamento."""
+    colunas = ['id', 'titulo', 'resumo', 'fonte', 'publicada_em', 'papel']
+    alvo = [dict(zip(colunas, l)) for l in con.execute(
+        f"SELECT id, titulo, COALESCE(resumo, ''), fonte, publicada_em, papel FROM noticias "
+        f"WHERE papel IN ({','.join('?' * len(papeis))})", papeis)]
+    pergunta = {'papel': PERGUNTAS_NOTICIA['papel']}
+    mudancas = []
+    with ThreadPoolExecutor(CHAMADAS_SIMULTANEAS) as ex:
+        futuros = {ex.submit(jev, chave, estado(n), pergunta): n for n in alvo}
+        try:
+            for i, f in enumerate(as_completed(futuros), 1):
+                n = futuros[f]
+                novo = f.result()['papel']['choice']
+                if novo != n['papel'] and novo in PAPEIS_DE_ATAQUE:
+                    con.execute('UPDATE noticias SET papel = ? WHERE id = ?', (novo, n['id']))
+                    mudancas.append((n['papel'], novo, n['titulo']))
+                if progresso:
+                    progresso(i, len(alvo))
+        except Exception:
+            for f in futuros:
+                f.cancel()
+            con.commit()                           # guarda o que já foi revisado
+            raise
+    con.commit()
+    return len(alvo), mudancas
 
 
 def e_incidente(n):
@@ -633,11 +708,28 @@ if __name__ == '__main__':
                 print(f'{nome}: FALHOU — {e}')
         sys.exit(0)
 
-    if comando not in ('exemplo', 'atualizar', 'reagrupar', 'reclassificar') or not chave:
+    if comando not in ('exemplo', 'atualizar', 'reagrupar', 'reclassificar', 'revisar-papel') or not chave:
         print(__doc__)
         sys.exit(1)
 
     con = conectar()
+
+    if comando == 'revisar-papel':
+        quantas = con.execute("SELECT COUNT(*) FROM noticias WHERE papel IN "
+                              "('agente_em_teste', 'agente_em_producao')").fetchone()[0]
+        print(f'Isso vai perguntar de novo ao Jev só o papel da IA de {quantas} notícia(s) hoje classificadas '
+              f'como ataque de agente: {quantas} chamadas de uma pergunta, sem refazer o agrupamento.')
+        if not confirmar('Continuar?'):
+            print('Cancelado.')
+            sys.exit(0)
+        copia = copia_de_seguranca()
+        print(f'Cópia de segurança em {copia}' if copia else 'Sem banco anterior para copiar.')
+        total, mudancas = revisar_papel(con, chave, progresso=lambda i, t: barra(i, t, 'revisadas'))
+        print(f'\n{total} notícia(s) revisada(s), {len(mudancas)} mudaram de papel:')
+        for antes, depois, titulo in sorted(mudancas):
+            print(f'  {antes} -> {depois}: {titulo[:100]}')
+        print('Rode "python exportar.py site" para atualizar o site.')
+        sys.exit(0)
 
     if comando in ('reagrupar', 'reclassificar'):
         total = con.execute('SELECT COUNT(*) FROM noticias').fetchone()[0]
