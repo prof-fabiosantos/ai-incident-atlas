@@ -132,8 +132,11 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   await espera(400);
   doc = montado.doc;
   const vistas = [...doc.querySelectorAll('#vistas .vista')];
-  ok(vistas.length === 3 && vistas[0].classList.contains('ativa'), 'três abas, "todos" ativa');
-  ok(doc.querySelectorAll('#legenda-tempo span').length === 3, 'legenda das camadas na linha do tempo');
+  ok(vistas.length === 4 && vistas[0].classList.contains('ativa'), 'quatro abas, "todos" ativa');
+  const somaAbas = vistas.slice(1).reduce((s, b) => s + Number(b.querySelector('.vista-total').textContent), 0);
+  ok(somaAbas === Number(vistas[0].querySelector('.vista-total').textContent),
+     `as três categorias somam o total de "todos" (${somaAbas})`);
+  ok(doc.querySelectorAll('#legenda-tempo span').length >= 3, 'legenda das camadas na linha do tempo');
   const totalAgentes = original.incidentes.filter((i) => i.papel.startsWith('agente_')).length;
   clique(montado.dom, vistas[1]);
   await espera(150);
@@ -146,6 +149,11 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   const totalHackers = original.incidentes.filter((i) => i.papel === 'ia_como_ferramenta').length;
   ok(doc.querySelectorAll('.incidente').length === totalHackers, `aba de hackers (${totalHackers})`);
   ok(doc.getElementById('filtro-papel').parentElement.hidden, 'filtro de papel some com um papel só');
+  clique(montado.dom, doc.querySelectorAll('#vistas .vista')[3]);
+  await espera(150);
+  const totalContra = original.incidentes.filter((i) => i.papel === 'ataque_a_ia').length;
+  ok(doc.querySelectorAll('.incidente').length === totalContra && montado.dom.window.location.hash === '#contra_ia',
+     `aba de ataques contra IA (${totalContra}), com link #contra_ia`);
   ok(!montado.erros.length, `sem erro no console (${montado.erros.join(' | ') || 'nenhum'})`);
 
   console.log('7. Seletor de ordem');

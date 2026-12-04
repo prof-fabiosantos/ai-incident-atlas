@@ -50,13 +50,20 @@ ok(agentes.length > 0 && agentes.every(i => ['agente_em_teste', 'agente_em_produ
    `categoria "ataques de agentes de IA" (${agentes.length})`);
 ok(hackers.length > 0 && hackers.every(i => i.papel === 'ia_como_ferramenta'),
    `categoria "hackers que usaram IA" (${hackers.length})`);
-ok(!agentes.some(i => hackers.includes(i)), 'as duas categorias não se sobrepõem');
+const contraIa = a.aplicarFiltros(dados.incidentes, { ...todos, categoria: 'contra_ia' });
+ok(contraIa.every(i => i.papel === 'ataque_a_ia'), `categoria "ataques contra IA" (${contraIa.length})`);
+ok(!agentes.some(i => hackers.includes(i) || contraIa.includes(i)) && !hackers.some(i => contraIa.includes(i)),
+   'as três categorias não se sobrepõem');
+const outros = dados.incidentes.filter(i => a.categoriaDe(i.papel) === 'outros').length;
+ok(agentes.length + hackers.length + contraIa.length + outros === dados.incidentes.length,
+   `as categorias somam o total (${agentes.length} + ${hackers.length} + ${contraIa.length}`
+   + `${outros ? ' + ' + outros + ' outros' : ''} = ${dados.incidentes.length})`);
 ok(a.aplicarFiltros(dados.incidentes, { ...todos, categoria: 'todas' }).length === dados.incidentes.length,
    '"todos" mostra tudo');
-ok(a.categoriaDe('ataque_a_ia') === 'outros' && a.categoriaDe('agente_em_teste') === 'agentes',
-   'papel sem categoria cai em "outros"');
+ok(a.categoriaDe('ataque_a_ia') === 'contra_ia' && a.categoriaDe('agente_em_teste') === 'agentes'
+   && a.categoriaDe('desdobramento') === 'outros', 'papel inesperado cai em "outros"');
 const semanasCat = a.porSemana(dados.incidentes);
-ok(semanasCat.every(s => s.agentes + s.hackers + s.outros === s.total), 'a semana soma as três camadas');
+ok(semanasCat.every(s => s.agentes + s.hackers + s.contra_ia + s.outros === s.total), 'a semana soma as camadas');
 ok(a.categoriaDoEndereco('#hackers') === 'hackers' && a.categoriaDoEndereco('#xyz') === 'todas'
    && a.categoriaDoEndereco('') === 'todas', 'categoria lida do endereço (#hackers)');
 

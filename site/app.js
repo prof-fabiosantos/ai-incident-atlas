@@ -5,14 +5,16 @@
 const MAPA_TOPOJSON = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json';
 const URL_REPORTE = 'https://github.com/prof-fabiosantos/ai-incident-atlas/issues/new';
 
-/* As duas categorias de visualização saem do papel da IA que o Jev atribui a cada incidente.
-   O que não cabe em nenhuma (ataques contra sistemas de IA) aparece só em "todos". */
+/* As três categorias de visualização saem do papel da IA que o Jev atribui a cada incidente e,
+   juntas, somam o total de "todos". "outros" só existe como rede de segurança, para um papel
+   inesperado no dados.json; nesse caso o incidente aparece apenas em "todos". */
 const CATEGORIAS = {
   agentes: ['agente_em_teste', 'agente_em_producao'],
   hackers: ['ia_como_ferramenta'],
+  contra_ia: ['ataque_a_ia'],
 };
-const CORES = { todas: '#f2b25c', agentes: '#b48cff', hackers: '#ff6b5a', outros: '#5d6f83' };
-const VISTAS = ['todas', 'agentes', 'hackers'];
+const CORES = { todas: '#f2b25c', agentes: '#b48cff', hackers: '#ff6b5a', contra_ia: '#3cc4a8', outros: '#5d6f83' };
+const VISTAS = ['todas', 'agentes', 'hackers', 'contra_ia'];
 
 function categoriaDe(papel) {
   return Object.keys(CATEGORIAS).find((c) => CATEGORIAS[c].includes(papel)) || 'outros';
@@ -47,19 +49,24 @@ const TEXTOS = {
       + 'empresa envolvida e o país da organização atingida. Depois, o mesmo modelo compara notícias duas a duas '
       + 'para reunir, num mesmo incidente, as matérias que falam do mesmo ataque, e ligar a cada '
       + 'incidente as suas repercussões, como projetos de lei, processos, investigações e relatórios.',
-    rodape_categorias: 'As duas visualizações principais vêm do papel da IA em cada incidente. "Ataques de '
+    rodape_categorias: 'As três categorias vêm do papel da IA em cada incidente e, juntas, somam todos os '
+      + 'incidentes. "Ataques de '
       + 'agentes de IA" reúne os incidentes em que o próprio agente invadiu, vazou dados ou agiu além do permitido, em '
       + 'uso real ou em teste. "Hackers que usaram IA" reúne os incidentes em que pessoas ou grupos usaram IA como '
-      + 'ferramenta de ataque. Ataques contra sistemas de IA aparecem em "Todos os incidentes".',
+      + 'ferramenta de ataque. "Ataques contra IA" reúne os incidentes em que o alvo foi um sistema de IA, '
+      + 'por exemplo injeção de instruções num assistente ou roubo de um modelo.',
     vistas_rotulo: 'Categorias de incidentes',
     vistas: {
-      todas: ['Todos os incidentes', 'Tudo o que foi registrado, inclusive ataques contra sistemas de IA.'],
+      todas: ['Todos os incidentes', 'Tudo o que foi registrado, nas três categorias.'],
       agentes: ['Ataques de agentes de IA', 'O próprio agente de IA invadiu, vazou dados ou agiu além do '
         + 'permitido, em uso real ou em teste.'],
       hackers: ['Hackers que usaram IA', 'Pessoas ou grupos usaram IA como ferramenta para invadir, '
         + 'espionar ou espalhar software malicioso.'],
+      contra_ia: ['Ataques contra IA', 'O alvo foi um sistema de IA: injeção de instruções, roubo de modelo '
+        + 'ou invasão de um assistente.'],
     },
-    categorias: { agentes: 'Agentes de IA', hackers: 'Hackers com IA', outros: 'Ataques contra IA e outros' },
+    categorias: { agentes: 'Agentes de IA', hackers: 'Hackers com IA', contra_ia: 'Ataques contra IA',
+      outros: 'Outros' },
     rodape_limites_titulo: 'Limites que valem ser ditos.',
     rodape_limites: ' A classificação é automática e pode errar. A gravidade reflete o que a notícia relatou, '
       + 'não uma apuração própria. Nenhum incidente é colocado num país que a notícia não citou: quando o país não '
@@ -122,19 +129,24 @@ const TEXTOS = {
       + 'confirmed it is, which company was involved and the country of the affected organisation. The same '
       + 'model then compares articles pairwise to group, under one incident, the stories about the same attack, '
       + 'and to attach to each incident its follow-ups, such as bills, lawsuits, investigations and reports.',
-    rodape_categorias: 'The two main views come from the role the AI played in each incident. "Attacks by AI '
+    rodape_categorias: 'The three categories come from the role the AI played in each incident and together '
+      + 'add up to all incidents. "Attacks by AI '
       + 'agents" gathers the incidents where the agent itself broke in, leaked data or went beyond what it was allowed '
       + 'to do, in real use or in testing. "Hackers who used AI" gathers the incidents where people or groups used AI '
-      + 'as an attack tool. Attacks against AI systems appear under "All incidents".',
+      + 'as an attack tool. "Attacks on AI" gathers the incidents where the target was an AI system, such as '
+      + 'prompt injection against an assistant or the theft of a model.',
     vistas_rotulo: 'Incident categories',
     vistas: {
-      todas: ['All incidents', 'Everything recorded, including attacks against AI systems.'],
+      todas: ['All incidents', 'Everything recorded, across the three categories.'],
       agentes: ['Attacks by AI agents', 'The AI agent itself broke in, leaked data or went beyond what it '
         + 'was allowed to do, in real use or in testing.'],
       hackers: ['Hackers who used AI', 'People or groups used AI as a tool to break in, spy or spread '
         + 'malicious software.'],
+      contra_ia: ['Attacks on AI', 'The target was an AI system: prompt injection, model theft or a '
+        + 'compromised assistant.'],
     },
-    categorias: { agentes: 'AI agents', hackers: 'Hackers using AI', outros: 'Attacks on AI and other' },
+    categorias: { agentes: 'AI agents', hackers: 'Hackers using AI', contra_ia: 'Attacks on AI',
+      outros: 'Other' },
     rodape_limites_titulo: 'Limits worth stating.',
     rodape_limites: ' The classification is automatic and can be wrong. Severity reflects what the article '
       + 'reported, not our own investigation. No incident is placed in a country the article did not name: when '
@@ -231,7 +243,7 @@ function inicioDaSemana(iso) {
 
 /* Total por semana, separado também por categoria para as barras empilhadas. */
 function porSemana(incidentes) {
-  const vazia = () => ({ total: 0, agentes: 0, hackers: 0, outros: 0 });
+  const vazia = () => ({ total: 0, agentes: 0, hackers: 0, contra_ia: 0, outros: 0 });
   const mapa = new Map();
   incidentes.forEach((i) => {
     if (!i.primeira) return;
@@ -506,7 +518,9 @@ function desenharTempo(semanas, categoria = 'todas') {
   svg.selectAll('*').remove();
   const legenda = document.getElementById('legenda-tempo');
   // Em "todos", as barras se empilham por categoria; dentro de uma categoria, ficam numa cor só.
-  const camadas = categoria === 'todas' ? ['agentes', 'hackers', 'outros'] : [categoria];
+  const camadas = categoria === 'todas'
+    ? ['agentes', 'hackers', 'contra_ia', 'outros'].filter((c) => c !== 'outros' || semanas.some((s) => s.outros))
+    : [categoria];
   legenda.innerHTML = categoria === 'todas'
     ? camadas.map((c) => `<span><i style="background:${CORES[c]}"></i>${t('categorias')[c]}</span>`).join('')
     : '';

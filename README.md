@@ -10,15 +10,17 @@ liga ataques diferentes sobre o mesmo assunto; o site não mostra essa palavra, 
 relacionados" quando há mais de um. Cada incidente traz a gravidade relatada, o grau de confirmação, a empresa de IA
 envolvida, o país da organização atingida e todas as fontes.
 
-O site tem duas categorias de visualização, em abas no topo (e com link direto):
+O site tem três categorias de visualização, em abas no topo (e com link direto), que juntas somam o
+total de **Todos os incidentes**:
 
 - **Ataques de agentes de IA** (`#agentes`) — o próprio agente invadiu, vazou dados ou agiu além do
   permitido, em uso real ou em teste (papéis `agente_em_producao` e `agente_em_teste`).
 - **Hackers que usaram IA** (`#hackers`) — pessoas ou grupos usaram IA como ferramenta de ataque
   (papel `ia_como_ferramenta`).
+- **Ataques contra IA** (`#contra_ia`) — o alvo foi um sistema de IA, por exemplo injeção de instruções
+  ou roubo de modelo (papel `ataque_a_ia`).
 
-Ataques contra sistemas de IA aparecem na aba **Todos os incidentes**, onde a linha do tempo empilha as
-categorias.
+Na aba **Todos os incidentes**, a linha do tempo empilha as três categorias.
 
 ## Como funciona
 
