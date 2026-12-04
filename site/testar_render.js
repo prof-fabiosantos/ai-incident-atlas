@@ -154,12 +154,18 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   doc = montado.doc;
   const datas = () => [...doc.querySelectorAll('.incidente .data-incidente')].map((d) => d.getAttribute('datetime'));
   const maisRecente = original.incidentes.map((i) => i.ultima).sort().pop();
-  ok(doc.getElementById('filtro-ordem').value === 'gravidade', 'abre ordenado por gravidade');
+  ok(doc.getElementById('filtro-ordem').value === 'recentes', 'abre ordenado pelos mais recentes');
+  ok(datas()[0] === maisRecente, `o topo é o incidente mais recente, de ${maisRecente} (${datas()[0]})`);
   const sel = doc.getElementById('filtro-ordem');
+  sel.value = 'gravidade';
+  sel.dispatchEvent(new montado.dom.window.Event('change', { bubbles: true }));
+  await espera(150);
+  const maisGrave = Math.max(...original.incidentes.map((i) => i.gravidade));
+  ok(doc.querySelector('.incidente .selo').className.includes('g' + Math.round(maisGrave)),
+     '"mais graves" põe no topo o incidente de maior gravidade');
   sel.value = 'recentes';
   sel.dispatchEvent(new montado.dom.window.Event('change', { bubbles: true }));
   await espera(150);
-  ok(datas()[0] === maisRecente, `"mais recentes" põe no topo o incidente de ${maisRecente} (${datas()[0]})`);
   ok(doc.querySelectorAll('.incidente').length === original.incidentes.length, 'a lista continua completa');
   clique(montado.dom, doc.querySelectorAll('#vistas .vista')[2]);
   await espera(150);

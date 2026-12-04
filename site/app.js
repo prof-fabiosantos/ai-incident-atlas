@@ -277,7 +277,7 @@ function resumoTotais(dados, visiveis) {
 function iniciar() {
   const estado = { dados: null, mundo: null,
     filtros: { categoria: 'todas', papeis: [], confirmacao: 'todas', empresa: 'todas', pais: null,
-      ordem: 'gravidade' } };
+      ordem: 'recentes' } };          // abre pelas novidades; "mais graves" fica no seletor
   const dica = document.getElementById('dica');
   let guardado = null;
   try { guardado = window.localStorage.getItem('idioma'); } catch (e) { guardado = null; }
