@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-04T01:45:40+00:00",
+ "gerado_em": "2026-12-04T13:40:28+00:00",
  "totais": {
   "incidentes": 225,
   "casos": 181,
-  "noticias": 1707,
-  "repercussoes": 89
+  "noticias": 1732,
+  "repercussoes": 90
  },
  "incidentes": [
   {
@@ -3010,6 +3010,12 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTYtNS0yZVRfUEg4NDk4NmVlUHhiYkNuOGRURVhSUUxCMklOenQ5OGdxMDFiam8wV1J2SXNYeVVvLUtoaHI5TWU5MGZTbUFCS1EzR3FIcDB2eWFwQWFVbzVycmpjYmU2czhiZG9nd0h3SUtpQ0JKRnEtNVBTWHdRMXdhYVAtZHFTekR1RUlIcFNqelBzNE53a25TODhjVFY2V2ExTzJTSGw?oc=5",
      "fonte": "StartSe",
      "data": "2026-11-04"
+    },
+    {
+     "titulo": "Hackers usam IA e falsa entrevista em ataque bilionário à Binance - BM&C",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQck1BQW0tYkZyWi0xcnJrc2dIRC1paTVtc2Y2OGdXd29ueGZFSm9YX1l4SkFaa21zVmJDZWhGdE5COWFWVWJ4Rmgwamo5SmZSSmFXN1YzdWV2aGtJMEN5T2NmWFBtOVkxMTlCOFhvUXlfY0NHVi1SbWxoNTBzUWdNeW9FV1RSaGNNOW5aMkppSmJYOWNVQ0xkVzk2TF9CdGM?oc=5",
+     "fonte": "BM&C",
+     "data": "2026-11-04"
     }
    ]
   },
@@ -3898,7 +3904,7 @@
   {
    "id": 211,
    "caso": 199,
-   "titulo": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data - Crypto Briefing",
+   "titulo": "DoorDash says hackers used AI tools to access customer data in security breach - KFOX",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.0,
    "divergencia": false,
@@ -3909,13 +3915,79 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-03",
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-04",
    "fontes": [
     {
      "titulo": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data - Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
      "fonte": "Crypto Briefing",
      "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to steal customer data - BNO News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXZ5dHVsbERENXBpdkZqMU9KeHdOb1F1UFh2YW1rV2x5Zm9uWllEQ1E0LU5hZHJaUXF6cTBzek5POU9DQWk5N0NvWFFKQlBaUnNOOVVjMWV5NGFrZC12bUtubXlmU0pna0NpeEtwQXI0VnQ3Qm9aMEdVamtoc1JBd1VsWklBbm9zODZ5Y2Y5dnVEQQ?oc=5",
+     "fonte": "BNO News",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to break into its systems - Android Authority",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGo5SU9lNG1uR3ZEck9HZVJJYzFpUHJuQkgwaEZpY0ZibmFSZ1NIVEZDYVhOUHVSZU9idmgwRHg3b0k3ZE9ZNlFialg3NS10UUlPWE5aWDdmU3lUci1yWU1kLXk2bFBWWlFPdEFIaWpHcVJxT2dqR2tFcW8zNi1NT3J3WWdDUQ?oc=5",
+     "fonte": "Android Authority",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash stung by AI data breach - News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ285RThFSjNGMk1EY0hUbHlucWFYRWRFZVVDM21pcjU4UlVzVzdmQThhS3lDWll3dzdyNmhTTjgwLWpmLVkzeHhTUDFiY0pHaVdhaDhVYlRuN1hYVl9OLTQtWTdKVXVtdWhxRl9SaXhWLUQwbWVRdWtkQk9RazVuTllYcGpTV2FvVGJpQWY0UmxsMXdOSEhFeWpGb0VGM2Y3YjJZeDJxSlNHcE9wc0trTmRvWThvZ0ZNTkRCWkZhaExxa0pDTVRYUkRBN3lPMnRIcXBoNXpMa2pOYmk5U3lWcDVvdGMwYzFWOGdrRVIwR0tBMExjb1VKeUR6cDZwY192c1VrN1ZISHFQZjZnQ2fSAZMCQVVfeXFMT0FxTkVCS1lhYmFlX0dVQ3dLcUd1ZlQ5RlNkdlJoUHUzZ2RrcVY2ZzBVQVA3RVFiYzVnWXRVcXVIWGxtVDlWQ0FBZFVOVG52cTROYjNFcjVpc2RSbjFhT3VSMFFJbmxfZVNZTzdCRTlKaGpqSHhpMS1HUWpjSGpma0VnR3F1M3N3MEFkSHM3NjRwZmJhNnE3WWNzMUxEM0hVWWp5Tm1IVW94aVVCbHo4UFZoVmZxQUdEcllCTjRYcEdkM1RZQXhnRVhhWkFQbDhPMUtRdDY5TndMU05RemJMUWFlUWpFWXotS2RmT3ZPVGQtM1AyTnMwSWFfUWJUUFRrTUNSNzhJWnJqTURHc19OZnhkWGc?oc=5",
+     "fonte": "News.com.au",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home... - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz0gGIAkFVX3lxTFBoU0dWek9LRTF3RXB4dzJCcDlHSmdXbzdraXFnSjFFT3M0cU9ROGpwSUVpdmpDWjZQclRxRjBYaV9rTDFGV3ZOeVBwVkpZWWxWblp3SlFQSzk1ZWR0NF9jekItSDc1azdqQTlRaUtCbk95WEpXeExWZE9LN2xkUkRBTEttRXpxRTZfVzh3Sl9heFFDRXUyb2lWNlFmc1VTeXZNZ1hNVEhjYWNXZVlZdmtmLWNpTlR0T1lMekhPaWxIQlpfOXlwTUpDU2VRVTZ4UUI2Qzl5NHhDSjVHNGpMMUlINzVXQ3Vwemx3UDBSa3llcllIam9faXpZM29PLVhPNWdiS1JEd1AyWQ?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says apparent hackers used AI tools to access customer data - Western Mass News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkxVa0FIRTdXTlNucXhlSnhLc3pqb3duT1ZiWUF0Y0xxM2FNWTNOV3JkSVVIbDI2aUF3dzZaMjBfZWt5SkVKZ1NDTDBoenppNW9zVHprTUxBYi0tcGFOcXF3VUVBN3duM2RTQkhuekNqOTJYbkRhWWlmbjlXblpLblZkS0F1R3hOYUlXOW5aaHJXcnUwdmNBLTg1RnVSLWtmQWZ6VDhtd1NhcFJNRWc?oc=5",
+     "fonte": "Western Mass News",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses - Livemint",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVlcwS2NISU5CMWc1SlhWOGM4VjFiZDIzY0YzMUtsOTAtelluSGVXTUtMaFpOekZ5a3E4cy1zdDBIZmx4LVZJRFQyMzQ5SF9WYW8yOGdVb1drVTV4STBCa1laYWk5MkRyNkhwQTlSV0tjNW5Pdl9lYnIwOF82WkdRM0M5eW03SkQxV0dsbldidUJvb2hfM2ZnWkxZM1lyXzE1Um9DY0FnQ1VLcG9ZRGtzbWtXZUtVeEpnNW5PSXBOanNPeXEzNVBHWnUyb0cxX21lYURZWUFJdHcyRUNhN19ZY1NtcWdlWFRzczE1M0hpU1VKQ3V0WFZhZEZGQ3TSAYICQVVfeXFMUHNCcHdxY1ZYanBhU1BXNzZZVjdHLXFhSDYycjFDQXBMVkE4MWNKZDczN3hNTHU3LUNPenAyQkV0LWRiMExIMlNxbFVRNlVsSUwxaG5qSFRsN3Z5TzJ6SE5yTUNsWE5UY1c0NUs2X0ZhMk44M1FXZzh6WkJ4S0p1VGRhQTRZOUNxNWNVREdWbFV0VXpxREdDdnlGNDlTYmdBOHBZc0VaU3FLelMySEJJTE5yaTNGM0JkZFR0a3Y3ZGJZTFFjT2psY1FybGptdzg1bzk2dF80dTZBQTAtamFaOWFGa3R1aVh5WXJqU1pleldvWGJ5ZEFFVWQzSlNBTmZLbm9n?oc=5",
+     "fonte": "Livemint",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Confirms Data Breach After Attackers Used AI Tools to Access Customer Information - thedigitalbriefnews.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lQmttblVqc20zWldNWVlMbHhIcmJ0OVZ0X1NCZldVMVBoR3B2OHlhYV9veU9rUEJuN2ZteXRvb3FJUnZydmplTWdsWkM3MG5DY3B4VUZRMjlBTXFySXJsZnFXeXRBeC1VTDlLYUNFSQ?oc=5",
+     "fonte": "thedigitalbriefnews.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to access customers’ delivery addresses - Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXdQeXJScTJKQmJMMTZreTJuMXhHdjBxYjRsejh4YzlrRDhaTUVJQXNBTXNfRFladDcxeGl6bER1T1ZwRFdfb2ppaHNNSmR2eFhCVExMNUJBZmQ2QWYzN0I4QmNUZHpJbjByLTRWd1l3RjkxZktRN2R1Ujc4T2RrNzRJNkVhcXM4cjRmaQ?oc=5",
+     "fonte": "Business Insider",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI tools to access customer data in security breach - KFOX",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVFFWNEwyQlo4UTRCa0Ywc1g1d3JhQmxJUHo3QWpxMVEwVFRFemRzV3VUQ2MtdG9PRERnUHl6VGhaV1JORk1JQ0dMRkdnbHBZYzZfTU5xR3V5MEZKSkFLQ0J6LW54RjZnVVVNcFlUbGVCQy0xdXpNZDlFc2g2MTNrTE9ibWhneFBtaDZzdENJRkNrNDVma3JjancyLWhkSmtCaXZZSWc0bkppZ1VuNzVtU09RR01hTzhQVHVUQjhlTS1TQUV4MEVWdzZ2NzU0LWl4eVh6VlVXVmF6SkViMk03OU9GWEVfeW85QTBRbkc4OW9PQ08zMm1oOVlXdWI2eXNxbnM3OUtjTGZyd1JRN2dsRjUyRFlqaVBrNGFVc1lrU3g1RUJ4Wk8yb2ZoZjE5SWsxMldfRzdGamF1d0ZLbC1wMlFia2prenZuQWdaemFJc0l3c0xDcXl2QXRVYVFsWkI2UV94dVJnQ3kzTE81R0pSQjZjMEtPTVk1aWV3a29R?oc=5",
+     "fonte": "KFOX",
+     "data": "2026-12-04"
     }
    ]
   },
@@ -7080,6 +7152,12 @@
      "data": "2026-11-19"
     },
     {
+     "titulo": "Comissão Europeia revela ter sido alvo de ciberataques com uso de IA - CartaCapital",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjBRekdxVUVoR0V6c1lRSkdXTFJSMjNITFNtRVVVSFV2Y3JiOU1MaGhKUlNmQ1VOLUF6VEtBUFRWZHBEWUdnQTBhRTFYYmZQUGZLWkVlNFdXVjd1UTA2WmpNbjZ1T0FWRFJPRklHS1EwS2RaQnZKRFFJLUxKaUVNaF9TX3ozWXdSa0MtUFRHZUtLMVk0SENGOTlwOWVhVUprVVJvM0lwcUJQTjcybkdHR1N3?oc=5",
+     "fonte": "CartaCapital",
+     "data": "2026-11-19"
+    },
+    {
      "titulo": "Ataque hacker com uso de inteligência artificial compromete dados de funcionários da UE - Vero Notícias",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONU1rdW5JcXBPa2xiOURNOVRZTXFvUmdiMWkxTDFIWkFkYS1tQ3ZvclJkcHZrMzRjQ09Ua1Rjc083am5mOWpWd09aQ1dXTllQdTdHaFdVUnFIR0JUSHdLTXg1R3ZLY0VTeWdFVUlUU2pDdlZUcHNZN1NDdlVZZVdUdVFtdV91Z2h0WXpyd1AwVXhIX1R4TTNUODdITU0zWUNpQy00cFVyZ3VlLVBpRXdRamFwME1LRmJQOURN?oc=5",
      "fonte": "Vero Notícias",
@@ -7484,6 +7562,48 @@
    ]
   },
   {
+   "id": 199,
+   "caso": 186,
+   "titulo": "Perplexity detecta agente de IA que tentou roubar chaves do Bedrock - TecStudio",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 0.9,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-02",
+   "ultima": "2026-12-04",
+   "fontes": [
+    {
+     "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGdPVDh5NEFMMDNpUnppSUo5Vl9VSjVQMFlqQWh5MjRmcHcyZnVHdFhXMWhrNjd3bTl0NWVJaUdKUHdRbFI0dENPR2xjSGRLdmFSX2RIWFpMVHZaSGJNU25VUjFKbm9vRkFBNG9YRGstbXRnemlkN0trLXluR1BqVllTbzBoZWd6MzJHekE4V2JTVGo2RncwV3huaVV3WnJHMnJ3Um0zTkVOX0dQVk5NSjJQRVc1bVB0aXM4TFM3cHBBT2xnNnhIVGlINWVqa0psSU5FcnVfX1d1OW9HZ0Q1MDRGell4UlXSAfYBQVVfeXFMTlh2Y3RYbHRDU2R5bkEzd3NSekpwT1JNYmZfeGhUZGdPMHRXN0xVOFlEVDFiWHUtY1NXVS0tNVU1UEpQUndwdTNVazJCLVpUeFJDbnUxaGgyTEV4ejFqNDZRLWVZOVNDNG4tdFROcjRaWGhTa1lYbTJqVExjNEVGNEtfZXRoak1yWFNHZXkwMXFkZXpkdVBpWTRpZWFreDFVSjdoUzlUYlpPOTRIU0xjMTl4RlhCTkgtR0x1WnExYUUxcGUzYU9jbm92VzV5TmsxblpzQ1RKQWhEZzQwdVFKZUppQnNVMW9kVGRYTXAxa0NqZ21jaTN3?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Perplexity bloqueia ataque de agente de IA autônomo que mirava credenciais na nuvem - gamepad.com.br",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSXhCT3Nyb3d0b0lTbG15ZGdaU1QxSzFIeEdiNlpxel92czFKcEJ3ejliT2VwYV8zdUNHUVhjcmw2SnJwLVE?oc=5",
+     "fonte": "gamepad.com.br",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Perplexity: ataque de IA mirou tokens do Amazon Bedrock - iMasters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWd0SjVYLThYd01LNmFUN3c2cmZ3MzQtNTg4SjE0alByc3dHdTR5NnhTR2dYWVduSEZuUVJSZDRiWE40NUNKWGpFN2VfWFcxREo1MmJXOTMtZHV0OE5KQkVfWWlQLURjVU81S1lVa2d1RElPSDhUVkR3UGZEQW9ialdKb0dzcVJ5ZkU0N2d5bTFicVBRV0NTNHNmV09pS2dZTFFQeUhtOEZNSFNuaDhidHp3?oc=5",
+     "fonte": "iMasters",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "Perplexity detecta agente de IA que tentou roubar chaves do Bedrock - TecStudio",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeW1CbGlLb19RekdpT0xfNHBBT2JZcmlfVDgweXNBZUZ0d01GSXdFS1BGWTBKd1pKaUVUYmVIMll6WThzeDduczZ6Uk55VG53NzRrUC1wSERYMW5fNHBjWTVlX21xSzA4MldfUXR2VkRoRV8tUFJ6bi1RdXZyMjZVeXZlSmVEVmZrOFhuWlFqOC1NNExYdmE3cDJNbDVyZUk4M3BVVkxIWFJ5Nms?oc=5",
+     "fonte": "TecStudio",
+     "data": "2026-12-04"
+    }
+   ]
+  },
+  {
    "id": 34,
    "caso": 31,
    "titulo": "Amazon Blocks Meta’s Muse AI Agent for Unauthorized Access - Currently.com",
@@ -7815,42 +7935,6 @@
      "titulo": "Pela 1ª vez, Google detecta e bloqueia ataque de dia zero feito com IA - Canaltech",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakhnTlVQWGRDalByY0pHSDhmQWhiSDBIRU5aSk45ZnFUVmtzNng4YVJicWlwRFVEWVNRRWF3ejlOcnVoMUFNX09KNnc1TVhkeWZzMXFrRDJqNTF4d1l6em50bWlEZ1FwLUtoV3BTeE02aHMtNVVCMkdWOWl5N0dVd2RJVXpiT29OSGctWnlYamR6bmRMbTkyRE9IMjhKT0dDWS1jQWp0OFI?oc=5",
      "fonte": "Canaltech",
-     "data": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": 199,
-   "caso": 186,
-   "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 0.3,
-   "divergencia": true,
-   "confirmacao": "imprensa",
-   "empresa": "outra",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-02",
-   "ultima": "2026-12-03",
-   "fontes": [
-    {
-     "titulo": "Perplexity bloqueia ataque com agente de IA que tentava roubar credenciais de serviços na nuvem - G1",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGdPVDh5NEFMMDNpUnppSUo5Vl9VSjVQMFlqQWh5MjRmcHcyZnVHdFhXMWhrNjd3bTl0NWVJaUdKUHdRbFI0dENPR2xjSGRLdmFSX2RIWFpMVHZaSGJNU25VUjFKbm9vRkFBNG9YRGstbXRnemlkN0trLXluR1BqVllTbzBoZWd6MzJHekE4V2JTVGo2RncwV3huaVV3WnJHMnJ3Um0zTkVOX0dQVk5NSjJQRVc1bVB0aXM4TFM3cHBBT2xnNnhIVGlINWVqa0psSU5FcnVfX1d1OW9HZ0Q1MDRGell4UlXSAfYBQVVfeXFMTlh2Y3RYbHRDU2R5bkEzd3NSekpwT1JNYmZfeGhUZGdPMHRXN0xVOFlEVDFiWHUtY1NXVS0tNVU1UEpQUndwdTNVazJCLVpUeFJDbnUxaGgyTEV4ejFqNDZRLWVZOVNDNG4tdFROcjRaWGhTa1lYbTJqVExjNEVGNEtfZXRoak1yWFNHZXkwMXFkZXpkdVBpWTRpZWFreDFVSjdoUzlUYlpPOTRIU0xjMTl4RlhCTkgtR0x1WnExYUUxcGUzYU9jbm92VzV5TmsxblpzQ1RKQWhEZzQwdVFKZUppQnNVMW9kVGRYTXAxa0NqZ21jaTN3?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-02"
-    },
-    {
-     "titulo": "Perplexity bloqueia ataque de agente de IA autônomo que mirava credenciais na nuvem - gamepad.com.br",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSXhCT3Nyb3d0b0lTbG15ZGdaU1QxSzFIeEdiNlpxel92czFKcEJ3ejliT2VwYV8zdUNHUVhjcmw2SnJwLVE?oc=5",
-     "fonte": "gamepad.com.br",
-     "data": "2026-12-02"
-    },
-    {
-     "titulo": "Perplexity: ataque de IA mirou tokens do Amazon Bedrock - iMasters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWd0SjVYLThYd01LNmFUN3c2cmZ3MzQtNTg4SjE0alByc3dHdTR5NnhTR2dYWVduSEZuUVJSZDRiWE40NUNKWGpFN2VfWFcxREo1MmJXOTMtZHV0OE5KQkVfWWlQLURjVU81S1lVa2d1RElPSDhUVkR3UGZEQW9ialdKb0dzcVJ5ZkU0N2d5bTFicVBRV0NTNHNmV09pS2dZTFFQeUhtOEZNSFNuaDhidHp3?oc=5",
-     "fonte": "iMasters",
      "data": "2026-12-03"
     }
    ]
@@ -8503,6 +8587,13 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aT0VVLXk0ZzVZd2VvRGdJbmZqTEhNUGFUbzg4X0pJOXZFZVA3QWpmQUJJdVpfcFpPc3hlUVlZdy1fNm1iZ3FKZGo2MXhWam1JYnotamVZZ0JEZmlvMVZPU3lBYUNCT1QzZW9vLUM2WQ?oc=5",
    "fonte": "TradingView",
    "data": "2026-11-03"
+  },
+  {
+   "caso": 200,
+   "titulo": "EUA anunciam operação contra hackers da Coreia do Norte após ataque contra a Binance - Exame",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVAtWVFIWnF4UnhhdDVXanNjLTlGRG1iRW5XNHBmeWZKMEp3MFB1N1VBOHl6cGtDSG00TFhOVjFHSVZCemVHczRsb1JkZWxaaDdrbDVFc2gwZWoxY1ZPR1c4eEFsOTF2SDFCR0xoNUZGaXFidEY3cWZCSzk1b0M5MjkySHlqMkRwS3RsSGd5bFBSeDZGb0pjeGlrUGhKSUZieEFkNlhsSm1tX2pDM05UaDdpbFFxRnhQZkx3?oc=5",
+   "fonte": "Exame",
+   "data": "2026-11-12"
   }
  ]
 }
