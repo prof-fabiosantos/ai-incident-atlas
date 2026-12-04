@@ -141,7 +141,9 @@ PERGUNTAS_NOTICIA = {
         'Qual foi o papel da IA no que a notícia relata? Para separar agente de ferramenta, pergunte '
         'quem quis o ataque: se foram pessoas que mandaram a IA ou o agente atacar, é ia_como_ferramenta; '
         'só é agente_em_producao ou agente_em_teste quando o agente, posto para outra tarefa, atacou ou '
-        'passou dos limites sem que ninguém quisesse. Manchetes como "agente de IA invade" não bastam: '
+        'passou dos limites sem que ninguém quisesse. A empresa dona do agente (OpenAI, Anthropic, Google…) '
+        'não conta como quem mandou atacar: agentes dela que saíram do controle são agente_em_producao ou '
+        'agente_em_teste. Manchetes como "agente de IA invade" não bastam: '
         'veja se a notícia fala em hackers, criminosos, grupos ou atacantes por trás do agente.' + AVISO,
               'criteria': PAPEIS},
     'gravidade': {'type': 'score', 'instructions':
