@@ -41,7 +41,7 @@ h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 0 0 12px; let
 .atualizacao { color: var(--texto-2); font-size: 14px; margin: 0; }
 #gerado { color: var(--texto); }
 
-.vistas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+.vistas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 40px; }
 @media (max-width: 900px) { .vistas { grid-template-columns: repeat(2, 1fr); } }
 .vista {
   --cor: var(--acento);
@@ -63,13 +63,6 @@ h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 0 0 12px; let
 .legenda-tempo span { display: inline-flex; align-items: center; gap: 6px; }
 .legenda-tempo i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
 
-.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 40px; }
-.cartao {
-  background: var(--cartao); border: 1px solid var(--borda); border-radius: var(--raio);
-  padding: 18px 20px; box-shadow: var(--sombra);
-}
-.cartao .valor { font-size: 34px; font-weight: 650; line-height: 1.1; letter-spacing: -0.02em; }
-.cartao .nome { color: var(--texto-2); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
 
 .bloco { margin-bottom: 44px; }
 .cabecalho-bloco { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }

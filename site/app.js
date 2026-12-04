@@ -27,8 +27,7 @@ const TEXTOS = {
     subtitulo: 'Incidentes de segurança com agentes e modelos de IA, a partir de notícias públicas. '
       + 'Cada incidente reúne as matérias que falam do mesmo ataque, com a gravidade relatada e o grau de confirmação.',
     atualizacao: 'Última atualização:',
-    cartao_incidentes: 'Incidentes', cartao_repercussoes: 'Repercussões',
-    cartao_oficial: 'Com confirmação oficial', cartao_noticias: 'Notícias analisadas',
+    noticias_analisadas: (n) => `${n} notícias analisadas`,
     mapa_titulo: 'Onde ficam as organizações atingidas',
     mapa_ajuda: 'Clique em um país para filtrar a lista. Clique de novo para limpar.',
     mapa_aria: 'Mapa de incidentes com agentes de IA por país',
@@ -107,8 +106,7 @@ const TEXTOS = {
       + 'incident gathers the stories covering the same event, with the reported severity and how well '
       + 'confirmed it is.',
     atualizacao: 'Last updated:',
-    cartao_incidentes: 'Incidents', cartao_repercussoes: 'Follow-ups',
-    cartao_oficial: 'Officially confirmed', cartao_noticias: 'Articles analysed',
+    noticias_analisadas: (n) => `${n} articles analysed`,
     mapa_titulo: 'Where the affected organisations are',
     mapa_ajuda: 'Click a country to filter the list. Click again to clear.',
     mapa_aria: 'Map of AI agent incidents by country',
@@ -275,16 +273,6 @@ function agruparPorCaso(incidentes) {
   return [...casos.entries()].map(([caso, lista]) => ({ caso, incidentes: lista }));
 }
 
-function resumoTotais(dados, visiveis) {
-  const grupos = new Set(visiveis.map((i) => i.caso));
-  return [
-    { chave: 'cartao_incidentes', valor: visiveis.length },
-    { chave: 'cartao_repercussoes', valor: (dados.repercussoes || []).filter((r) => grupos.has(r.caso)).length },
-    { chave: 'cartao_oficial', valor: visiveis.filter((i) => i.confirmacao === 'oficial').length },
-    { chave: 'cartao_noticias', valor: dados.totais.noticias },
-  ];
-}
-
 /* ---------------------------------------------------------------- desenho */
 function iniciar() {
   const estado = { dados: null, mundo: null,
@@ -314,7 +302,6 @@ function iniciar() {
       estado.filtros.ordem);
     montarVistas(estado, desenhar);
     montarFiltros(estado, desenhar);
-    desenharCartoes(estado.dados, visiveis);
     desenharMapa(estado, visiveis, dica, desenhar);
     desenharTempo(porSemana(visiveis), estado.filtros.categoria);
     desenharLista(estado, visiveis);
@@ -383,6 +370,9 @@ function aplicarTextos(estado) {
   const reportar = document.getElementById('reportar');
   reportar.href = URL_REPORTE;
   reportar.textContent = t('rodape_link');
+  const total = (estado.dados.totais && estado.dados.totais.noticias) || 0;
+  document.getElementById('total-noticias').textContent =
+    t('noticias_analisadas')(total.toLocaleString(t('lang')));
   document.getElementById('gerado').textContent =
     new Date(estado.dados.gerado_em).toLocaleString(t('lang'), { dateStyle: 'long', timeStyle: 'short' });
 }
@@ -436,12 +426,6 @@ function montarFiltros(estado, aoMudar) {
     botao.textContent = (inc ? inc.pais_nome : estado.filtros.pais) + ' ✕';
     botao.onclick = () => { estado.filtros.pais = null; aoMudar(); };
   }
-}
-
-function desenharCartoes(dados, visiveis) {
-  document.getElementById('cartoes').innerHTML = resumoTotais(dados, visiveis)
-    .map((c) => `<div class="cartao"><div class="valor">${c.valor}</div><div class="nome">${t(c.chave)}</div></div>`)
-    .join('');
 }
 
 function desenharMapa(estado, visiveis, dica, aoMudar) {
@@ -573,7 +557,7 @@ function desenharLista(estado, visiveis) {
   } else if (estado.filtros.categoria !== 'todas') {
     titulo.textContent = `${t('vistas')[estado.filtros.categoria][0]} (${visiveis.length})`;
   } else {
-    titulo.textContent = t('incidentes_titulo');
+    titulo.textContent = `${t('incidentes_titulo')} (${visiveis.length})`;
   }
   if (!visiveis.length) {
     alvo.innerHTML = `<p class="vazio">${t('vazio')}</p>`;
@@ -620,7 +604,7 @@ function desenharLista(estado, visiveis) {
 
 if (typeof document !== 'undefined') iniciar();
 if (typeof module !== 'undefined') {
-  module.exports = { aplicarFiltros, contarPorPais, porSemana, agruparPorCaso, resumoTotais, nivel,
+  module.exports = { aplicarFiltros, contarPorPais, porSemana, agruparPorCaso, nivel,
     inicioDaSemana, chaveNumerica, detectarIdioma, categoriaDe, ordenarIncidentes, categoriaDoEndereco, CATEGORIAS, TEXTOS,
     definirIdioma: (i) => { idioma = i; }, idiomaAtual: () => idioma };
 }

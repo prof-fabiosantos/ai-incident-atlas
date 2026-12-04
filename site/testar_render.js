@@ -58,7 +58,11 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   let { doc, erros } = montar(original);
   await espera(400);
   ok(!erros.length, `nenhum erro no console (${erros.join(' | ') || 'nenhum'})`);
-  ok(doc.querySelectorAll('.cartao .valor').length === 4, 'quatro cartões de totais');
+  ok(!doc.querySelector('.cartao') && !doc.getElementById('cartoes'), 'sem cartões de totais');
+  ok(doc.getElementById('total-noticias').textContent.includes('notícias analisadas'),
+     `notícias analisadas na linha de atualização (${doc.getElementById('total-noticias').textContent})`);
+  ok(doc.getElementById('titulo-incidentes').textContent === `Incidentes (${original.incidentes.length})`,
+     `título da lista com a contagem (${doc.getElementById('titulo-incidentes').textContent})`);
   ok(doc.querySelectorAll('.incidente').length === original.incidentes.length,
      `um bloco por incidente (${doc.querySelectorAll('.incidente').length})`);
   ok(doc.querySelectorAll('#tempo rect.barra').length > 0, 'linha do tempo desenhada');
@@ -66,7 +70,6 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   const interface_ = doc.body.cloneNode(true);       // os títulos das matérias podem dizer "caso"
   interface_.querySelectorAll('.titulo-incidente, .fontes').forEach((el) => el.remove());
   ok(!/\bcasos?\b/i.test(interface_.textContent), 'a palavra "caso" não aparece nos textos do site');
-  ok(doc.querySelectorAll('#cartoes .nome')[1].textContent === 'Repercussões', 'cartão de repercussões no lugar de casos');
   const comRelacionados = doc.querySelectorAll('.caso-titulo').length;
   const gruposMultiplos = new Set(original.incidentes.map((i) => i.caso).filter((c, _, todos) =>
     todos.indexOf(c) !== todos.lastIndexOf(c))).size;
@@ -110,14 +113,15 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   await espera(400);
   doc = montado.doc;
   ok(doc.documentElement.lang === 'en', 'navegador em inglês abre o site em inglês');
-  ok(doc.querySelector('#cartoes .nome').textContent === 'Incidents',
-     `cartões em inglês (${doc.querySelector('#cartoes .nome').textContent})`);
+  ok(doc.getElementById('titulo-incidentes').textContent.startsWith('Incidents'),
+     `título da lista em inglês (${doc.getElementById('titulo-incidentes').textContent})`);
+  ok(doc.getElementById('total-noticias').textContent.includes('articles analysed'), 'contagem de notícias em inglês');
   ok(doc.querySelector('[data-i18n="mapa_titulo"]').textContent.includes('affected'), 'títulos em inglês');
   const botaoPt = [...doc.querySelectorAll('#idiomas .chip')].find((b) => b.textContent === 'PT');
   clique(montado.dom, botaoPt);
   await espera(200);
   ok(doc.documentElement.lang === 'pt-BR', 'clicar em PT troca o idioma da página');
-  ok(doc.querySelector('#cartoes .nome').textContent === 'Incidentes', 'cartões voltam ao português');
+  ok(doc.getElementById('titulo-incidentes').textContent.startsWith('Incidentes'), 'título volta ao português');
   ok(doc.querySelector('#filtro-papel .chip').textContent.includes('Agente'), 'filtros traduzidos');
   let salvo = null;
   try { salvo = montado.dom.window.localStorage.getItem('idioma'); } catch (e) { salvo = null; }

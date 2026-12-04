@@ -40,7 +40,6 @@ ok(new Date(semanas[0].semana + 'T00:00:00Z').getUTCDay() === 1, 'semanas começ
 const casos = a.agruparPorCaso(dados.incidentes);
 ok(casos.reduce((s, c) => s + c.incidentes.length, 0) === dados.incidentes.length, `agrupamento por caso (${casos.length} casos)`);
 ok(a.nivel(3.0).nome === 'Várias organizações' && a.nivel(0).indice === 0, 'rótulos de gravidade');
-ok(a.resumoTotais(dados, dados.incidentes)[0].valor === dados.incidentes.length, 'cartões de totais');
 ok(a.chaveNumerica('076') === '76' && a.chaveNumerica(null) === null, 'código do país normalizado para o mapa');
 
 console.log('categorias');
