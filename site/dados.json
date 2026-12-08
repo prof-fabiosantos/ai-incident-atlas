@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T23:27:30+00:00",
+ "gerado_em": "2026-12-08T23:28:52+00:00",
  "totais": {
-  "incidentes": 232,
-  "casos": 185,
-  "noticias": 1862,
+  "incidentes": 241,
+  "casos": 194,
+  "noticias": 1908,
   "repercussoes": 91
  },
  "incidentes": [
@@ -358,6 +358,30 @@
      "url": "https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html",
      "fonte": "The Hacker News",
      "data": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "caso": 224,
+   "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.6,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "meses_antes",
+   "pais": "global",
+   "pais_nome": "Vários países",
+   "numerico": null,
+   "primeira": "2026-12-05",
+   "ultima": "2026-12-05",
+   "fontes": [
+    {
+     "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-05"
     }
    ]
   },
@@ -1238,6 +1262,60 @@
    ]
   },
   {
+   "id": 238,
+   "caso": 227,
+   "titulo": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-07",
+   "ultima": "2026-12-07",
+   "fontes": [
+    {
+     "titulo": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+     "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+     "fonte": "The Register (segurança)",
+     "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "caso": 226,
+   "titulo": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-07",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
    "id": 170,
    "caso": 159,
    "titulo": "186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers",
@@ -1904,6 +1982,30 @@
    ]
   },
   {
+   "id": 234,
+   "caso": 223,
+   "titulo": "Ferramenta de IA teria ajudado hackers a invadir sistemas da CIA e do FBI - EpicGeek",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-05",
+   "ultima": "2026-12-05",
+   "fontes": [
+    {
+     "titulo": "Ferramenta de IA teria ajudado hackers a invadir sistemas da CIA e do FBI - EpicGeek",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNE1wTXhTdm82U2UzM0pFUU92Q0ppczZxRnQ4RkFXZHYtajduZXpKT1NIVVlINzZUVThvSlFhWi1aemdKSkhaZWJUbHZOR0hhNDgwX1FodXk4Nk1VeDFqNXVvMWhhNmZ0dVM5N1kxTFphQTRpNVM2UjQ0bk5ld2NmcTFWNTMteExNRW5MQk5SOHlSZFFXRmluc3Nuc3p3cFE?oc=5",
+     "fonte": "EpicGeek",
+     "data": "2026-12-05"
+    }
+   ]
+  },
+  {
    "id": 172,
    "caso": 161,
    "titulo": "ArcticRAT Cybercrime Gang Profiles Victim Finances With AI",
@@ -2336,6 +2438,30 @@
    ]
   },
   {
+   "id": 241,
+   "caso": 231,
+   "titulo": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
    "id": 142,
    "caso": 132,
    "titulo": "Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges",
@@ -2478,6 +2604,12 @@
      "data": "2026-12-05"
     },
     {
+     "titulo": "Espionage at AI speed: FBI, CIA networks breached; China link suspected - The Statesman",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdjlOQW9lUVZJQm50VllCM1NIRWxpRHlsaVJpNGk1S0JRa2R4eE5XM2o1N3lTRC1kdGtWeHgwNlpYazdlbS00emF2Q1A4UW1CNXM2Z215QUpYaExIWmJCcExQSHMwWnQ4Q0ViN2RQdVN0VWdmam0xM3d5dzBRYlZmZTdSekpOeFkyZXRxSU54TElGMmNjMkwxU3Buc3NqYWJ6a1NsZlZLNU9qS21SS2hJdzVYSDlXX1lpQnNtbdIBwgFBVV95cUxOdkRQVENNTkFfdnhpUHBmOEtic29sTU9oc0VYLWs1Y3BDNFBmdWlVZ2loNnJQVmJwbUpITExlSW5sTVM0UXJNZXJRUUYwU3h0N0cyLVZjaGlnUm9xQXRmUHRlMVIwMWlDQjZ6MGtBcDMtTmlpaWRhcW1uTkV2VndWS3BvOGZQWktWcWNYLVdnWVdrMEYxNlZEYU9ab2NMRkUtN0tpZ0FDNktoNkNEel9qVllrb3YwRUszdDNlZUN3YjBiZw?oc=5",
+     "fonte": "The Statesman",
+     "data": "2026-12-05"
+    },
+    {
      "titulo": "China-linked hackers used AI tool to breach US government networks: \"We spy better\" - FlipItMoney",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWJpdE9uSnJLMHk4NXpBQXhGa1EzNGFyQkRyUmpmRGdMVmRlZ1p1cmhDZURPVlo0a01GeGFzU21jU1VtbUxlaTk0Y29MU1JrMnBmWmlsY2VhUlpVLTJRMGZRNnlpZm5BVTN0SWpmelI1eUdPMlFyMjdMLXc2RHlBNVRYREJGQ09kT3FnQTBaNFl3NkVNeTd5NHNJSndPcUVNSGxzekRfQ0k5RDg?oc=5",
      "fonte": "FlipItMoney",
@@ -2530,6 +2662,30 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnRsNVhwQU95MERKbVQ4NDNoMzB0ck44aUFNczF4RjRkbmtYUzdsYWR5dUxud1FYWWMzQnY1UlFYWjdBQ0RCZzNhZDQtdGl5U3ZZLVRValYzcFNlVjRiOXlocjlwbmpXSmktLVBkS0ZNbG5NWXVOUEY3OW95T0t5VktfV0I?oc=5",
      "fonte": "조선일보",
      "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "caso": 229,
+   "titulo": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.5,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "5 AI Attacks of 2026: What to Test on Your Website Now",
+     "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-08"
     }
    ]
   },
@@ -3100,6 +3256,30 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iM19KN28xMTFhbV81dHR1RjROTjhXQkk2Si1SVU81X0xOak80MkwzTnA3Rll4SG5Ubk5JUGg1MklKOFhxdzU3NHd2LWM2ZEd2dTRxcTRjMFF6eUEyc2E4aVZfanZSSWNWMkxGOVBYdGp1RFFkelHSAXZBVV95cUxPYjNfSjdvMTExYW1fNXR0dUY0Tk44V0JJNkotUlVPNV9MTmpPNDJMM05wN0ZZeEhuVG5OSVBoNTJJSjhYcXc1NzR3di1jNmRHdnU0cXE0YzBRenlBMnNhOGlWX2p2UkljVjJMRjlQWHRqdURRZHpR?oc=5",
      "fonte": "IT Forum",
      "data": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "caso": 225,
+   "titulo": "Ataque hacker paralisa fábricas da LG e alerta o mundo sobre a nova era de insegurança digital impulsionada por inteligência artificial - Jean Brito Notícias",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-07",
+   "ultima": "2026-12-07",
+   "fontes": [
+    {
+     "titulo": "Ataque hacker paralisa fábricas da LG e alerta o mundo sobre a nova era de insegurança digital impulsionada por inteligência artificial - Jean Brito Notícias",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOFg3djJXemo1NGdfdFhjVHI1NzF5OHlMQ19uSlJwbTFZM2hTZ1VaQk9XbzQweWlqcERYVndyV2JnX1lqak56OEtKOUVsdnA0MHhaY3JhaWNoYnZZbTU0QzdQVzNnRG1Yd3dIUE5WQUtxdEd0NTJaaXZzUF9DSHNPSGhuZjBnbjMwMnpRTHJpRnI2ZkQ5VlpsYThHRHM3WkNhQl9IVHJ3Q2JGbkVyTXVTeVJDMlpaVklTRmZqVmJVckotblBrQnE5cndjRHptSTVzVzd4aUZTSWV3T0RTdk1kTk5VZlN5dUxsSXoxVGpuRkM1anJjbmRYOWoyaGVPSzFJYUY0Qg?oc=5",
+     "fonte": "Jean Brito Notícias",
+     "data": "2026-12-07"
     }
    ]
   },
@@ -3782,6 +3962,36 @@
    ]
   },
   {
+   "id": 239,
+   "caso": 228,
+   "titulo": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+     "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+     "fonte": "The Register (segurança)",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
    "id": 100,
    "caso": 83,
    "titulo": "OpenCode relata ataque de destilação em massa e alerta usuários afetados - Exame",
@@ -4260,6 +4470,12 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "DoorDash Cyberattack: Hackers Used AI to Steal Contact Data - The Cyber Express",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYndZckNHNVcyQjNoNGNmdHpWOTN1ZGN6S0tONUdoZzFtd0E5SkxQcmE4ZEZQbjNUTnNINmZ0bHM1Mm02OUZZLVl6RGV3YnliOW5SVHQ5VmxqRGtfcWfSAV5BVV95cUxOZ2J3WXJDRzVXMkIzaDRjZnR6VjkzdWRjektLTjVHaGcxbXdBOUpMUHJhOGRGUG4zVE5zSDZmdGxzNTJtNjlGWS1ZekRld2J5YjluUlR0OVZsakRrX3Fn?oc=5",
+     "fonte": "The Cyber Express",
+     "data": "2026-12-04"
+    },
+    {
      "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home... - Moneycontrol.com",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz0gGIAkFVX3lxTFBoU0dWek9LRTF3RXB4dzJCcDlHSmdXbzdraXFnSjFFT3M0cU9ROGpwSUVpdmpDWjZQclRxRjBYaV9rTDFGV3ZOeVBwVkpZWWxWblp3SlFQSzk1ZWR0NF9jekItSDc1azdqQTlRaUtCbk95WEpXeExWZE9LN2xkUkRBTEttRXpxRTZfVzh3Sl9heFFDRXUyb2lWNlFmc1VTeXZNZ1hNVEhjYWNXZVlZdmtmLWNpTlR0T1lMekhPaWxIQlpfOXlwTUpDU2VRVTZ4UUI2Qzl5NHhDSjVHNGpMMUlINzVXQ3Vwemx3UDBSa3llcllIam9faXpZM29PLVhPNWdiS1JEd1AyWQ?oc=5",
      "fonte": "Moneycontrol.com",
@@ -4308,6 +4524,12 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "AI-wielding crooks help themselves to DoorDash user data",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+     "fonte": "The Register (segurança)",
+     "data": "2026-12-04"
+    },
+    {
      "titulo": "DoorDash Says Hackers Used AI to Steal Customers' Personal Information - Complex",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWI4MnhwWTB5ZTdsbkZIQXVwUDhSaUJwN1E1UElEbG5lTGF1cGlGVTR2a1F5RkYyREw5OE9WYmh6X3NRZ1ktaGtpQTNrNHVmbU1aNVFNbURmV0FXOHlzMF80RXc5MUpnQkg3a2UzdjMzNzdwQUNEVmFmZVhXeDlRWThn?oc=5",
      "fonte": "Complex",
@@ -4344,6 +4566,12 @@
      "data": "2026-12-05"
     },
     {
+     "titulo": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach - Charisma Magazine Online",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2RKbThqSTREc19LZWpmMmVIelZZdmRQOU85Q3dEd3RtSVpOMTQ5VE9YcDRXSjR2ODhTMnk1bVJxc01VajhkTzl4MEdVUHVSTlpYZF9WVkxCby1VVUhVYWNGNlFWSVVmeVM4aFpqNGQ5LUdiTm9OMmJJbzN0Q1FOZWtMYVk5Q2VFM0ZCVThnNFJlNXBxaGhHaEp2VndSeWJQQWVDVUhn?oc=5",
+     "fonte": "Charisma Magazine Online",
+     "data": "2026-12-06"
+    },
+    {
      "titulo": "DoorDash data breach exposes personal info in AI attack - Fox News",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
      "fonte": "Fox News",
@@ -4359,6 +4587,12 @@
      "titulo": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing - iTWire",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQmZqNUZ3Vm4yeXR6dnNKSmJUbnNjd18zd0xQcXRkTDBkOEplVW9IYms1ZmNhTTRQbTF4YU5ZYnpta2E5b09wWjZJX3FWSzNyQU5xZDg0Q2wxazMyQzY2QnJtaGIzdXRwdlRwWmJPalk2Z1FYVERGQUNma3J0b1gzeTM1OWtIMC1mbkN1UXpSV04tTWgtNzlCdmpYV2JVOTVlUkZSTG9WZTh2Z05jcWpPQkJrV1lTcVR3cUltUVlUeVg2UndBTHRIZkVYXzdyTU95UkV5dUxpc0J3NlEzNklyNklxTE4?oc=5",
      "fonte": "iTWire",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "Hackers used AI to steal DoorDash names and home addresses, and a tracker counts 273 million accounts - astig.ph",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yX04wTVZhVjI2MXJXeVRTTV8zaVdXYkpTVlM5NXhnT0FwVDRWWlJCQWxIdEYtaGd2MEZiRU56QVdmTXd5RTZRUW44S2pRbWJ2OGNKVzRJcG5WdmM5NzhxUDhNVExSMTJmc3NvQ0ZIN1c?oc=5",
+     "fonte": "astig.ph",
      "data": "2026-12-07"
     },
     {
@@ -8422,6 +8656,30 @@
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFFaeXN5S3Jaa2Q1UG9FeEVHSzdUYS1PR3JJWDRUQmxjUVNFVG9BLVVIUmlTSVRPOTVkcE9uSDJ2ZjdWbmlqUDd1OEx4WFM4VURrOTN3WWI5UlVtQUp5YTUxY2piTUFpcVQ2YWxoS25Qb2kwUUFFMC0yX0M4ZTdfeGoydjJtVEdmVXF4VUtqeGJ1bXJrLUNGNS1Ca1I5bFpPMTl3Z0wyU2JFQ3dGREIydE0xV3BwWm92MVladE9Vd2YtUXI3Tm1sUEVHWEVERHRndV9WRk9aeDFZdHI0YzgyQlJwaw?oc=5",
      "fonte": "wfaa.com",
      "data": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "caso": 222,
+   "titulo": "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h - Agência Brasil",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 0.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-03",
+   "ultima": "2026-12-03",
+   "fontes": [
+    {
+     "titulo": "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h - Agência Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVFjRjl6dVd1cEdsQ1o1NXlhSHFjRFlVS0MtS3Z4V0xNcWhsVHNqUXNpbmJWOXQzclJIRkZReVl5aTdhejRjNFF2dzN6ZERIOWF3VzhkV2lnMVVkb0Yyb0w2MFdNdFhXSDl6Yml2SUVpRWFNUE93Q2JqUy0td181M2xIWXg3ZU9odl9oaEU0eUJmNE5HVGFrSHRpd3puREVNcTlkeU52d2ExeWU3Uy1ZTG83OGQ5UW1GRnc?oc=5",
+     "fonte": "Agência Brasil",
+     "data": "2026-12-03"
     }
    ]
   }
