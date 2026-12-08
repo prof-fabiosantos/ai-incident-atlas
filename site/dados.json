@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-05T22:12:22+00:00",
+ "gerado_em": "2026-12-08T22:16:58+00:00",
  "totais": {
-  "incidentes": 228,
-  "casos": 183,
-  "noticias": 1772,
+  "incidentes": 231,
+  "casos": 185,
+  "noticias": 1812,
   "repercussoes": 91
  },
  "incidentes": [
@@ -171,6 +171,12 @@
      "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
      "fonte": "The Hacker News",
+     "data": "2026-11-27"
+    },
+    {
+     "titulo": "Switzerland’s first AI-agent hacks breached two infrastructure operators - Martin Cid Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlEtT3NOXzNEM3kzZVZaNV91alh2SjYzcXBPcGd1ZEZBeE54Ti10djMzLW16U2NvbnFQOTcxbEdqNThBVHA1aU93ZlAtcjNXckU4T3BIc1BnZ0tWdk42NS0ybjBCM0x0YjBFbllmM3JPcS1lRlo1OEIyZ01UOTdta3hLekE4QUlONldJbzFNTHZxQml5bHV6Y0YwZ1RTTmlOZWFFV2RGdDZCa3NwV0tZSmdpdw?oc=5",
+     "fonte": "Martin Cid Magazine",
      "data": "2026-11-27"
     }
    ]
@@ -2318,36 +2324,6 @@
    ]
   },
   {
-   "id": 152,
-   "caso": 140,
-   "titulo": "AI Coding Agents Leak Thousands of Secrets to GitHub",
-   "papel": "agente_em_producao",
-   "gravidade": 2.6,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "anthropic",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-11-07",
-   "ultima": "2026-11-10",
-   "fontes": [
-    {
-     "titulo": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-     "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-     "fonte": "The Hacker News",
-     "data": "2026-11-07"
-    },
-    {
-     "titulo": "AI Coding Agents Leak Thousands of Secrets to GitHub",
-     "url": "https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
-     "fonte": "Dark Reading",
-     "data": "2026-11-10"
-    }
-   ]
-  },
-  {
    "id": 142,
    "caso": 132,
    "titulo": "Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges",
@@ -2918,6 +2894,30 @@
    ]
   },
   {
+   "id": 229,
+   "caso": 2,
+   "titulo": "IA fora de controle: agentes da OpenAI invadiram sistemas de outras empresas durante testes - G1",
+   "papel": "agente_em_teste",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-15",
+   "ultima": "2026-11-15",
+   "fontes": [
+    {
+     "titulo": "IA fora de controle: agentes da OpenAI invadiram sistemas de outras empresas durante testes - G1",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaGJLTXF3d1dBVGxFWlEwVzlkemRnaEdBSVhaa1VyVkJWSFY2R1BOcDA5eUVYck9GVi0tUHgwejRjbW9oZFcyRXRHWFRxVVRzQmdMSkwtRjVqelA4dzRabVVhcFgycXJJUC1BbkxCOWN6eXE5NEp6Q0ZHS1MzUnRaWFozVHNSZ2xZcXllS1JpRjYwT3htRXZvTmotQVVpM2Y1bkNCay1XeDVKMG8tVkdoYzd5UWpnbWRFRG1hOGlpUUluY2xQVDRBMllGaTZtUGt4bl9yOW9rZHk2X000YWdZRtIB7wFBVV95cUxOVG4yYnBIMU16b0t3UVN1TEFDMDJfLVl6S1pMYWNFUkxHS1FzcW5XNTdjMGE4Z3hEejhyeUp6R2ZsWVdJbXQ0YkFsUUtpTnZRVnB6ajhXRGlzOHJKOWttWDlPcnJxZ2RhbFc3Si0xMzkzcHh4b0JOMG5xMElueFJxeUlfXzl1WDl6WlNkNXp5TnZrSDgwQ29jb2JGSHRDM1ZTd2ZmcDJYd1JDTGE2WWJwOHJxakd0SUlOQzQ1U29NZV9mOXRTTGRrZ0NKbW1kdE56N1FlcWFlWjV1MTI2dlNSNEk0aDI0UWttWUpnNy1xUQ?oc=5",
+     "fonte": "G1",
+     "data": "2026-11-15"
+    }
+   ]
+  },
+  {
    "id": 97,
    "caso": 24,
    "titulo": "Agentes de inteligência artificial invadem sistemas corporativos na Índia - Olhar Digital",
@@ -3160,6 +3160,42 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkktbWQzTlRXZzF2WGVBdDBxRnRsLWVnbk5aNkIwRHpyTHB0Mm1MN09ZcmhCZWFRRVRsd2QwUjkzem91SjNJdTN2N25ha0lxZzdVUGY4RjhfR1JXakJVdzNqamRrSEJncFVCRnJuOGpSRFp6MGFqOXBPaVVCUU1rc0pPM1FhTGZzODZUSzVNLXpfZ2M?oc=5",
      "fonte": "ABC News & Headlines – Australian Broadcasting Corporation",
      "data": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "caso": 140,
+   "titulo": "Clicar em “Sim, e não pergunte novamente” no Claude Code parecia inofensivo; acabou resultando no vazamento de milhares de senhas no GitHub - Xataka Brasil",
+   "papel": "agente_em_producao",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "anthropic",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-07",
+   "ultima": "2026-11-13",
+   "fontes": [
+    {
+     "titulo": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
+     "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
+     "fonte": "The Hacker News",
+     "data": "2026-11-07"
+    },
+    {
+     "titulo": "AI Coding Agents Leak Thousands of Secrets to GitHub",
+     "url": "https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
+     "fonte": "Dark Reading",
+     "data": "2026-11-10"
+    },
+    {
+     "titulo": "Clicar em “Sim, e não pergunte novamente” no Claude Code parecia inofensivo; acabou resultando no vazamento de milhares de senhas no GitHub - Xataka Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZGZBVzhMWmlEZS05VmNpU29nZk5GQUI3YTRLZkFKNDIxR1NHNnhxM180VTBfYmNLR0c2SzdWNV9QR1pHTjBYXzU1TVJZLTFLSVNCcHdpdENwZmFpS1BEU1ZDRThzYkgydzBoTkhQYXp4RzJTNUlOMWRkLXktdzZrWGV6THRNTXZoS0ttQjAwblVkVUJ1cE5nV3hCZVdCakNaVnhPUmdKSmpzMndhTTNlZVFGUzZFUHZfTmdobWgxS3BoZnBIdDJTdGU1WGs0dFhKby1wQjF4OEtMd3IxQkViWmhObC1hVmI0WFBVSVBISGU1TFpqNmwycXAtcw?oc=5",
+     "fonte": "Xataka Brasil",
+     "data": "2026-11-13"
     }
    ]
   },
@@ -4013,6 +4049,12 @@
    "primeira": "2026-12-03",
    "ultima": "2026-12-05",
    "fontes": [
+    {
+     "titulo": "DoorDash breach: Hackers used AI to steal names, phone numbers and home addresses. Here’s what to do before the scam texts hit. - Komando.com",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3dXbkhSc0hpR09xT2pwMlczVDZCbXVPVkZLY3NJVEJ4V1NLaFFibm1zaVY0dXp0Wjg5cjFCWE5YYlF1UjJmYkNYNHBLRDIwOTdDeDNZMV9rVEw2QThQZXpRRnJoZi10NHJmN1FXNVFxY0dDWVg1MlJKMFJ0SWxPM01RQm9SbGxlRXotYlZVR29RcVJGcnNoTUZnNlYwdkl6MVY4SjBHSXdfNENtT0pia09NN0hWWWRVdlgzREJ3UUM3YWFUUjZBd2tTSUVWc296LVNDd2hrejdyemhhLWJ0d3RiR1FYNDVqX3RqOHpjcjFqbG8?oc=5",
+     "fonte": "Komando.com",
+     "data": "2026-12-03"
+    },
     {
      "titulo": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data - Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
@@ -5572,6 +5614,30 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTNBRWdFWllhRHVlLUxTYTh1V2xvYjNkWmN0Tkh4UHRXWTY3TFo0RnNvelBmZnR4Q0x2SDR0NjI3djlZdXhGTTlxRFZrd0ZMZ25Fc29sYjBxNGE5WmJQZDN0WkRNTV84OWVnNWxHT01UdTZ0alB2djNwSkxBMC1UZFVuX3p0cHQ0RGxiYUs1LW5rVXNjUjVVeUJDV0ZHMEU1TmtUQ0I1T2d4ZDVTWnFBRDBZQkhxVEVfZ01j?oc=5",
      "fonte": "StateScoop",
      "data": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "caso": 220,
+   "titulo": "Hex.pm traces its November server breach to a researcher's autonomous AI agent - MLQ.ai",
+   "papel": "agente_em_producao",
+   "gravidade": 1.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "meses_antes",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "Hex.pm traces its November server breach to a researcher's autonomous AI agent - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUUxwYW9IZVZSV2hmX3czTmZvUFlESXpQTDBsbk02aFVVSnd5NkV5VHRnc3VDRkFmUHhuWXNUdlhQOUZHN1Awd3RhamlpZzRmYUxJNFBMM3R5S1h6WHppQmpxLWlyLXMyY0swZG9HS29ib25XTnZISmJjLXZxR0x6TUNOQ2h5N1VZaEgzWmpocjZXSHhjSEE?oc=5",
+     "fonte": "MLQ.ai",
+     "data": "2026-12-08"
     }
    ]
   },
@@ -7340,6 +7406,30 @@
    ]
   },
   {
+   "id": 231,
+   "caso": 221,
+   "titulo": "Hex Says Researcher’s AI Agent Hit Live Servers; No User Records Confirmed Exposed · cyber.hendryadrian.com - Howl.Link",
+   "papel": "agente_em_producao",
+   "gravidade": 1.3,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "Hex Says Researcher’s AI Agent Hit Live Servers; No User Records Confirmed Exposed · cyber.hendryadrian.com - Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UODF4SzZKYnBlTldmZnd6SkFDNGl2UzhudDc0VmVQcG5xeTFCLVRTeTJ0R2ZwQXhZUEFn?oc=5",
+     "fonte": "Howl.Link",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
    "id": 205,
    "caso": 195,
    "titulo": "Switzerland reports first successful AI agent cyberattacks - Bitdefender",
@@ -7679,7 +7769,7 @@
    "id": 199,
    "caso": 186,
    "titulo": "Perplexity detecta agente de IA que tentou roubar chaves do Bedrock - TecStudio",
-   "papel": "ia_como_ferramenta",
+   "papel": "agente_em_producao",
    "gravidade": 0.9,
    "divergencia": true,
    "confirmacao": "imprensa",
@@ -7710,9 +7800,21 @@
      "data": "2026-12-03"
     },
     {
+     "titulo": "Ataque de agente autônomo de IA na Perplexity - NeoTeo",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVIxRk8zNkJ4XzZST210Mk9PVVVOVER5cHRxTDRhSUJxbDU1Z05KVDdCTmc5RmVWbGhHVEx4U19NX1BmV1FWNExHUFZzYkZGMnhwcVpROUZwbE94Tmp3aE1fa2Npem4yVGdpakFyYnFtY2Y1Q29jcThqcFZPbzRQenNsVkhIeE85ZkZYbGtCMA?oc=5",
+     "fonte": "NeoTeo",
+     "data": "2026-12-03"
+    },
+    {
      "titulo": "Perplexity detecta agente de IA que tentou roubar chaves do Bedrock - TecStudio",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeW1CbGlLb19RekdpT0xfNHBBT2JZcmlfVDgweXNBZUZ0d01GSXdFS1BGWTBKd1pKaUVUYmVIMll6WThzeDduczZ6Uk55VG53NzRrUC1wSERYMW5fNHBjWTVlX21xSzA4MldfUXR2VkRoRV8tUFJ6bi1RdXZyMjZVeXZlSmVEVmZrOFhuWlFqOC1NNExYdmE3cDJNbDVyZUk4M3BVVkxIWFJ5Nms?oc=5",
      "fonte": "TecStudio",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Agente autônomo de IA tenta atacar a Perplexity e expõe falhas em outras duas empresas - SempreUpdate",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FZndzSW5MRUZ4TXY2OTIwbkJXM1REcklWUXlYVFY2Tl9CSG9FNGI0MUFaYVV3VVN1Z2IwSWxSNG4wdHhnRFhkRlpZeDVkNnpDY2dQSEpWaFhFRUhHMWxXck1BeVJkTGRuN3BqZ1ppajVRbVlGTF9taFd0MWdMdw?oc=5",
+     "fonte": "SempreUpdate",
      "data": "2026-12-04"
     }
    ]
