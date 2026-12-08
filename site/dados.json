@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-08T22:16:58+00:00",
+ "gerado_em": "2026-12-08T23:27:30+00:00",
  "totais": {
-  "incidentes": 231,
+  "incidentes": 232,
   "casos": 185,
-  "noticias": 1812,
+  "noticias": 1862,
   "repercussoes": 91
  },
  "incidentes": [
@@ -294,6 +294,12 @@
      "data": "2026-12-01"
     },
     {
+     "titulo": "Canada may take some public services offline following AI-powered hacks on government departments - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTDBEanI2UW1wdV90cnZVVWpGSk1KUFM5M29qQ1VJLUxQOEV3XzRQSzVHMjNLcWk5ZmU4LUwzY3IxLVM5LUpBRGhfQ1FnVm9XbWEwUFBnVU5Oc1dtdjBrV3BJWXpSY0toU0ExYTllNzZTemlhTTFTaEpaVDZYLUhVVWE0Ymc2dlpsLXlGTDZ1OUxsRzBQLVpwU0VUajVYZmZQNVNURmhyQXEyRGE5eFZFQmRqUHp6M3hIQndzQUtidG9SMFhScDdUQjQyU1k?oc=5",
+     "fonte": "TechCrunch",
+     "data": "2026-12-01"
+    },
+    {
      "titulo": "Canada Cyberattack Alert: Hackers Using AI Tools Breach Military Export Permit Portal, Warning More Federal Sites May Go Offline - theoptimist.news",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdnU0RDFmd1M1U3VUVE1hUnhVczFUZ1RJRWY0dVVjcjVuMVp0ZXQxZzJOb0NnMmdRUXh2dXZ5MlNieW1TV3hBbVFtM0hCX2FoWTZqY3d3WkxScTVRN3JfNE9xaFk2amJfRlVPRGx5cEZYbkZIemNacWdNQU1UWkoyWGRR?oc=5",
      "fonte": "theoptimist.news",
@@ -465,12 +471,18 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-11-25",
-   "ultima": "2026-12-04",
+   "ultima": "2026-12-05",
    "fontes": [
     {
      "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkpmendVYzNZNFpzdV9CTzRFc0ttcGl0Vms2UENrNXo4cmRvS1FWOXY3MFoxeklkQXhPcmt0Uklqc1pObFg0ZXE5c2pWamNzU1A0bFZPcS1hRmFFOURjOWRlcXU5ZzlBNVpkVlFISkdQZkdxbEFmUVU1YnF0Z2g5U2pCUEhORm9WaEpwRGhwbUIyQVRuTC1WVzhGbWxUU2QtcldtQTNTYTk1WXc5YjdYUlJlNk8wS3pFOVVDVGtOZGZ4b0daRGZvWUs4TG9Xa2lMaWNmNjBNYTRvRjZmU0lNZi1UandCUS1IeUdfdGxKRW9VamdLbUdMNHg5QdIBgAJBVV95cUxQT3cybk5ZSTlpMVdzeUwzTUkyRDdxNlZZVnRBWl9nMThFWS1keDRKNnRTeVcwS2ppMnpnZ2FqT1NGdW9iLThaRzNodmZ2blZ1SHpMazJ1UzJSLVRRaGNiQmZ5aEN4YlFyd1FwUE9wXzJ1NkRVNmpVT2g5NzhoZGVUem82YXNOcFRGYk1tWXNxRFE3WWtqdVBlOURXeXJtYy1yOWZodjExVjN0c1c5ZHZWd1BGdEVCVnZVQm1HSnFZRnNNaGRlUWh4dUkzc1p4UEY5LS1YeDU0ZjMzbTV5Y2lPNlQ1ZXFzbW9nblBuM3pXOFZIeGVrLWNYTzhZbWNZVmdm?oc=5",
      "fonte": "The Times of India",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Hackers used AI to attack US intelligence agencies - Mezha",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ua0tYdGR3cmZHQ0k2X3BOQVF0elVQREppb2ZhTXNBcURJVS1XZlRBQW9XbkEzQ1dkcUFwYXpYUmo0T2tpZWd1Z2xtV3NaU1NkX0ZZLWFUWmFLSjJodnfSAWNBVV95cUxOXzhicEFaNGJiaWlNanpSSFRDTDY4a0JiQVJmMVNyQWlGSGdEOXIwc0djYmhSazBRZnkxZDV4S1JXMTF4Vy1JRFpFR2dldi1RNjN6QS1pcG5kRVZYYnprRjlJZ1U?oc=5",
+     "fonte": "Mezha",
      "data": "2026-11-25"
     },
     {
@@ -480,10 +492,34 @@
      "data": "2026-11-25"
     },
     {
+     "titulo": "'No Classified Networks Accessed' — CIA, ODNI and NGA Breached by Hackers Who May Have Used AI Hacking Tool ARTEX - Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ic0gxTy1jMHJIV29VakNFeEI1dC0wR0hpNTFmMmFxakR2X2d3WU9Oa0JxdnRXeVhvM21Nc1lVMjBpc1BVM3NlZVhCMEhNZHpsOHIzbjdnQjhmWFMzbmdFVDRoZjhVSjRtNWZpejU0emdPeDBlWDQyQXljd0I?oc=5",
+     "fonte": "Latin Times",
+     "data": "2026-11-28"
+    },
+    {
      "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1iMEtobkpmc2xYN2ZoYU9EcWlTSDJGekR6SUtKcFJPcnJWTEpYRDZKUS1NMlRPU1BkSVV4VGhHZUpkeVQ3ZW5RbG1aUW5HZ00yRDNsNExwTDRFVnBJQUhkUFJGYzd2S0VMVWxITmtBMnU2eUQyaDdVTTNBNDl4bjQtS3FhOHhIMmpTNThBVnVpb01RWHczSA?oc=5",
      "fonte": "The Independent",
      "data": "2026-12-04"
+    },
+    {
+     "titulo": "China Linked Hackers Breach US Government Systems Using AI - cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1TVM4SHc1Q25YVFhMR0tFbWlqQkdYUHFKLWJWWGlxX09qZjdiN25pMGpERlJQeURIQmVoN216MTNvc2RJaFE4Y2Juanp0Qk5iLUNiTFhldFg1S3Y0UWZlTlFGb3I5d24tZjgw?oc=5",
+     "fonte": "cwibc.co.id",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-Linked Hackers Suspected Of Using AI To Breach US Government Agencies - BusinessToday Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUlIZnROTm8yUE1WdmdIQmFMR05SYU90WmJLcjJ1bnZ3Q3hjWktaUzlRLTBjcDhEUGhvZXNIU3BIelpTeHhJX1p5amR4d0U4Q3pCbHpvVXJGZnF5VkxrcDR1ckhZeElmSXZESGJCNkhTeExHNnF0TWxBX2puZXdBT2dFbFo1anF4MUlSUDJXdFpsVVJNbGVCMW4zRllDRXFWeHppRGhfWVdlLVBGMlFfMXpKalFoUXAtbkcxWQ?oc=5",
+     "fonte": "BusinessToday Malaysia",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Chinese Hackers Reportedly Used AI to Breach CIA and FBI Systems - Wide Open Country",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWNULWFQNUdybi1PQjFQR3hDTUQ5c0oxZVUxSnBabk14ZHV5SEFtZVAzWkl4ZUpWcHdtRG53UXp5WnI5VjVkNVdFSzA4aXZ0dkdkQ1o0b2RHcWJkWGR1dE1Zbm5hOW5EV0VkMXI5eVE0LXJPS3FoRmJKNEZnT1FUME5SelBmUGlDa3djZmZ3bmc0dEZGT3BRa3FOT3k?oc=5",
+     "fonte": "Wide Open Country",
+     "data": "2026-12-05"
     }
    ]
   },
@@ -549,7 +585,7 @@
    "pais_nome": "Reino Unido",
    "numerico": "826",
    "primeira": "2026-11-30",
-   "ultima": "2026-12-01",
+   "ultima": "2026-12-04",
    "fontes": [
     {
      "titulo": "Hackers used AI tools to breach U.K. pension agency, prime minister says - NBC News",
@@ -562,6 +598,12 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZkw1WlpiNWV4RjdjaFdJc0ZJNVQ2ZjFIS3ZDTzltMXJyMGlNTldlZ29qLWdnQ0FtbmxIZm5iUG5tVklTSWhNamhwcGhGRmlLMzl1MEJYNEh5Y24wQWUwa2w1MkFLdmVRVThmSmhSVEVMdXRYWEVSTzhFMENYek1ldk9fYnQ1ZmlGMGc?oc=5",
      "fonte": "qwer.ro",
      "data": "2026-12-01"
+    },
+    {
+     "titulo": "DWP says hackers used AI as State Pension accounts come back online - Swansea Bay News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0JNVkl5RVBPUktQazd3dGwwdHY2Y2ZSSXU4SlNfekd2REdmcUs0bnlpUWJGcTlBOFRGdlllaUsxcGhBTTV2b0NGRXVMZHNxS3dGRHZna283TmZSWmx3SlhxS2lRZWdlZTRQQnRDOU11Z1RRQmlwMi1qczZGVzNHY3phUFNjb1lpbkR0ME90NGozdW4xOWtpT09mcw?oc=5",
+     "fonte": "Swansea Bay News",
+     "data": "2026-12-04"
     }
    ]
   },
@@ -736,42 +778,6 @@
      "url": "https://www.darkreading.com/threat-intelligence/attackers-manipulate-ai-chatbots-mass-disinformation-phishing-campaign",
      "fonte": "Dark Reading",
      "data": "2026-09-23"
-    }
-   ]
-  },
-  {
-   "id": 228,
-   "caso": 174,
-   "titulo": "China-linked hackers used AI to breach US agencies, NYT reports - Rock Hill Herald",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.0,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-04",
-   "ultima": "2026-12-04",
-   "fontes": [
-    {
-     "titulo": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-     "fonte": "Reuters",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "China-linked hackers used AI to breach US agencies, NYT reports - Rock Hill Herald",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYajV5R2VpYUg5MkxEaTR6dEI4aXZRek9McmpBelpSczdiX2VQVkhpOUhqUkpSQmRqZTA0b3RrOENISUd0LW92QUtkNnI0OTdXUlhKM0dBRF93ME84RzVDMTZjb080ck8ybEJEZHBGT0FDdw?oc=5",
-     "fonte": "Rock Hill Herald",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know - Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjZmS1FrVGtvWHpvM3IySldSaUJmdTRoX0EyUU5GcXVHUE12SUE0SlBmZnhrYnZOT0xpV2JSaE9DSjBkTWc3c2RlLUFtdV8weThYTExjT2NqcTJUb0hOajBSSmFrMUc0QWxtOXFVVXA5aDlVVjJ2d2pGYk8yRzNDMDZQcE1fdmxRZVc3UTRPckFwSlN2b2V0OS1yQ1FxSVNYN09HWFpTR3ZYbGZVMzNJQ01scnJOVUZraXN2NdIB0AFBVV95cUxQbTlocTNTMmtYWm1JVllOdHFLcl9kb2F0SXNSanhfWEhBbzdzekxvM0otbUxZSkh3d2N4allIaU9LR0ItREpNWUQxanNESFQ3OThfOW96MnNqSWpYZE5yc2RXVXJkZGNWeWtfX0dVaWRGQVM2NFE3c3JKNnVjcmZWazNsX3FDcGdUUlJPenJob21aTklhRWxRekktVnZXVkx1UTBZWG5obTlUOGRNcjNkLWw0WnhDRU5vV1owcUsxRDRYNkRiNHNRRUFGWkdjc3gx?oc=5",
-     "fonte": "Cleveland.com",
-     "data": "2026-12-04"
     }
    ]
   },
@@ -2115,7 +2121,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-11-30",
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-04",
    "fontes": [
     {
      "titulo": "AI Agents Breach Payment Processors: 737,793 Cards Stolen - SOCRadar",
@@ -2134,6 +2140,12 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOENfRUhkTkFZTlRDMndJVXZERlh4YmQ4azVndHQ2dU54SVZ0U2FhNXpHbzRGalpuZEo1dWdwSnV3cWF0Yk5zQzZWc2NZemptOC02ZXBjaEVtLWZTaEQ5dHh1YkFsd0E0UEJ5OWlyVkozdVpCMEk5MEZHQ0lLTTRhQ1pndlh0WC1GN2c?oc=5",
      "fonte": "ULTRA COMBO",
      "data": "2026-12-03"
+    },
+    {
+     "titulo": "Hackers spent just $200 using AI to steal thousands of Visa and Mastercard payment cards, including CVVs - Tom's Guide",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHVlbnZXcWNOQjN3MVdEOG5Hd216M2VVbHkzRXpNRU5NZ0dYRFo4LUNleWV2UWJKRzg2bTNKVDhuMmxSbTgxeEthcUNKc1VGUUJDanZTclF3bmhPeWZ4RHlPaHBrcnhxWFVpejVwSkM1eHBQZHNkbThhaVliU0N1dGxQRWt0NHVqMmcyc1NhZGJBa2hFWDFDdEFsWEhMbTR4bllZOUgzdmhBNHFqU1dxMC05WGZmTVBZOW1ieUR2Z2VfOHBTa01EcHNnYXhFWGpfMWZuNGJ5dVpsVEhGRlNRYnlxXzRLanpZbEdJX01n?oc=5",
+     "fonte": "Tom's Guide",
+     "data": "2026-12-04"
     }
    ]
   },
@@ -2374,6 +2386,150 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOclRGY21vdTRMVWExSzRHQktOeFAtdHlBWEJHYm9Oci1DOFJSeXIwZFFKRHNjdmZEXzBTc1NDYUNQcEM2QVN6cUcyOE05YVY1Rmh0N29EY0JMc0J2blVyYXlSczJiMUIyYjVTRDlwdU5rb2pka1hhcFNLSHRaNlEyRW41UkE1dHZ0aFJ2QTd0Mk1LWkZibUZWNlZENDZvSDJhTDg1SktlMWoyS3FULU4wdFpYc1ZMc1lYS09BUGNfcm9zOUk2dHhWdXJJa0RjS3F1YnhJ?oc=5",
      "fonte": "Escudo Digital",
      "data": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "caso": 174,
+   "titulo": "China-linked hackers breach networks used by US' FBI and CIA using AI tool - Inshorts",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.5,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-04",
+   "ultima": "2026-12-07",
+   "fontes": [
+    {
+     "titulo": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+     "fonte": "Reuters",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVhFc3pYa2VIbFBTbEZDcm14dzBjZC1haDBGMGZpLWZnWkN3dFBDc21Vb1p4aEJnUlZ2T19LUnVXd2JCVm92N1FIdFFGMS10S1RkVmxzdHZycHNSY1VqdDVwT1l4T2V3SXpLa1RuZWJaOU9ZRm5aaUxmNjRVaG1aZzdHTWU?oc=5",
+     "fonte": "The New York Times",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "US officials say China-linked hackers likely used AI to breach CIA and FBI systems - RuntimeWire",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGZlQS0zTzFqUzQxTjZzRGNmLURHYWZzaG9tV25QR3kweXF2eE5MOHExZFNmMGlpVnFkRzBIZmxEenBFb1ROWi16cGlKX1ZsUkdOT2pXeXBMQV80S1NrNmpfU2V3cE4zd0JwVzgtMzRxTlA4b1QzVGZaQU9yZnRiNGtGRTNSOGR5WmYzUWd6b1N2VmtiYUlGTUE0QWNtWEJkVzBKc3pDV3F1NlU?oc=5",
+     "fonte": "RuntimeWire",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-linked hackers used AI to breach US agencies, NYT reports - Rock Hill Herald",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYajV5R2VpYUg5MkxEaTR6dEI4aXZRek9McmpBelpSczdiX2VQVkhpOUhqUkpSQmRqZTA0b3RrOENISUd0LW92QUtkNnI0OTdXUlhKM0dBRF93ME84RzVDMTZjb080ck8ybEJEZHBGT0FDdw?oc=5",
+     "fonte": "Rock Hill Herald",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-linked hackers reportedly breached CIA, FBI using AI. Here’s what we know - Cleveland.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjZmS1FrVGtvWHpvM3IySldSaUJmdTRoX0EyUU5GcXVHUE12SUE0SlBmZnhrYnZOT0xpV2JSaE9DSjBkTWc3c2RlLUFtdV8weThYTExjT2NqcTJUb0hOajBSSmFrMUc0QWxtOXFVVXA5aDlVVjJ2d2pGYk8yRzNDMDZQcE1fdmxRZVc3UTRPckFwSlN2b2V0OS1yQ1FxSVNYN09HWFpTR3ZYbGZVMzNJQ01scnJOVUZraXN2NdIB0AFBVV95cUxQbTlocTNTMmtYWm1JVllOdHFLcl9kb2F0SXNSanhfWEhBbzdzekxvM0otbUxZSkh3d2N4allIaU9LR0ItREpNWUQxanNESFQ3OThfOW96MnNqSWpYZE5yc2RXVXJkZGNWeWtfX0dVaWRGQVM2NFE3c3JKNnVjcmZWazNsX3FDcGdUUlJPenJob21aTklhRWxRekktVnZXVkx1UTBZWG5obTlUOGRNcjNkLWw0WnhDRU5vV1owcUsxRDRYNkRiNHNRRUFGWkdjc3gx?oc=5",
+     "fonte": "Cleveland.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-tied hackers use AI tool in CIA, FBI breaches amid AI security warnings - The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtSE9UUGFGMTltT1V3MnZvYnNXT0JVZDgyLVAyc09QSFFFWlhLd1Mzd2ppM0VDRDhGV09ySzM0LTNtQmxHVEtqZU44dE0wVlVXTnVZcnNFcUF4N0hsal9v?oc=5",
+     "fonte": "The Jerusalem Post",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Hackers with suspected China links used AI tool to breach CIA, FBI networks: Report - India Today",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNenBmVnVGRzZVbzR5QW5EMUVyb294N2tpak1rVDdQWUR6cjc1ajk3RDJ0bXZwTnc3UDdwZnlzWEE5RVlsNjdSODNDM2dCWXhDb1BWcE5HNkxMNl8wdUdvNENEQk1jeG16bmtFcjdOVmsyQzJhMHpTb0VGWmdtNm81RUMxckJLY01UZndJUzZtUHlmTG5rRXJsVl9aZngtemkxN0NMOURPSUVWY1BOSEhIbld5bl8tTlc4ai1QV194YTVNclY1WmIxcnNXb2dDcmxGOTVhbTF0QkVxU0lfYVBFWtIB5gFBVV95cUxOM25icHZSdFBwVXJnOUthN0RVM2pqbmNZYUFEYy1oMWJHZWdYVWdwb2RXODd1YndvdkRhcUg1eDRobDJxQ1RVbUdheXRjc1Y4elVzdG5NSkdac1VPcFB6bDF6aUtybTY0ZWduRG9oakkzcGxtVjNwYjJqWUVNNkhXSTdfTGdSYnR1b2VQNzN2YkV3LXhnSmVHVG5VSWxwSE9QVGpQd1R1YTJuM2I1b0ZaalNPbFlMWkxjUDV3SWdCVXhhdl9SZk4xbjBZUkk0dXBObU45Vmp0MjMtM0kwTlUtSENUQ0R4dw?oc=5",
+     "fonte": "India Today",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI tools to breach CIA and FBI systems - Interesting Engineering",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb0YtV2xtVkRMRC1NVGM1MVJsWVFlbDRtMXJCVlJaRXF3WGZzcFlIR3ZfdkZjcVQyLTVyOHY5TlNpZVcwXzREcnNXSXNzcmdNMXp2d1V5c21Wa2FtcjEzVWFRbWtGdGd5ZlROUVVQZUJYYWtuUVo1VnhoNUdZZkZscFZoOW9jNFFLTzlHNy1yT0p0UDJnVUxlNC1B?oc=5",
+     "fonte": "Interesting Engineering",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-Linked Hackers Used AI To Breach CIA, FBI Networks: Report - NDTV",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEttRE9VX3BCWHRKUE9BY3RVM0I5WjBjcHlJQTFOclNUMUlHUnhEdHNGbFAwOW83ai05X0JXd2JDaHZDV0lRajk4SGR2SzhfbllJS2NZYTNfaHRIV29jendhRE1lNHRPUjhiRHh1bFlmSWhqdVVoazFjZHBvMG5LRlowa1lQZTJlZDh3VnplelZlSEZka1I3R2hmbWFzYjg4enk5b19R0gGuAUFVX3lxTE1XMnZxSmJ2U3BIRWxjbk1RdVY4OTB6Y2lOcWowNzRWMnRNMGxHVnJSSmJnZ1JrVHhERVBYdlUwSGdMSVdKMVBpaUhTWGVkZ29ZM29HUW9aNVJCMHBPSDZWVEF1ZEk0dlBadVdLYllpVDBWb296RlhWbUNJZ3ZuOF9YeUxMX1BRdllJdUFxbGdoUWdMVVZtbVZJZzEtMnp3QzlWTkFKNTN4V0lpbEZPdw?oc=5",
+     "fonte": "NDTV",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers used AI to breach US government agencies: US media - 联合早报",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkFyLVlmZDdGWmt2MEVweDhOTG9ocmFUSTlXRktJRzU5bzcwWTktYzFFT0xTaTlOUlpFdXRrUWxscDlsZFdCVHp4cExhb0xZU3BpY25KZUpSaDdiX0RuM3lKMlRLZmZvLXZUZzZ4SzJRYVE4Q1NqY3ZLRUJxbmtyLXBBNkZsbzE5UE0waHAwYlBjVmJMcWdVQmw5ZVRPcW1mcWNJWC10SWh1ajQ?oc=5",
+     "fonte": "联合早报",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers likely used AI to breach sensitive FBI, CIA networks - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTW5IdDlHbDljSHVvTVVjV05BZGphRUhHVEtLRUFJNTM3b0FUbGVCR1NvVjlvSWtOekhlYXZCVGJQNWg3R2UwTkp5OWxTdTJ5clRTdHV1WUtJVktDanY5ZkdqbUF5SVduVDMtT3hIeG85dFMxQ2pmZTVDc2RXTjBtNU9TU1hUZ05iMFllMm9ueG8xY1hrLUJrQUdZWnFiRm1FSU81WDNuVGRrdEJFZUtyR0VQaHVjRVc4YS1IYmg2bXRTTEJRUE1MMzR2UV95RmNFaTdN0gHYAUFVX3lxTE1VaUJjQlFOMF9ZMVZMd1BnRDgzRVFZSm9fZ0pjanhrNmEtSkdQSmtPUi1wZFlBNzVBR3pQTzVLNlUxSUxNaDVXaUVVSk9VRFdBVTUyYVhnV2QyY0ZRQnd5a1hJb003R3drcFpRemNOT2FDNEg0UXRRZzUwaHNVc2lwZl9hY2dyQWJuWE1ocW1QM2x4YzNjTF9SLXVMbjJVYUI0TTNacGtWWGlOamxYR0lOYWZRdjZtQ1pRd0F5LXVnYW8yaHZhQWczNVNmaWNsd1I2cC1LblJTNQ?oc=5",
+     "fonte": "Business Standard",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI tool to breach CIA, FBI and other US agency networks: Report - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa0JtN2FiRk0tODZ1THprTHQtc0h4bUhVSmZlQVFKb3czRFl5RF9ucUVMQ1ZWRHN3d2tBX3N5OUJlWm9uTW9mMm9tMlllc0ljcG5LVkNLNWo3U1F5cWhrSDdHMmhsWEtqbUFKVkpBakVOOFdiTV8wbnl1eHZYZVdKSHpzWEhETjV0dlB4NHlHTm5hV3JoU2N4UmNybnFnbnd3Uk43NU5HQXUtdU4tUVVuV29PZ1l2anVMZGdsMFNVVTNPLXN4b2lsUGtqNkFZcXhudG4zUVdSOGc3SmM2S2RXczV4dmRCMVpsbGkwTUF2MNIB9AFBVV95cUxNQnU3dURoQTBvTHM0WG9tN1ZJcEdKWEN0WlVBUFB5RzZmVGRMRko0VjlXMklXU3ZCUGRZcmdkWm14YlRQamVMV3lBMmdLc3RpUjRUMldMc1g1N19VV3lsajMtSWNtdy02Y1lXZG44V1lKRlRwR0hqMHdrRFNEckw0T3hQZ1hoNkZPVmo1UVNYNG1pX3o1U2NQUEc1YnNPazE4V3JpZ1BwMWRHQWQ4VFprajRxQlVmRHY5NXg3UkFlUUlyS1RpX2RvVk9IdHdnWmpOaFo1azl0OFJoZTRnVnpNRC1LRnJyQWdUSmZwUDNlSWIzZ2Rs?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers used AI tool to breach US government networks: \"We spy better\" - FlipItMoney",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWJpdE9uSnJLMHk4NXpBQXhGa1EzNGFyQkRyUmpmRGdMVmRlZ1p1cmhDZURPVlo0a01GeGFzU21jU1VtbUxlaTk0Y29MU1JrMnBmWmlsY2VhUlpVLTJRMGZRNnlpZm5BVTN0SWpmelI1eUdPMlFyMjdMLXc2RHlBNVRYREJGQ09kT3FnQTBaNFl3NkVNeTd5NHNJSndPcUVNSGxzekRfQ0k5RDg?oc=5",
+     "fonte": "FlipItMoney",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers used AI to breach US government agencies: Reports - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYTh5WW1SU1FmTGpxckFTX1piUkgyUU1jQmhUVEd6akItVWgxeU01SW5rdkladVpZVGlsRGJfU2dOaC1icHlVdU1hY0hNR2doWDYzR0tIQ2lyeWdKbnZUUW95andqTGUyalY1QVNtbUZhSVY4M0twczFyRU5USEl3QjBOaVFPNmRNZi11RlAtMzU2RFFwVjBBeFRkb1gyY2h3bG9lb3ZzeUtTb21NS1psbmVFUU0waWJ20gHLAUFVX3lxTE9zbF9lVTNxZXFLOU9KYXdncnctaXRlcnYxWkREY0JmbVY3QXNOdmhnckRkMXg0Q3JhVEo0Sk1wZDN1LWdWUHhMNEJSM3NValRMalRDTWRHVjY1SV8tQzlPMGVyek9MUTFSYV9ibnc2Ukdwd1otQXVUc2l4alRESlJWa1ZQYjg1TDh3QUkxOTNQcnE5eWhTdkMxdkFvSVBnV0dUc1hzZ1U0YmFwcnVsVlQ5aDZXWVlUZ3FpTDkzS1ltanFLVUZlZVdmNEJN?oc=5",
+     "fonte": "Gulf News",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI tool to breach US agencies: Report - Latest news from Azerbaijan",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUFwa0FDTzdtWXBfMHFSd1JWbllnaHV0TXFSLXl3bnA3ajR1SmlwMVlIS0hWelpIcnlpaVFrSjNReG9OeVE0UlBwUUVJcnZZbE14YzhlMnVvTWhfZXNyX01LMk1nNkJTbFJFR1padE5fQ1M4Qk5UbWRScERWZUgtaWJfMC04ZzJsMmdPal9zbUp2SWZYZ3BZNWtPZWJiUQ?oc=5",
+     "fonte": "Latest news from Azerbaijan",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI to breach CIA and FBI networks, US officials say - MEAWW News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZFRIRFFCd01TNzBlVGo1b2VSNVY4V19YbzBhMmhtTFhBWG1LMXBOYU91TVBTYW9Id1JYSkNNVDIya1dDNFp1V2dGS3RyYUo4NXBJQWs5VXZVaHVMQS00Zmt0MGVNbWhQNjlTUDhJeVY1SzdHeXRILXhQWGJPZTZPaG1SelFtaHRZSHRnSUVYdkxzYkFyQmdUQmdxQjBsM0lFakdza1VDSEhVTl9oeFV3dkkxSQ?oc=5",
+     "fonte": "MEAWW News",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI tool to breach US government agencies: Report - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR1AzdWVYSHhmVF80S09PZmlId01OVWFhY0s3THNRdHVtOW5CNkxHTjYxZHoxSXlOS2s3U0x4T1pvQ1ppbUc5bXRQbjhlVGRkamMwelp2UHo3OXZPWjAyaVZrWjB5eXgwV1E1RTdvb2RsX0ItVWotRnVpMGZXZ2p1MGJMc0NRREVQUDJhQzh3QW55ZW5FenB6ZjNza1I4MFVVeVprRjFzMUpMQTM1azA2WnhfTlRCZnNxYnBQV0dXSUZpVG1XbldGeFJycmxDNVJfVnRuWGUyaEJMd1F20gHiAUFVX3lxTE80UlFEbVUyb2R3UHJjMEc0Q19wQ3NrVVVSZE02UWpyenNMTlFnSTQwTUUxcHczeVVnSkpJUEtRS29QeGJNTE54eUwwQ2FPcEN3ZERQNmd6N0JhWFhHUm5HWWh6NHp1ZEdKbVN4Z2p5cGxtdFRhS29hWUwtYVF6R0NXamZSaXMycjFEV2NlSU9WZW1QTnU5cWdzcjc4azNpQkxTemlfZW1yYWg2MDg2ZExCa1YzV0lDZkhOSkdXVkVqV2x2aE1DNmZmYnJlb25WOW9kd0RVWlQ1anhyLWo4M1U2Mnc?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-linked hackers used AI tool to breach US agencies, report says - Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNG01azRuVUxGbDMtV1VxajBScHlROUwyRkJqeDlPWFRKVDUwUDFKSmxrMGhxMk92NmtQMFZhbEdHQW1FeTJKVFJQcEY4c2l6TjAzalF2My1GbGlXanlfbnBIalUwZzgzb0gzbC03ZzZZbm1XdDNIcEdOdXFzdnhGWFFvdkdxa0VuMk5ranUybDNwaUVEMkNBUTFrNk1oNDlVd0xkMEZB?oc=5",
+     "fonte": "Daily Voice Of Asia",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI to breach US intelligence networks - The Vibes",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmd5dXhMSk9WalhyWVZVMldfaHgtUVcySWVHWmUzVkhWbmlaeUJ4ZkRrS1VCX2lRTGo0dWJlY2lNeWllYzRNN1pCVER4bmtmanJOMlhhb1FaSHRLVVRXaDdsUHpDZ3MwY0tlVEI1ZEp6ZEtnMzVTVmdXNzJYVHBBa2RIWmFZb3A1WU1rOVlRQTQ1MHJlZlp3eXVRQ2k3RW1iNERSdkNOTG0tcEg1SzlWa2FZbXc1OFRORGdsYjhjckZMUQ?oc=5",
+     "fonte": "The Vibes",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "China-linked hackers breach networks used by US' FBI and CIA using AI tool - Inshorts",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEU0TzMzZWc4dlR6TWZjZFM5bVpCYnE3Ty1kQzR5cF93RExERlREbXRyUlN4ZUNvRHFWVHNnZXRHWTNfOFgweVFxN3lXZDgwRUVlMXROTWxacF9YUXhIaXd6TVg4T05DY044N0tNVHpWbUZWMEJ1VXItMXhQaXp4MzlCMFdwZEh0OXlDUHVpbEZWRDVLQUtSZ2NXWmFlaE5VOXVKazlaOFdTWFlEY2RTTUVqRUQ3cTNq?oc=5",
+     "fonte": "Inshorts",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "CIA, FBI and Agriculture Department Networks Breached by China-Linked Hackers Using AI Security Tool - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnRsNVhwQU95MERKbVQ4NDNoMzB0ck44aUFNczF4RjRkbmtYUzdsYWR5dUxud1FYWWMzQnY1UlFYWjdBQ0RCZzNhZDQtdGl5U3ZZLVRValYzcFNlVjRiOXlocjlwbmpXSmktLVBkS0ZNbG5NWXVOUEY3OW95T0t5VktfV0I?oc=5",
+     "fonte": "조선일보",
+     "data": "2026-12-07"
     }
    ]
   },
@@ -4047,7 +4203,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-03",
-   "ultima": "2026-12-05",
+   "ultima": "2026-12-08",
    "fontes": [
     {
      "titulo": "DoorDash breach: Hackers used AI to steal names, phone numbers and home addresses. Here’s what to do before the scam texts hit. - Komando.com",
@@ -4071,6 +4227,12 @@
      "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
      "fonte": "BleepingComputer",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says AI-powered cyberattack accessed some user information - 9News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2tEZURuVWNOeEx0VWdUUzhYMWdVVHVyT3Z4aGlIUE9CNlBMU2EzWEFTRms5ZENVbXF5VEs5Y0I5SU5KSEVNZFZUT0ZxTllmazBzTUFZcU1GZlVBMUdPX2FUYTJqWlhudzhScFFZT3V2ZmFIQkFpTXlWaWtuby0weTlEU3IyemRqbXRBNEpYU21iVHdLdVJmNlp1TEZaa2VlV1ZPdFh2ZFF2N2ZULXhhV1VEa2NlNGQybE5TVw?oc=5",
+     "fonte": "9News",
      "data": "2026-12-04"
     },
     {
@@ -4100,6 +4262,12 @@
     {
      "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home... - Moneycontrol.com",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz0gGIAkFVX3lxTFBoU0dWek9LRTF3RXB4dzJCcDlHSmdXbzdraXFnSjFFT3M0cU9ROGpwSUVpdmpDWjZQclRxRjBYaV9rTDFGV3ZOeVBwVkpZWWxWblp3SlFQSzk1ZWR0NF9jekItSDc1azdqQTlRaUtCbk95WEpXeExWZE9LN2xkUkRBTEttRXpxRTZfVzh3Sl9heFFDRXUyb2lWNlFmc1VTeXZNZ1hNVEhjYWNXZVlZdmtmLWNpTlR0T1lMekhPaWxIQlpfOXlwTUpDU2VRVTZ4UUI2Qzl5NHhDSjVHNGpMMUlINzVXQ3Vwemx3UDBSa3llcllIam9faXpZM29PLVhPNWdiS1JEd1AyWQ?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home addresses - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz?oc=5",
      "fonte": "Moneycontrol.com",
      "data": "2026-12-04"
     },
@@ -4134,6 +4302,30 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "DoorDash said hackers used AI tools to steal user contact data - Quartz",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82OUFEcnpwaVZTb0dzc3huTlliWHdNdGhleU5wc2IxOG5ra18zNTNaWEd0bEpvMXFVLTZYSmtsM1JDeEcyNEZfZVpPTFJLZkhtNFk2cDNFOEdCREE5Q095UzBtY3ZrY0F0bThwTE9mQ2l1UTJE?oc=5",
+     "fonte": "Quartz",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used AI to Steal Customers' Personal Information - Complex",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWI4MnhwWTB5ZTdsbkZIQXVwUDhSaUJwN1E1UElEbG5lTGF1cGlGVTR2a1F5RkYyREw5OE9WYmh6X3NRZ1ktaGtpQTNrNHVmbU1aNVFNbURmV0FXOHlzMF80RXc5MUpnQkg3a2UzdjMzNzdwQUNEVmFmZVhXeDlRWThn?oc=5",
+     "fonte": "Complex",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Data Breach 2026: Hackers Used AI to Access Customer Information, Are You Affected? - Aktualita.co",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamRHdXUzWGFyTC1pZDh2TDJPc2lKMGpvRFZqak9Db2szeGxvdkdCLXVDRThvMFNPc3Q5akNJbERpbDNrRWZfWVlDTHBfbl9SLUtmM2U0cWNJMjFxYlFjbWxUWHpkYklGNXVIVTNlXzBfYVczbEI5NGZtUVd2WV9vOEl1di04Ri0wODJHZ1N3dw?oc=5",
+     "fonte": "Aktualita.co",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame - CNET",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWVk0aWFFYngyQnVDRllhcWhrTHlfTlN5RlF0Y09feGs4RmprMU1oU3ZLOWJ4bzJYN25SOTZaNnI5TF9SaTN5c0xXUzNyanA4dTFQRGpQWTlBcmhvLWdzS1lUWklaZW9EbmlpOG8xcFR3YWU1OHdPWHFoYTE?oc=5",
+     "fonte": "CNET",
+     "data": "2026-12-04"
+    },
+    {
      "titulo": "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole - Inc.com",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1FPOXdMSUFWQjR4RzVSV3hKU0JwTEZDdC0zNjNJQmt1a1JwTWtHaUdoOXBIYXlieWt5cGUwaGNlNVltbUd2WTJ4Y01LWHotVkk4SUo4MTlpc0dPeFpRWFgxWjREU0s2OG5TZ3plcGJTU0QxV1Ywclk1MXd3ZDBSbTJyTlhMaFpIYTFrOEZDNEtFa3p3OEFyYjZKNnAxTGxvVWJtNk9rbXoyUTlpWUthM3FHVlE3RG1wamtvanBNZy1YRmtNTTRNVHExbTd4QQ?oc=5",
      "fonte": "Inc.com",
@@ -4150,6 +4342,60 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWERUeHhreVIzUklsLWJ2dzNLWmdkN3FWZnVwakdNM2JmRDVBY2d6My1aWnNoOVFfb2VXX241Y0pQR3Z1dTNQVnoxUE96Xy1WWWlmR085NEhLX1M3bVlIa0JScFZ6c0pWRVNUaVhzaTc0QWhwU0xiTzFSWnctTVByU185eWF3UjRiZjEyVDFFVDFWWHQ0ZlZuUGpEa1htT0otNW1sZlhpVEp4LWlfQXhj?oc=5",
      "fonte": "The Decoder",
      "data": "2026-12-05"
+    },
+    {
+     "titulo": "DoorDash data breach exposes personal info in AI attack - Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
+     "fonte": "Fox News",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "DoorDash Data Breach: AI Tools Used to Access User Data - Techloy",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
+     "fonte": "Techloy",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing - iTWire",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQmZqNUZ3Vm4yeXR6dnNKSmJUbnNjd18zd0xQcXRkTDBkOEplVW9IYms1ZmNhTTRQbTF4YU5ZYnpta2E5b09wWjZJX3FWSzNyQU5xZDg0Q2wxazMyQzY2QnJtaGIzdXRwdlRwWmJPalk2Z1FYVERGQUNma3J0b1gzeTM1OWtIMC1mbkN1UXpSV04tTWgtNzlCdmpYV2JVOTVlUkZSTG9WZTh2Z05jcWpPQkJrV1lTcVR3cUltUVlUeVg2UndBTHRIZkVYXzdyTU95UkV5dUxpc0J3NlEzNklyNklxTE4?oc=5",
+     "fonte": "iTWire",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash suffers massive data breach in AI-powered cyberattack: 273 million users exposed - Tom's Guide",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndBR1J4ZUpYX01nZm1WVFFIT2lvZFZncjVramR2a1NDZDN5dXctT1NheW9ydEFnbnEtLW1jUVhVX0VZM2xGeWk0ZmU0SWVXWkhPVHFxNjNZNktVcm1qcWxIbzBMMlB5ZmY3T1hQMGFkTU9CTjlHVnZOV2VfbEZVdU9nOHhrclFPOXhsMlZjWkZGdXpIU2F0TjhCMW94eVJ6Q0xPUEVSWWdnTTY4ZGthWEhhb3N2aTJCa3BUTFIzUUtQUGREVFdyQm5yTmJZZ05OZEpLLVFobw?oc=5",
+     "fonte": "Tom's Guide",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers used AI tools to access user names, addresses - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaF9Lc183eW9kWHM0QlVvQU5IaE0wcFNWNHIyMnd4NXlqQzRDOEl6UDFFS3g1M3RTSWo2V01iMEIwbGQ0aUk4dGRjOXItYkJJRUVRdjBmTmlzYUc1ajdPWkJJNU5paDExbTQ2c0FPTE41WDB0aVY2VHJZblFkZFR6OXk2R0hITGJwOGpYazdQZEdTcFFRRkRxQWdtWmhOcW9IS0kyMW55eVRiYWhFYzlHTDJHVW5keDRDeGYwcDBxbjJZU0R6cjd4dzZB0gHPAUFVX3lxTE9aem1Zald0bGxwcVdqMW5UcEhRbjNrVHo0ZmJlWTdscXpjT3FzN0NPUE83S0tMNGJPeG16d0oyUlNGWXRrOURvNkVxamNUN3VfMWJaWVU5aUpwMUtZaEtTaFJJazlEWlRXdWVzTFBZVnRoTkdyMWllR3lkSVUxdXdzN0wxb1B0OUQ1YVJVM1ZTNXBQTC1GSklxOUJONVFJbXl6YXFVbjFOZ2tZRHNWUC0yd25hY2dlREc1SXNsTWxQYkZQeWtKcnBmMzY4QzhjUQ?oc=5",
+     "fonte": "Business Standard",
+     "data": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "caso": 91,
+   "titulo": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’ - TechCrunch",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-16",
+   "ultima": "2026-11-16",
+   "fontes": [
+    {
+     "titulo": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’ - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWThOV0VjbkRfSEkyakpwWVVoQm1xczU0VU5sLVZETjFnOEtCaVBjd1FNUVN1WTVHLURpS19vNzByb1hndGZWRUt5RzU4YUprWDQ5T3RoY2NfSTNvaWhXR0hUZHJmWVhTRmxXV3pVRzNJcTI0emI3c2ZTdTNyb1FIUjFvNWp0Q0FGSWpIMWRKeFRhNzBkcFNvVnpsREQ4eWdZbmdVSC1mOWlGOWM5dFYxbi1qMnJrQnNPSWxOeS1ZTQ?oc=5",
+     "fonte": "TechCrunch",
+     "data": "2026-11-16"
     }
    ]
   },
