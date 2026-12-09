@@ -1,12 +1,36 @@
 {
- "gerado_em": "2026-12-08T23:28:52+00:00",
+ "gerado_em": "2026-12-09T13:25:34+00:00",
  "totais": {
-  "incidentes": 241,
-  "casos": 194,
-  "noticias": 1908,
+  "incidentes": 245,
+  "casos": 198,
+  "noticias": 1936,
   "repercussoes": 91
  },
  "incidentes": [
+  {
+   "id": 245,
+   "caso": 236,
+   "titulo": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 4.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-09",
+   "ultima": "2026-12-09",
+   "fontes": [
+    {
+     "titulo": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+     "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
+     "fonte": "WIRED (segurança)",
+     "data": "2026-12-09"
+    }
+   ]
+  },
   {
    "id": 209,
    "caso": 198,
@@ -507,6 +531,12 @@
      "titulo": "Hackers used AI to attack US intelligence agencies - Mezha",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ua0tYdGR3cmZHQ0k2X3BOQVF0elVQREppb2ZhTXNBcURJVS1XZlRBQW9XbkEzQ1dkcUFwYXpYUmo0T2tpZWd1Z2xtV3NaU1NkX0ZZLWFUWmFLSjJodnfSAWNBVV95cUxOXzhicEFaNGJiaWlNanpSSFRDTDY4a0JiQVJmMVNyQWlGSGdEOXIwc0djYmhSazBRZnkxZDV4S1JXMTF4Vy1JRFpFR2dldi1RNjN6QS1pcG5kRVZYYnprRjlJZ1U?oc=5",
      "fonte": "Mezha",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Free AI Hacking Tool Artex Is Suspected in Breach of CIA Intelligence System - Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWxiR2wwUmRWMUNjREJidk1RLXdtT2RkT3Z5YUVJXzU2S2ZHUXZlVHVyRHB5bExKOVhRQ2NMZlE1eW5NS0MxSjFDOExaanZnSUdvR29NdzZHZ2tzZE9ZV3gzN2hOTFIyV3VhV1c0cWtJTmpDZFdYZGQyY0ViU0pMeEp3bmh5ZUFVQkVlbXUzNE5DbWxQVVpHdkF5aW5pcDVCOEo2Zkhybw?oc=5",
+     "fonte": "Startup Fortune",
      "data": "2026-11-25"
     },
     {
@@ -2652,9 +2682,21 @@
      "data": "2026-12-06"
     },
     {
+     "titulo": "China-Linked Hackers Breach FBI Network Using AI Tool Artex, Days After Trump Says 'It's Life' - News18",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDlEUWF0STBXNUJqU2ZRNFlGbWlxcTBIMGhKckdtZEhPMEp2cHk5OERiaTJYcVlxRHFxTHFXZUlySlNISFBtMWZ4ZXRHaGx1TzdabGp5WUNIRWR1NTZzVl80Vm5lU0Z1TjI2dFlhb2kwaXJGY1FWMHJaQ2gyempuNzZMeVVGT2d3WmV5a05jWWNIM2U3cl9GVlM5YzYyUHVlaHE2MG5ZU05IeXlsa1hySTFWVEs5anZmeXVnQUN1ZExwRWctc3ZSdGhFUm5GY1VFbW9JZkUzc9IB3AFBVV95cUxNeGpva08yT09SNklHbzFDNWZLOW5UX0l2VWF3SnNmMjZ0Y1N0ZFdTTUtvODd6UXFZNHoxSmFoa0M4aTlGbDlKTFpYSy1CclZBVGNFbjgxeEZSRVU3NkF5NExJeVoxRzMtMTVaSFNrYlRYZUYtMjQzQkVuX2pvTjRYNHFHSU1mR19DN2VtVV9tbUxyX2ZqMjNBMnF0UnktcmJYU2NMYW1fU3B1UWdmM0RqTjEyQTZKSlBCZ05Qa1B1NVUweDBUdlhRbHVtR2tqLW40alQ3YXBnTFFzSElk?oc=5",
+     "fonte": "News18",
+     "data": "2026-12-06"
+    },
+    {
      "titulo": "China-linked hackers breach networks used by US' FBI and CIA using AI tool - Inshorts",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEU0TzMzZWc4dlR6TWZjZFM5bVpCYnE3Ty1kQzR5cF93RExERlREbXRyUlN4ZUNvRHFWVHNnZXRHWTNfOFgweVFxN3lXZDgwRUVlMXROTWxacF9YUXhIaXd6TVg4T05DY044N0tNVHpWbUZWMEJ1VXItMXhQaXp4MzlCMFdwZEh0OXlDUHVpbEZWRDVLQUtSZ2NXWmFlaE5VOXVKazlaOFdTWFlEY2RTTUVqRUQ3cTNq?oc=5",
      "fonte": "Inshorts",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "China-Linked Hackers Used AI Tool, US Says - JFeed",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pUXA2cWtwZG5jS3RERHNDM19FVVh4NENXeDJnLUJUd2I0UWs0dkJpcXhRc1Ric2hTcXROUnAwMEUxQW5KRHg0Q1cxeFdxQVJDUVNnVEliMkRpYW52TWxnWnVkTHU0U0V6ZFAxWTZhR0s3dDJjNmVKcDhYUFpuRE0?oc=5",
+     "fonte": "JFeed",
      "data": "2026-12-06"
     },
     {
@@ -2914,6 +2956,30 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1hucG5CNjI4ejJrZ085OTNiZDFaY1BpdThHTjVqUmNwVU1xYkFBTmlfX0RBR0VCczAtRERjT2dVdExDWlRvR180LXBNVzliMHVpTWJrMEZJcUNpY2xBM2tQdGw4SU94T0M0UDUtdE1BVlVURkRYVFh0Z0tRQmxGZDBaWUlPN0FyRmNSRjJ2SjlYamxzYkpEb01yekJZWUdqc1hrT3ROQ05CeTBvTmx6YW9XdDR4NDZjeWkxS3JIOW5VSzA?oc=5",
      "fonte": "TI INSIDE Online",
      "data": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "caso": 234,
+   "titulo": "‘China-linked’ hackers used AI agents to target Taiwan’s government websites - National Technology News",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "twn",
+   "pais_nome": "Taiwan",
+   "numerico": "158",
+   "primeira": "2026-12-08",
+   "ultima": "2026-12-08",
+   "fontes": [
+    {
+     "titulo": "‘China-linked’ hackers used AI agents to target Taiwan’s government websites - National Technology News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmU0NV9Wa0JsdHJDSGJubjhGYXlGalhWYzVPZlRoVFc1M01vVmE1ZHl5ZXR5cy1BSnd6UXR3RHFEVUx5YmlKQ08wNF90VHc4THI1ZjllcHpWVnlQTnpxb1ZRUDlERzVtbEVlLTVmbHRyc1V6cmRCczZxTWRMVTFyRzJDekVndjk3c0pfRTNoWHdzd1lIOWFxbDNSdGpRSk1EWGc3OWxZVFMzazZjVEJj?oc=5",
+     "fonte": "National Technology News",
+     "data": "2026-12-08"
     }
    ]
   },
@@ -4220,6 +4286,30 @@
    ]
   },
   {
+   "id": 242,
+   "caso": 232,
+   "titulo": "Hackers breach CIA using AI - NewsBytes",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-25",
+   "ultima": "2026-11-25",
+   "fontes": [
+    {
+     "titulo": "Hackers breach CIA using AI - NewsBytes",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2Z3eVptbU5TeGxKVUc2eTNGMldjS3diQl8yWnpzN2F4X2xQd2ZrLV9tcEpxd3dXSzdFUzR1ekJHSVBBb2lfQ0ZUWnBXQzJEeVFfUGR1b1RSR0RZVS1SbE5pd1NUdk1ndVVQNm10cVc2eGhTMy1vWEF5YzU2SENmSHk1M3pzZnhkb0tKSDlnZWpWdGxqaXItQXVtcS0?oc=5",
+     "fonte": "NewsBytes",
+     "data": "2026-11-25"
+    }
+   ]
+  },
+  {
    "id": 164,
    "caso": 152,
    "titulo": "SGLang RCE Exploit Breaches NEAR AI, Steals Data From 18 Agents and About 100 Users",
@@ -4413,7 +4503,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-03",
-   "ultima": "2026-12-08",
+   "ultima": "2026-12-09",
    "fontes": [
     {
      "titulo": "DoorDash breach: Hackers used AI to steal names, phone numbers and home addresses. Here’s what to do before the scam texts hit. - Komando.com",
@@ -4554,6 +4644,12 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "Hackers Used AI to Steal DoorDash Customer Data—Here’s What to Do ASAP - Reader's Digest",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ZENyd1NpdUJHSWF6Vi1kcGpUanNqWjR6ZkM4YXZGWk94VHkyaUlHUkItdDgtcDVBbFVCVFB6dHhaQ1EybzlOZmpsLVVlakZWYm9HclRuMVhyRS05Z2dYdlhHNUZlc09nemc?oc=5",
+     "fonte": "Reader's Digest",
+     "data": "2026-12-05"
+    },
+    {
      "titulo": "DoorDash Confirms AI-Powered Data Breach Across Four Countries, Leaves Victim Count Unclear - www.techtimes.co.uk",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmlPUHlDOVBMYmRyQzgwaTJRYWJ2ZjZROFIwaWVZTHRXbkEyS3RxT1JLZU1zaVBQM1p5NFR5bGZNajZuWW80YU5yYnNTTk5vb05fZFF3RU9ZNExSWVZ1a2NMc3pVNkJFd2EtdzFpSmZJbGpUSkZMY2R2NWswQ1c3OUF2eGVfU2c?oc=5",
      "fonte": "www.techtimes.co.uk",
@@ -4606,6 +4702,18 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaF9Lc183eW9kWHM0QlVvQU5IaE0wcFNWNHIyMnd4NXlqQzRDOEl6UDFFS3g1M3RTSWo2V01iMEIwbGQ0aUk4dGRjOXItYkJJRUVRdjBmTmlzYUc1ajdPWkJJNU5paDExbTQ2c0FPTE41WDB0aVY2VHJZblFkZFR6OXk2R0hITGJwOGpYazdQZEdTcFFRRkRxQWdtWmhOcW9IS0kyMW55eVRiYWhFYzlHTDJHVW5keDRDeGYwcDBxbjJZU0R6cjd4dzZB0gHPAUFVX3lxTE9aem1Zald0bGxwcVdqMW5UcEhRbjNrVHo0ZmJlWTdscXpjT3FzN0NPUE83S0tMNGJPeG16d0oyUlNGWXRrOURvNkVxamNUN3VfMWJaWVU5aUpwMUtZaEtTaFJJazlEWlRXdWVzTFBZVnRoTkdyMWllR3lkSVUxdXdzN0wxb1B0OUQ1YVJVM1ZTNXBQTC1GSklxOUJONVFJbXl6YXFVbjFOZ2tZRHNWUC0yd25hY2dlREc1SXNsTWxQYkZQeWtKcnBmMzY4QzhjUQ?oc=5",
      "fonte": "Business Standard",
      "data": "2026-12-08"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used AI Tools To Breach User Data - BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjA0eUpnd25vem5obXFnZnlPaUVySUhxenkwY0thU3E0N0FUSnpkMUg4T2c1UTAxeHM0NzBid09pM3hxb3pNTFl1eThjcXBaZWJZY2FqNDlwU0VZU0ItN1I3REZLMEx5c19JeUVJemtubEVUb095VnFPOHRfeHgwMWNoMmtJb1d6eDYwZTU3dk52eXR5S3RIak9PTmQ4dGxN?oc=5",
+     "fonte": "BW Businessworld",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "Hackers Used AI to Breach DoorDash, With Nearly 274 Million Email Addresses Reportedly Exposed - www.techtimes.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZS12T2thWGRiNnNxWHpyejh4U3ZhaGtnRDFQTDFPV3BsZ3d3Z2w3cXhoaWhVb01DMHlvUXFKcGhzYzBfZWxTUlhjdmlCNHZhRUx1dzBrSXBqZGpxUmpKWTdNUnFDVlNMcmVWbmxBeG1VekVWcXhzemJvVERBQ3p6MFhZTVU?oc=5",
+     "fonte": "www.techtimes.co.uk",
+     "data": "2026-12-09"
     }
    ]
   },
@@ -6686,6 +6794,30 @@
    ]
   },
   {
+   "id": 243,
+   "caso": 233,
+   "titulo": "Hacker suspeito de invadir sistema da FAM é preso em Americana - TODODIA",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-25",
+   "ultima": "2026-11-25",
+   "fontes": [
+    {
+     "titulo": "Hacker suspeito de invadir sistema da FAM é preso em Americana - TODODIA",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXE2NllfeHRreUFSMkFtWG04VXNJWjlwXzJneWhWRjZrTFpHRWNVNDM4bF9KaFJudzhlTkdCZ1ptUWRJVmpJRTk2SkxEZFBQemQtc3BZUnBqVTB1ZVZ2Q3BSWWQwUEFtMnVqbHBEdUdaR0Z4Z2pzUXU0Z25BTXVlNGxXUnQ1bXhacHNNUnhJeXAtLUJ5cjMtT2Jn?oc=5",
+     "fonte": "TODODIA",
+     "data": "2026-11-25"
+    }
+   ]
+  },
+  {
    "id": 16,
    "caso": 16,
    "titulo": "Threat Actor Generates 1M Personalized Fraud Emails in 3 Days",
@@ -8337,13 +8469,19 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-11-16",
-   "ultima": "2026-11-16",
+   "ultima": "2026-11-17",
    "fontes": [
     {
      "titulo": "Google says Russian speakers pulled off first-ever fully automated AI cyberattack - POLITICO.eu",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3dXZ19OWEdSOVg1MGpaVTExaktQc3Joc3NLcGdWeUliY0xuS19WREpFMkpjcC10Y3FFc0lpRjVQdUxpNk54YXl6c2ZYQzhLZE1pMXZuLVJ2ZHplRXFYNVVNVTlpX1Q2MUhSQ3ZQRjBIZ0JMYWZ3QmtiZEVaUHNub1VRdUlNbVJoV05XeWNZQVF0aWRlZFVqN3E3YmFtZzVRSDYxVzdrcmZXSi1vNWFr?oc=5",
      "fonte": "POLITICO.eu",
      "data": "2026-11-16"
+    },
+    {
+     "titulo": "Russian AI bots pull off first fully automated cyber attack — and Google caught them - New York Post",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0NhSXdZTHEzZGRKdUZ6NmtDQ2x3SEMydVdRRGJmSVdkd1hkSVI4bTZUM0dTTXptUW9ZQlNaUFJ2bmVUdmp3TFY1MDI1RnpKSFVmUVBJQXdva00tTkpKR1JZek5HWWRkU08xUkI1UlBvb3FzLXFyWGxXZDRRYmh1LVVYMkFXcWFBVW50NC12ZnVCbE91Rk42cTZYT1R3eU5ZZEZmS0FkVFVRLTJDU1Axd1dJQkwweTZmRzdRSWM1bw?oc=5",
+     "fonte": "New York Post",
+     "data": "2026-11-17"
     }
    ]
   },
