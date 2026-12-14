@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-12T00:43:13+00:00",
+ "gerado_em": "2026-12-14T17:40:06+00:00",
  "totais": {
-  "incidentes": 260,
-  "casos": 212,
-  "noticias": 2027,
+  "incidentes": 261,
+  "casos": 213,
+  "noticias": 2067,
   "repercussoes": 91
  },
  "incidentes": [
@@ -699,7 +699,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-04",
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-14",
    "fontes": [
     {
      "titulo": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
@@ -868,6 +868,36 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHMwNHp6NjhPSUlXQjR5MGZPUFA4UW5RcGFwZmxUYXk2cVlUb09ubUFmcFRqX1QyaElDMGVZUG02WlhXcTdKQ0Z0OFVhaTk3WU9WamEwSmNDQmNZeTd4dGhwQ1hUaHl6a1VRX2hFQ1lIZWRyLW4xdHlSemc5X1h0QU5FaUVJSGhTZDNqckJ4MUQxMGloLUZOem9yeWNHNktfS2c?oc=5",
      "fonte": "CNN",
      "data": "2026-12-11"
+    },
+    {
+     "titulo": "Researchers say Chinese-speaking hackers used AI to breach 81 US government servers - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3pSSE1rRWZkWnhZNUUwQjVFSU5tZHFmMENYSHBxS0dYbmdvVGZqazBEOHlyUjJSejFmeUJIQ2R6Y1oxLVRReDVEaUR0Ty14ZnRFQWU3NGFQQXFPNDhnTlZaZlBiVkdTbjNpMGxEbnZIMEJCb0lIUzBBOElMU0hsaWFoMDV4TzhZRF9aczRn?oc=5",
+     "fonte": "Crypto Briefing",
+     "data": "2026-12-12"
+    },
+    {
+     "titulo": "Chinese-speaking hackers breach 81 US government servers using AI tools: Study - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeURuQ2xJNGFYMkVFX2xGU0JkY3VTYmg4VDFndEVraVZqeFJxNGgyeE9OQ1NfeDZfZ3hTclBFX1FDLUxWU1B2R1luczd6ODBQbm4wMmxaYjhwRk54NWtyUnFIV3ExOWVmazFLUjN0N0t4UTY2TEZQeHBPX09uQ2JzMjFuWGRiQW5MeHBEbFEweWJFQnQzV3g3TWdGWlpfclZVZzdGa1lFZFZud1g2WjN4QTRvU181QQ?oc=5",
+     "fonte": "Anadolu Ajansı",
+     "data": "2026-12-13"
+    },
+    {
+     "titulo": "Hackers breach 81 US government servers in under 13 hours using AI - UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJYU21CYkI3Vk5wcUkwbjZGNU94cGNuU1U2Y3hYeWtoZVNBUkJSeEFHYVZFSmp2dEwxNkxKUjc2cjJxZnp2MGNvNWRYMlhVbnREQXZsSFpXV0g4TVBVWWpsSlJkTThqRUtia3hzN1A1RFdId2lGSERQR1R6NENKUzZNdzc0bE1BU1FWQVBxYTFUZw?oc=5",
+     "fonte": "UkrMedia News",
+     "data": "2026-12-13"
+    },
+    {
+     "titulo": "AI-Powered Hackers Reportedly Breach NASA and Nearly 80 US Agencies - أراجيك - Arageek",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVR6WVVOV2NLa0hYZlR6SHNEMGRtS3h6aUwxUFhOU3kwaXBEODNZcm5FODNxOGZzdlFPT3paWUZVMk55RHpCcmVQUzIyQ092SHR4aDhkM0xNUmFBYXpCS0N0VGN6QXlobGpmZHJ2QmxSTHZ6WFRwaGpJd1czSUFWNkkzblhwNTBRVENhWEdEa1lydTFXY1ZCQjV3?oc=5",
+     "fonte": "أراجيك - Arageek",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-Powered Hackers Breach NASA, the Energy Department and the Patent Office in a Wave Hitting Nearly 80 Government Agencies — and the Attackers Accidentally Exposed Their Own Playbook - USA Herald",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEt2Rk9WSDhVSS00RTk5eXpOVGRvVHJZc09pZVZzQmdMaDMtUlpaZ1p3cjJ6aV8xUU12UWVZMjBlLUhPQXNaNG03SlU0ek52WDlzZXBMa0FXdDQyWW5TQUpYNTJCRlNYTjJJczgwXzdXN19ta0ptVXJ0ZVpuUFZPZUJqNFNrNGFpcHpBbzdBaW0yVVFMRFdZSDdQOHZqYjlsLWcw?oc=5",
+     "fonte": "USA Herald",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -2414,6 +2444,30 @@
    ]
   },
   {
+   "id": 261,
+   "caso": 254,
+   "titulo": "Agentes de IA: 11 redes invadidas em 26 segundos - MaisTecnologia",
+   "papel": "agente_em_producao",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-24",
+   "ultima": "2026-11-24",
+   "fontes": [
+    {
+     "titulo": "Agentes de IA: 11 redes invadidas em 26 segundos - MaisTecnologia",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNU11clJoLTdfVUJybTA3UFMyUXI5bjgyaDhObnBLSmp5Z05XWS1lLTdodFI5R0hrdUN0WFNIWWxCMmpfWW5vYmZ4Z2xoQVdZRDltUDlQSXNibEo3UlRQMWJ1RF84eXM3cjNRWDFveThDWXctSVM0aFE2YmVsaXV0MGRyaEVTQQ?oc=5",
+     "fonte": "MaisTecnologia",
+     "data": "2026-11-24"
+    }
+   ]
+  },
+  {
    "id": 132,
    "caso": 120,
    "titulo": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
@@ -3155,7 +3209,7 @@
    "id": 178,
    "caso": 166,
    "titulo": "Attackers hijack Microsoft’s agent-framework package to steal Azure and CI credentials - CSO Online",
-   "papel": "ataque_a_ia",
+   "papel": "ia_como_ferramenta",
    "gravidade": 2.4,
    "divergencia": false,
    "confirmacao": "imprensa",
@@ -3177,6 +3231,12 @@
      "titulo": "Microsoft Agent Framework Releases Poisoned With Credential Stealer - SecurityWeek",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzFSZVh4a1paMEdoRTFiNmdqRC1ud0U4SUVxdF9Ha1V6MGhSRUgtampsd2VBX3o1ZGlLSXdRZHpHSS1UcWNxWGRwalhmeVJQTEFkWlE1RlJXLUw1WTR4TTFVR01wQ0xKTVloSmZHSng3MnBtY3NqWGZQRjJRYWV4UHpoaFRpZ2ZrVUtONDhuTlJkQkVVTFctRl9xYTRDdw?oc=5",
      "fonte": "SecurityWeek",
+     "data": "2026-11-18"
+    },
+    {
+     "titulo": "Microsoft's official Python agent framework hijacked to distribute malware - The Register",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSFdyTEhpOVF1SXk4LXkxSXg5bnJ3b1RpbUV5dHpfUEdKZUw4WXpJRzZYTEg3VzEtSEVWN2FNSWV0OERSWUlRd045NkMyd3Q0QVRoaFJ2VzFhelJCNTk0YzJFaWRrcldQZ1ExaHdqM0d2RmZvSXZwTWZadHVPQ2xFa2l0VFRmVWEwY3dhUVM4LXJWcGc2NWkxNS1ndWJHZVZrUzhHaDk2d1VvTjJ3VThlSnpCY1RrTVNzdkduTjh1SWZGN1FFY1N6TQ?oc=5",
+     "fonte": "The Register",
      "data": "2026-11-18"
     }
    ]
@@ -4268,6 +4328,252 @@
    ]
   },
   {
+   "id": 211,
+   "caso": 199,
+   "titulo": "DoorDash says hackers ‘used AI tools’ in a breach that exposed delivery addresses tied to more than 273 million accounts - Yahoo Tech",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-03",
+   "ultima": "2026-12-09",
+   "fontes": [
+    {
+     "titulo": "DoorDash breach: Hackers used AI to steal names, phone numbers and home addresses. Here’s what to do before the scam texts hit. - Komando.com",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3dXbkhSc0hpR09xT2pwMlczVDZCbXVPVkZLY3NJVEJ4V1NLaFFibm1zaVY0dXp0Wjg5cjFCWE5YYlF1UjJmYkNYNHBLRDIwOTdDeDNZMV9rVEw2QThQZXpRRnJoZi10NHJmN1FXNVFxY0dDWVg1MlJKMFJ0SWxPM01RQm9SbGxlRXotYlZVR29RcVJGcnNoTUZnNlYwdkl6MVY4SjBHSXdfNENtT0pia09NN0hWWWRVdlgzREJ3UUM3YWFUUjZBd2tTSUVWc296LVNDd2hrejdyemhhLWJ0d3RiR1FYNDVqX3RqOHpjcjFqbG8?oc=5",
+     "fonte": "Komando.com",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash Discloses User Data Breach Involving Automated AI Tools - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDJyOGZxVXoyX2M2ZldlVnhreVc5TlZfdFpJNkJfTUgyOXc1UmN6cmpramZRdkV4ckRUQUVpVC1VcFhmTWViTzRpVS1CY256UWZCRzhGYnAyNWcxRU5XYkVvRDQxNnZZSUlGbkFZZ0RrVHQtTVI5SksyVkJBeU93azNGZTd1dHJ4Uks0anpKNA?oc=5",
+     "fonte": "Unite.AI",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
+     "fonte": "Crypto Briefing",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to steal customer data - BNO News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXZ5dHVsbERENXBpdkZqMU9KeHdOb1F1UFh2YW1rV2x5Zm9uWllEQ1E0LU5hZHJaUXF6cTBzek5POU9DQWk5N0NvWFFKQlBaUnNOOVVjMWV5NGFrZC12bUtubXlmU0pna0NpeEtwQXI0VnQ3Qm9aMEdVamtoc1JBd1VsWklBbm9zODZ5Y2Y5dnVEQQ?oc=5",
+     "fonte": "BNO News",
+     "data": "2026-12-03"
+    },
+    {
+     "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says AI-powered cyberattack accessed some user information - 9News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2tEZURuVWNOeEx0VWdUUzhYMWdVVHVyT3Z4aGlIUE9CNlBMU2EzWEFTRms5ZENVbXF5VEs5Y0I5SU5KSEVNZFZUT0ZxTllmazBzTUFZcU1GZlVBMUdPX2FUYTJqWlhudzhScFFZT3V2ZmFIQkFpTXlWaWtuby0weTlEU3IyemRqbXRBNEpYU21iVHdLdVJmNlp1TEZaa2VlV1ZPdFh2ZFF2N2ZULXhhV1VEa2NlNGQybE5TVw?oc=5",
+     "fonte": "9News",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to break into its systems - Android Authority",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGo5SU9lNG1uR3ZEck9HZVJJYzFpUHJuQkgwaEZpY0ZibmFSZ1NIVEZDYVhOUHVSZU9idmgwRHg3b0k3ZE9ZNlFialg3NS10UUlPWE5aWDdmU3lUci1yWU1kLXk2bFBWWlFPdEFIaWpHcVJxT2dqR2tFcW8zNi1NT3J3WWdDUQ?oc=5",
+     "fonte": "Android Authority",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash stung by rogue AI data breach - Toowoomba Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONjBRVmVCYVhLMDg0alhrNGRxbFBaVGsxTFJQVXNhNF9zemkybUZ4OGhsc0dUN3k0T01fVm1PTi1wSHQ5azF3bHFUc0doemxwTFRjOVJZZzNzQWp5UlpFMEk2R1NDd3VjTWo2SWdDMTdNZFAzeF8xRnZEM2EwdVBmZUxEMm5nUjNfenpzVzNVMHBHT2RLWVBXZ0I2WDlaeDZKelVhU2dpMHNYUmNlX3Q4YnotYS1RdGkzQWhFYzA5UFBrLTk5cjJRU2dsZ0thMGxmQVEyYnBKMjBkc3lHUUpjMEF5dmpMNWMwWk5tdWpLM0JPV2tNX2tMaXJGSUZMZWFCNGg3SDhOSndROG0wU2c?oc=5",
+     "fonte": "Toowoomba Chronicle",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash stung by AI data breach - News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ285RThFSjNGMk1EY0hUbHlucWFYRWRFZVVDM21pcjU4UlVzVzdmQThhS3lDWll3dzdyNmhTTjgwLWpmLVkzeHhTUDFiY0pHaVdhaDhVYlRuN1hYVl9OLTQtWTdKVXVtdWhxRl9SaXhWLUQwbWVRdWtkQk9RazVuTllYcGpTV2FvVGJpQWY0UmxsMXdOSEhFeWpGb0VGM2Y3YjJZeDJxSlNHcE9wc0trTmRvWThvZ0ZNTkRCWkZhaExxa0pDTVRYUkRBN3lPMnRIcXBoNXpMa2pOYmk5U3lWcDVvdGMwYzFWOGdrRVIwR0tBMExjb1VKeUR6cDZwY192c1VrN1ZISHFQZjZnQ2fSAZMCQVVfeXFMT0FxTkVCS1lhYmFlX0dVQ3dLcUd1ZlQ5RlNkdlJoUHUzZ2RrcVY2ZzBVQVA3RVFiYzVnWXRVcXVIWGxtVDlWQ0FBZFVOVG52cTROYjNFcjVpc2RSbjFhT3VSMFFJbmxfZVNZTzdCRTlKaGpqSHhpMS1HUWpjSGpma0VnR3F1M3N3MEFkSHM3NjRwZmJhNnE3WWNzMUxEM0hVWWp5Tm1IVW94aVVCbHo4UFZoVmZxQUdEcllCTjRYcEdkM1RZQXhnRVhhWkFQbDhPMUtRdDY5TndMU05RemJMUWFlUWpFWXotS2RmT3ZPVGQtM1AyTnMwSWFfUWJUUFRrTUNSNzhJWnJqTURHc19OZnhkWGc?oc=5",
+     "fonte": "News.com.au",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Cyberattack: Hackers Used AI to Steal Contact Data - The Cyber Express",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYndZckNHNVcyQjNoNGNmdHpWOTN1ZGN6S0tONUdoZzFtd0E5SkxQcmE4ZEZQbjNUTnNINmZ0bHM1Mm02OUZZLVl6RGV3YnliOW5SVHQ5VmxqRGtfcWfSAV5BVV95cUxOZ2J3WXJDRzVXMkIzaDRjZnR6VjkzdWRjektLTjVHaGcxbXdBOUpMUHJhOGRGUG4zVE5zSDZmdGxzNTJtNjlGWS1ZekRld2J5YjluUlR0OVZsakRrX3Fn?oc=5",
+     "fonte": "The Cyber Express",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home... - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz0gGIAkFVX3lxTFBoU0dWek9LRTF3RXB4dzJCcDlHSmdXbzdraXFnSjFFT3M0cU9ROGpwSUVpdmpDWjZQclRxRjBYaV9rTDFGV3ZOeVBwVkpZWWxWblp3SlFQSzk1ZWR0NF9jekItSDc1azdqQTlRaUtCbk95WEpXeExWZE9LN2xkUkRBTEttRXpxRTZfVzh3Sl9heFFDRXUyb2lWNlFmc1VTeXZNZ1hNVEhjYWNXZVlZdmtmLWNpTlR0T1lMekhPaWxIQlpfOXlwTUpDU2VRVTZ4UUI2Qzl5NHhDSjVHNGpMMUlINzVXQ3Vwemx3UDBSa3llcllIam9faXpZM29PLVhPNWdiS1JEd1AyWQ?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home addresses - Moneycontrol.com",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz?oc=5",
+     "fonte": "Moneycontrol.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says apparent hackers used AI tools to access customer data - Western Mass News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkxVa0FIRTdXTlNucXhlSnhLc3pqb3duT1ZiWUF0Y0xxM2FNWTNOV3JkSVVIbDI2aUF3dzZaMjBfZWt5SkVKZ1NDTDBoenppNW9zVHprTUxBYi0tcGFOcXF3VUVBN3duM2RTQkhuekNqOTJYbkRhWWlmbjlXblpLblZkS0F1R3hOYUlXOW5aaHJXcnUwdmNBLTg1RnVSLWtmQWZ6VDhtd1NhcFJNRWc?oc=5",
+     "fonte": "Western Mass News",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses - Livemint",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVlcwS2NISU5CMWc1SlhWOGM4VjFiZDIzY0YzMUtsOTAtelluSGVXTUtMaFpOekZ5a3E4cy1zdDBIZmx4LVZJRFQyMzQ5SF9WYW8yOGdVb1drVTV4STBCa1laYWk5MkRyNkhwQTlSV0tjNW5Pdl9lYnIwOF82WkdRM0M5eW03SkQxV0dsbldidUJvb2hfM2ZnWkxZM1lyXzE1Um9DY0FnQ1VLcG9ZRGtzbWtXZUtVeEpnNW5PSXBOanNPeXEzNVBHWnUyb0cxX21lYURZWUFJdHcyRUNhN19ZY1NtcWdlWFRzczE1M0hpU1VKQ3V0WFZhZEZGQ3TSAYICQVVfeXFMUHNCcHdxY1ZYanBhU1BXNzZZVjdHLXFhSDYycjFDQXBMVkE4MWNKZDczN3hNTHU3LUNPenAyQkV0LWRiMExIMlNxbFVRNlVsSUwxaG5qSFRsN3Z5TzJ6SE5yTUNsWE5UY1c0NUs2X0ZhMk44M1FXZzh6WkJ4S0p1VGRhQTRZOUNxNWNVREdWbFV0VXpxREdDdnlGNDlTYmdBOHBZc0VaU3FLelMySEJJTE5yaTNGM0JkZFR0a3Y3ZGJZTFFjT2psY1FybGptdzg1bzk2dF80dTZBQTAtamFaOWFGa3R1aVh5WXJqU1pleldvWGJ5ZEFFVWQzSlNBTmZLbm9n?oc=5",
+     "fonte": "Livemint",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Confirms Data Breach After Attackers Used AI Tools to Access Customer Information - thedigitalbriefnews.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lQmttblVqc20zWldNWVlMbHhIcmJ0OVZ0X1NCZldVMVBoR3B2OHlhYV9veU9rUEJuN2ZteXRvb3FJUnZydmplTWdsWkM3MG5DY3B4VUZRMjlBTXFySXJsZnFXeXRBeC1VTDlLYUNFSQ?oc=5",
+     "fonte": "thedigitalbriefnews.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to access customers’ delivery addresses - Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXdQeXJScTJKQmJMMTZreTJuMXhHdjBxYjRsejh4YzlrRDhaTUVJQXNBTXNfRFladDcxeGl6bER1T1ZwRFdfb2ppaHNNSmR2eFhCVExMNUJBZmQ2QWYzN0I4QmNUZHpJbjByLTRWd1l3RjkxZktRN2R1Ujc4T2RrNzRJNkVhcXM4cjRmaQ?oc=5",
+     "fonte": "Business Insider",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI tools to access customer data in security breach - KFOX",
+     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVFFWNEwyQlo4UTRCa0Ywc1g1d3JhQmxJUHo3QWpxMVEwVFRFemRzV3VUQ2MtdG9PRERnUHl6VGhaV1JORk1JQ0dMRkdnbHBZYzZfTU5xR3V5MEZKSkFLQ0J6LW54RjZnVVVNcFlUbGVCQy0xdXpNZDlFc2g2MTNrTE9ibWhneFBtaDZzdENJRkNrNDVma3JjancyLWhkSmtCaXZZSWc0bkppZ1VuNzVtU09RR01hTzhQVHVUQjhlTS1TQUV4MEVWdzZ2NzU0LWl4eVh6VlVXVmF6SkViMk03OU9GWEVfeW85QTBRbkc4OW9PQ08zMm1oOVlXdWI2eXNxbnM3OUtjTGZyd1JRN2dsRjUyRFlqaVBrNGFVc1lrU3g1RUJ4Wk8yb2ZoZjE5SWsxMldfRzdGamF1d0ZLbC1wMlFia2prenZuQWdaemFJc0l3c0xDcXl2QXRVYVFsWkI2UV94dVJnQ3kzTE81R0pSQjZjMEtPTVk1aWV3a29R?oc=5",
+     "fonte": "KFOX",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash said hackers used AI tools to steal user contact data - Quartz",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82OUFEcnpwaVZTb0dzc3huTlliWHdNdGhleU5wc2IxOG5ra18zNTNaWEd0bEpvMXFVLTZYSmtsM1JDeEcyNEZfZVpPTFJLZkhtNFk2cDNFOEdCREE5Q095UzBtY3ZrY0F0bThwTE9mQ2l1UTJE?oc=5",
+     "fonte": "Quartz",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "AI-wielding crooks help themselves to DoorDash user data",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+     "fonte": "The Register (segurança)",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used AI to Steal Customers' Personal Information - Complex",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWI4MnhwWTB5ZTdsbkZIQXVwUDhSaUJwN1E1UElEbG5lTGF1cGlGVTR2a1F5RkYyREw5OE9WYmh6X3NRZ1ktaGtpQTNrNHVmbU1aNVFNbURmV0FXOHlzMF80RXc5MUpnQkg3a2UzdjMzNzdwQUNEVmFmZVhXeDlRWThn?oc=5",
+     "fonte": "Complex",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Data Breach 2026: Hackers Used AI to Access Customer Information, Are You Affected? - Aktualita.co",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamRHdXUzWGFyTC1pZDh2TDJPc2lKMGpvRFZqak9Db2szeGxvdkdCLXVDRThvMFNPc3Q5akNJbERpbDNrRWZfWVlDTHBfbl9SLUtmM2U0cWNJMjFxYlFjbWxUWHpkYklGNXVIVTNlXzBfYVczbEI5NGZtUVd2WV9vOEl1di04Ri0wODJHZ1N3dw?oc=5",
+     "fonte": "Aktualita.co",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame - CNET",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWVk0aWFFYngyQnVDRllhcWhrTHlfTlN5RlF0Y09feGs4RmprMU1oU3ZLOWJ4bzJYN25SOTZaNnI5TF9SaTN5c0xXUzNyanA4dTFQRGpQWTlBcmhvLWdzS1lUWklaZW9EbmlpOG8xcFR3YWU1OHdPWHFoYTE?oc=5",
+     "fonte": "CNET",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole - Inc.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1FPOXdMSUFWQjR4RzVSV3hKU0JwTEZDdC0zNjNJQmt1a1JwTWtHaUdoOXBIYXlieWt5cGUwaGNlNVltbUd2WTJ4Y01LWHotVkk4SUo4MTlpc0dPeFpRWFgxWjREU0s2OG5TZ3plcGJTU0QxV1Ywclk1MXd3ZDBSbTJyTlhMaFpIYTFrOEZDNEtFa3p3OEFyYjZKNnAxTGxvVWJtNk9rbXoyUTlpWUthM3FHVlE3RG1wamtvanBNZy1YRmtNTTRNVHExbTd4QQ?oc=5",
+     "fonte": "Inc.com",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "Hackers Used AI to Steal DoorDash Customer Data—Here’s What to Do ASAP - Reader's Digest",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ZENyd1NpdUJHSWF6Vi1kcGpUanNqWjR6ZkM4YXZGWk94VHkyaUlHUkItdDgtcDVBbFVCVFB6dHhaQ1EybzlOZmpsLVVlakZWYm9HclRuMVhyRS05Z2dYdlhHNUZlc09nemc?oc=5",
+     "fonte": "Reader's Digest",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "DoorDash Confirms AI-Powered Data Breach Across Four Countries, Leaves Victim Count Unclear - www.techtimes.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmlPUHlDOVBMYmRyQzgwaTJRYWJ2ZjZROFIwaWVZTHRXbkEyS3RxT1JLZU1zaVBQM1p5NFR5bGZNajZuWW80YU5yYnNTTk5vb05fZFF3RU9ZNExSWVZ1a2NMc3pVNkJFd2EtdzFpSmZJbGpUSkZMY2R2NWswQ1c3OUF2eGVfU2c?oc=5",
+     "fonte": "www.techtimes.co.uk",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Doordash confirms hackers used AI tools to breach customer data across four countries - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWERUeHhreVIzUklsLWJ2dzNLWmdkN3FWZnVwakdNM2JmRDVBY2d6My1aWnNoOVFfb2VXX241Y0pQR3Z1dTNQVnoxUE96Xy1WWWlmR085NEhLX1M3bVlIa0JScFZ6c0pWRVNUaVhzaTc0QWhwU0xiTzFSWnctTVByU185eWF3UjRiZjEyVDFFVDFWWHQ0ZlZuUGpEa1htT0otNW1sZlhpVEp4LWlfQXhj?oc=5",
+     "fonte": "The Decoder",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach - Charisma Magazine Online",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2RKbThqSTREc19LZWpmMmVIelZZdmRQOU85Q3dEd3RtSVpOMTQ5VE9YcDRXSjR2ODhTMnk1bVJxc01VajhkTzl4MEdVUHVSTlpYZF9WVkxCby1VVUhVYWNGNlFWSVVmeVM4aFpqNGQ5LUdiTm9OMmJJbzN0Q1FOZWtMYVk5Q2VFM0ZCVThnNFJlNXBxaGhHaEp2VndSeWJQQWVDVUhn?oc=5",
+     "fonte": "Charisma Magazine Online",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "DoorDash data breach exposes personal info in AI attack - Fox News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
+     "fonte": "Fox News",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "DoorDash Data Breach: AI Tools Used to Access User Data - Techloy",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
+     "fonte": "Techloy",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing - iTWire",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQmZqNUZ3Vm4yeXR6dnNKSmJUbnNjd18zd0xQcXRkTDBkOEplVW9IYms1ZmNhTTRQbTF4YU5ZYnpta2E5b09wWjZJX3FWSzNyQU5xZDg0Q2wxazMyQzY2QnJtaGIzdXRwdlRwWmJPalk2Z1FYVERGQUNma3J0b1gzeTM1OWtIMC1mbkN1UXpSV04tTWgtNzlCdmpYV2JVOTVlUkZSTG9WZTh2Z05jcWpPQkJrV1lTcVR3cUltUVlUeVg2UndBTHRIZkVYXzdyTU95UkV5dUxpc0J3NlEzNklyNklxTE4?oc=5",
+     "fonte": "iTWire",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "Hackers used AI to steal DoorDash names and home addresses, and a tracker counts 273 million accounts - astig.ph",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yX04wTVZhVjI2MXJXeVRTTV8zaVdXYkpTVlM5NXhnT0FwVDRWWlJCQWxIdEYtaGd2MEZiRU56QVdmTXd5RTZRUW44S2pRbWJ2OGNKVzRJcG5WdmM5NzhxUDhNVExSMTJmc3NvQ0ZIN1c?oc=5",
+     "fonte": "astig.ph",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash suffers massive data breach in AI-powered cyberattack: 273 million users exposed - Tom's Guide",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndBR1J4ZUpYX01nZm1WVFFIT2lvZFZncjVramR2a1NDZDN5dXctT1NheW9ydEFnbnEtLW1jUVhVX0VZM2xGeWk0ZmU0SWVXWkhPVHFxNjNZNktVcm1qcWxIbzBMMlB5ZmY3T1hQMGFkTU9CTjlHVnZOV2VfbEZVdU9nOHhrclFPOXhsMlZjWkZGdXpIU2F0TjhCMW94eVJ6Q0xPUEVSWWdnTTY4ZGthWEhhb3N2aTJCa3BUTFIzUUtQUGREVFdyQm5yTmJZZ05OZEpLLVFobw?oc=5",
+     "fonte": "Tom's Guide",
+     "data": "2026-12-07"
+    },
+    {
+     "titulo": "DoorDash says hackers ‘used AI tools’ in a breach that exposed delivery addresses tied to more than 273 million accounts - Yahoo Tech",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNlE3SDdKYU5qcThzNktpR3AzS3lpcDlNMzJZSE1NdENVWTBLZWV6dkJiQ3FPZ3Y4NmlSYjdTSVVCdXdSVy1uMXhobndFYmo4Vk9PTWQ4ZXhKaDA1ZVdUSTFCbXFDOUpZVm1JSjdSRXluRUlNaUlZTGE4Ums2VHZ0Vi03eW0tXzRMcjZ6X1g2Q09kYjR5?oc=5",
+     "fonte": "Yahoo Tech",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "DoorDash data breach: Hackers used AI tools to access user names, addresses - Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaF9Lc183eW9kWHM0QlVvQU5IaE0wcFNWNHIyMnd4NXlqQzRDOEl6UDFFS3g1M3RTSWo2V01iMEIwbGQ0aUk4dGRjOXItYkJJRUVRdjBmTmlzYUc1ajdPWkJJNU5paDExbTQ2c0FPTE41WDB0aVY2VHJZblFkZFR6OXk2R0hITGJwOGpYazdQZEdTcFFRRkRxQWdtWmhOcW9IS0kyMW55eVRiYWhFYzlHTDJHVW5keDRDeGYwcDBxbjJZU0R6cjd4dzZB0gHPAUFVX3lxTE9aem1Zald0bGxwcVdqMW5UcEhRbjNrVHo0ZmJlWTdscXpjT3FzN0NPUE83S0tMNGJPeG16d0oyUlNGWXRrOURvNkVxamNUN3VfMWJaWVU5aUpwMUtZaEtTaFJJazlEWlRXdWVzTFBZVnRoTkdyMWllR3lkSVUxdXdzN0wxb1B0OUQ1YVJVM1ZTNXBQTC1GSklxOUJONVFJbXl6YXFVbjFOZ2tZRHNWUC0yd25hY2dlREc1SXNsTWxQYkZQeWtKcnBmMzY4QzhjUQ?oc=5",
+     "fonte": "Business Standard",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "Doordash Says Hackers 'Used AI Tools' as Breach Data Is Linked to 273.9 Million Unique Email Addresses - International Business Times UK",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQW0wQ3RMLW9KSEo5SG5ONENCZFZHLVBiNHNUMzNQd0cxaVMzSUsxMENlODdvUDJJd09qMVYxMTdxeUVhQ3hLVU9kdWVFVXdkd21jMm9zY0puT2lrd3ZoRGhhbWdsLVluUElMNF9wX2xBOWdDOFRnS2hLcVhsVjg?oc=5",
+     "fonte": "International Business Times UK",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "DoorDash Says Hackers Used AI Tools To Breach User Data - BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjA0eUpnd25vem5obXFnZnlPaUVySUhxenkwY0thU3E0N0FUSnpkMUg4T2c1UTAxeHM0NzBid09pM3hxb3pNTFl1eThjcXBaZWJZY2FqNDlwU0VZU0ItN1I3REZLMEx5c19JeUVJemtubEVUb095VnFPOHRfeHgwMWNoMmtJb1d6eDYwZTU3dk52eXR5S3RIak9PTmQ4dGxN?oc=5",
+     "fonte": "BW Businessworld",
+     "data": "2026-12-08"
+    },
+    {
+     "titulo": "Hackers Used AI to Breach DoorDash, With Nearly 274 Million Email Addresses Reportedly Exposed - www.techtimes.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZS12T2thWGRiNnNxWHpyejh4U3ZhaGtnRDFQTDFPV3BsZ3d3Z2w3cXhoaWhVb01DMHlvUXFKcGhzYzBfZWxTUlhjdmlCNHZhRUx1dzBrSXBqZGpxUmpKWTdNUnFDVlNMcmVWbmxBeG1VekVWcXhzemJvVERBQ3p6MFhZTVU?oc=5",
+     "fonte": "www.techtimes.co.uk",
+     "data": "2026-12-09"
+    }
+   ]
+  },
+  {
    "id": 111,
    "caso": 96,
    "titulo": "Security breach at AI aggregator exposes over 18 million files, including some very embarrassing chat records - TechRadar",
@@ -4713,7 +5019,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-10",
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-14",
    "fontes": [
     {
      "titulo": "Group-IB recovers logs of an AI agent that spent 54 hours inside a financial company, reaching 15.6 million records - Group-IB",
@@ -4726,6 +5032,24 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWtjOEVfNnNZc0FKcy1JTGE3OGQ5bEVWZHdCbFBjUjg2NjRLYlU5NVZkdG5EdTd1aGtjYUlNdFhtZFhFc0xYMVlPTmxGVVhNWkNub0NVcTlTckVBVnBnQnBtTGc1X1NfeEZuRmRDYVBodDByMV8wYVlRZTZ6VzV0UHlURU5QSlFBeGQ5UGpXNXM?oc=5",
      "fonte": "FinanceX Magazine",
      "data": "2026-12-10"
+    },
+    {
+     "titulo": "AI agent spent 54 hours inside lender, reached 15.6m records - Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOekhSa1MtRXBGWi1GRjZQcUlwUlFrS3ZGalNGQXFmeG43ZHZtTkhzZV9WbXlsRUNWd0RVM0dpUWVlX1IzaUxValBxT0pOZ21QUVBiSVN3NHpsdWxkQUR2Mkt3NWFwTVljZnlOWGx2dWtuTEVuRU9YSlFoRFV2d0V4YnBhNnBHSm9yZHc?oc=5",
+     "fonte": "Ticker News",
+     "data": "2026-12-13"
+    },
+    {
+     "titulo": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCUkg3VUFoQWIzLWhtajhURTZJUkdWV2lCQ0VUQkhDWTVwYloybjBWV3YzOEFTLVBreWd4WF9CdndabThtNjJTd0QxRkEwaHdYOGh4RzFwdlV6TUd5Q3NlYXpWaU1BVmdFRnFrR1hURdIBdEFVX3lxTE9MWE9NQW1hNzFLU3M0dVlyR2tzQUdoWFhRU05BT0IxWG5ZQldnM2VQLXc4UUxLNmZKUFN0eGEzNmVwMEZUS0hDcy11dm9DQWw0Y0g0X1ZtZ1daSGpDSlhnUnZFaUtTOTlOa2lQbXpidXlac0pf?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-13"
+    },
+    {
+     "titulo": "Agente de IA hackeia uma financeira por 54 horas, Group-IB revela os logs - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXRWOHpaUm4yZVNoclFTWlplbW5PNmVvU1BzR2Fzd0R1TlV0cDB1eEp6X1FESFlDVlNBcVZGZ3ZJZzZKNC0tcU4xMXpKMVNmbVBLakVLS0lXMDdyVzdCc1MtNjZkeGFtMjRWWGNpVExzMjJtNEJnQkRBUDRfemdZSWhGRnpUZUZEUlFHYVlmMVh0bGl1?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -4780,240 +5104,6 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFJTdTA0d2ZNaTRqTkZjYmEwNko4WTZkczVDWm9DSkpLQ3BjSDMtM2ViT3dQS3d2OW4tYUpwc21fLVE2ZXFoRmh2bGRiQlkzUWE1T1RkckNLYkhxZGRrZVhPbTVob2dCeThRQUZkRjJqYVdRdjRrcEFkd3ZLZGN6VndTSFhGQQ?oc=5",
      "fonte": "Pasquale Pillitteri",
      "data": "2026-12-04"
-    }
-   ]
-  },
-  {
-   "id": 211,
-   "caso": 199,
-   "titulo": "DoorDash says hackers used AI tools to access customer data in security breach - KFOX",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.0,
-   "divergencia": false,
-   "confirmacao": "oficial",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-03",
-   "ultima": "2026-12-09",
-   "fontes": [
-    {
-     "titulo": "DoorDash breach: Hackers used AI to steal names, phone numbers and home addresses. Here’s what to do before the scam texts hit. - Komando.com",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3dXbkhSc0hpR09xT2pwMlczVDZCbXVPVkZLY3NJVEJ4V1NLaFFibm1zaVY0dXp0Wjg5cjFCWE5YYlF1UjJmYkNYNHBLRDIwOTdDeDNZMV9rVEw2QThQZXpRRnJoZi10NHJmN1FXNVFxY0dDWVg1MlJKMFJ0SWxPM01RQm9SbGxlRXotYlZVR29RcVJGcnNoTUZnNlYwdkl6MVY4SjBHSXdfNENtT0pia09NN0hWWWRVdlgzREJ3UUM3YWFUUjZBd2tTSUVWc296LVNDd2hrejdyemhhLWJ0d3RiR1FYNDVqX3RqOHpjcjFqbG8?oc=5",
-     "fonte": "Komando.com",
-     "data": "2026-12-03"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI tools to steal customer, Dasher and merchant data - Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2Zl9Xb3U1eUZ3dVJFaVRpNF8xOHdqek1XS0R1elk3ZllTSWV3Z2QtTmhJQTkwUU1ycmdtaWRzUHJtelpieDRYSXQ1enpmWV9MbkV0ZGFiVWFwT2RCbjRxbTdjeFE4YVRyY2RwaA?oc=5",
-     "fonte": "Crypto Briefing",
-     "data": "2026-12-03"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI to steal customer data - BNO News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXZ5dHVsbERENXBpdkZqMU9KeHdOb1F1UFh2YW1rV2x5Zm9uWllEQ1E0LU5hZHJaUXF6cTBzek5POU9DQWk5N0NvWFFKQlBaUnNOOVVjMWV5NGFrZC12bUtubXlmU0pna0NpeEtwQXI0VnQ3Qm9aMEdVamtoc1JBd1VsWklBbm9zODZ5Y2Y5dnVEQQ?oc=5",
-     "fonte": "BNO News",
-     "data": "2026-12-03"
-    },
-    {
-     "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
-     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
-     "fonte": "BleepingComputer",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says AI-powered cyberattack accessed some user information - 9News",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2tEZURuVWNOeEx0VWdUUzhYMWdVVHVyT3Z4aGlIUE9CNlBMU2EzWEFTRms5ZENVbXF5VEs5Y0I5SU5KSEVNZFZUT0ZxTllmazBzTUFZcU1GZlVBMUdPX2FUYTJqWlhudzhScFFZT3V2ZmFIQkFpTXlWaWtuby0weTlEU3IyemRqbXRBNEpYU21iVHdLdVJmNlp1TEZaa2VlV1ZPdFh2ZFF2N2ZULXhhV1VEa2NlNGQybE5TVw?oc=5",
-     "fonte": "9News",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI to break into its systems - Android Authority",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGo5SU9lNG1uR3ZEck9HZVJJYzFpUHJuQkgwaEZpY0ZibmFSZ1NIVEZDYVhOUHVSZU9idmgwRHg3b0k3ZE9ZNlFialg3NS10UUlPWE5aWDdmU3lUci1yWU1kLXk2bFBWWlFPdEFIaWpHcVJxT2dqR2tFcW8zNi1NT3J3WWdDUQ?oc=5",
-     "fonte": "Android Authority",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash stung by rogue AI data breach - Toowoomba Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONjBRVmVCYVhLMDg0alhrNGRxbFBaVGsxTFJQVXNhNF9zemkybUZ4OGhsc0dUN3k0T01fVm1PTi1wSHQ5azF3bHFUc0doemxwTFRjOVJZZzNzQWp5UlpFMEk2R1NDd3VjTWo2SWdDMTdNZFAzeF8xRnZEM2EwdVBmZUxEMm5nUjNfenpzVzNVMHBHT2RLWVBXZ0I2WDlaeDZKelVhU2dpMHNYUmNlX3Q4YnotYS1RdGkzQWhFYzA5UFBrLTk5cjJRU2dsZ0thMGxmQVEyYnBKMjBkc3lHUUpjMEF5dmpMNWMwWk5tdWpLM0JPV2tNX2tMaXJGSUZMZWFCNGg3SDhOSndROG0wU2c?oc=5",
-     "fonte": "Toowoomba Chronicle",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash stung by AI data breach - News.com.au",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ285RThFSjNGMk1EY0hUbHlucWFYRWRFZVVDM21pcjU4UlVzVzdmQThhS3lDWll3dzdyNmhTTjgwLWpmLVkzeHhTUDFiY0pHaVdhaDhVYlRuN1hYVl9OLTQtWTdKVXVtdWhxRl9SaXhWLUQwbWVRdWtkQk9RazVuTllYcGpTV2FvVGJpQWY0UmxsMXdOSEhFeWpGb0VGM2Y3YjJZeDJxSlNHcE9wc0trTmRvWThvZ0ZNTkRCWkZhaExxa0pDTVRYUkRBN3lPMnRIcXBoNXpMa2pOYmk5U3lWcDVvdGMwYzFWOGdrRVIwR0tBMExjb1VKeUR6cDZwY192c1VrN1ZISHFQZjZnQ2fSAZMCQVVfeXFMT0FxTkVCS1lhYmFlX0dVQ3dLcUd1ZlQ5RlNkdlJoUHUzZ2RrcVY2ZzBVQVA3RVFiYzVnWXRVcXVIWGxtVDlWQ0FBZFVOVG52cTROYjNFcjVpc2RSbjFhT3VSMFFJbmxfZVNZTzdCRTlKaGpqSHhpMS1HUWpjSGpma0VnR3F1M3N3MEFkSHM3NjRwZmJhNnE3WWNzMUxEM0hVWWp5Tm1IVW94aVVCbHo4UFZoVmZxQUdEcllCTjRYcEdkM1RZQXhnRVhhWkFQbDhPMUtRdDY5TndMU05RemJMUWFlUWpFWXotS2RmT3ZPVGQtM1AyTnMwSWFfUWJUUFRrTUNSNzhJWnJqTURHc19OZnhkWGc?oc=5",
-     "fonte": "News.com.au",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
-     "fonte": "The Times of India",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Cyberattack: Hackers Used AI to Steal Contact Data - The Cyber Express",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYndZckNHNVcyQjNoNGNmdHpWOTN1ZGN6S0tONUdoZzFtd0E5SkxQcmE4ZEZQbjNUTnNINmZ0bHM1Mm02OUZZLVl6RGV3YnliOW5SVHQ5VmxqRGtfcWfSAV5BVV95cUxOZ2J3WXJDRzVXMkIzaDRjZnR6VjkzdWRjektLTjVHaGcxbXdBOUpMUHJhOGRGUG4zVE5zSDZmdGxzNTJtNjlGWS1ZekRld2J5YjluUlR0OVZsakRrX3Fn?oc=5",
-     "fonte": "The Cyber Express",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home... - Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz0gGIAkFVX3lxTFBoU0dWek9LRTF3RXB4dzJCcDlHSmdXbzdraXFnSjFFT3M0cU9ROGpwSUVpdmpDWjZQclRxRjBYaV9rTDFGV3ZOeVBwVkpZWWxWblp3SlFQSzk1ZWR0NF9jekItSDc1azdqQTlRaUtCbk95WEpXeExWZE9LN2xkUkRBTEttRXpxRTZfVzh3Sl9heFFDRXUyb2lWNlFmc1VTeXZNZ1hNVEhjYWNXZVlZdmtmLWNpTlR0T1lMekhPaWxIQlpfOXlwTUpDU2VRVTZ4UUI2Qzl5NHhDSjVHNGpMMUlINzVXQ3Vwemx3UDBSa3llcllIam9faXpZM29PLVhPNWdiS1JEd1AyWQ?oc=5",
-     "fonte": "Moneycontrol.com",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash data breach: Hackers reportedly used AI tools to access customer names, phone numbers and home addresses - Moneycontrol.com",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTGZLc3hnS0wzTE84RE9oUC0xWXg2RHVseHpCQTZCY2RXOXFMQXZIQkwzcEQ5NU8wUUh4T19Lb2xmOVowYjYzYzhJRkYwd3E5ek5Vd2JxclNNQ0ZoSVBWOEdpR1BOMzV1cXhzdmFFdUtmMUJzWWp4S1cyY0xLS0kzQlF5UU01YW9QLThiRkNsT29zWVdxOEszUE1VdFJWQ1QxTjZkbXFEZGN4eTVTSy1tU2E2UFpHUDdROThfNTE0SWtCRFZ3VE9BMjhURzhSemt6UW5EbHozblpHMkFSYlpSeG1KWXFrVkRIRFJwOEZENWFKVGU2QkVXcFBFRy1vaGpXcURz?oc=5",
-     "fonte": "Moneycontrol.com",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says apparent hackers used AI tools to access customer data - Western Mass News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkxVa0FIRTdXTlNucXhlSnhLc3pqb3duT1ZiWUF0Y0xxM2FNWTNOV3JkSVVIbDI2aUF3dzZaMjBfZWt5SkVKZ1NDTDBoenppNW9zVHprTUxBYi0tcGFOcXF3VUVBN3duM2RTQkhuekNqOTJYbkRhWWlmbjlXblpLblZkS0F1R3hOYUlXOW5aaHJXcnUwdmNBLTg1RnVSLWtmQWZ6VDhtd1NhcFJNRWc?oc=5",
-     "fonte": "Western Mass News",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash data breach: Hackers use AI tools to steal customer names, phone numbers and delivery addresses - Livemint",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVlcwS2NISU5CMWc1SlhWOGM4VjFiZDIzY0YzMUtsOTAtelluSGVXTUtMaFpOekZ5a3E4cy1zdDBIZmx4LVZJRFQyMzQ5SF9WYW8yOGdVb1drVTV4STBCa1laYWk5MkRyNkhwQTlSV0tjNW5Pdl9lYnIwOF82WkdRM0M5eW03SkQxV0dsbldidUJvb2hfM2ZnWkxZM1lyXzE1Um9DY0FnQ1VLcG9ZRGtzbWtXZUtVeEpnNW5PSXBOanNPeXEzNVBHWnUyb0cxX21lYURZWUFJdHcyRUNhN19ZY1NtcWdlWFRzczE1M0hpU1VKQ3V0WFZhZEZGQ3TSAYICQVVfeXFMUHNCcHdxY1ZYanBhU1BXNzZZVjdHLXFhSDYycjFDQXBMVkE4MWNKZDczN3hNTHU3LUNPenAyQkV0LWRiMExIMlNxbFVRNlVsSUwxaG5qSFRsN3Z5TzJ6SE5yTUNsWE5UY1c0NUs2X0ZhMk44M1FXZzh6WkJ4S0p1VGRhQTRZOUNxNWNVREdWbFV0VXpxREdDdnlGNDlTYmdBOHBZc0VaU3FLelMySEJJTE5yaTNGM0JkZFR0a3Y3ZGJZTFFjT2psY1FybGptdzg1bzk2dF80dTZBQTAtamFaOWFGa3R1aVh5WXJqU1pleldvWGJ5ZEFFVWQzSlNBTmZLbm9n?oc=5",
-     "fonte": "Livemint",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Confirms Data Breach After Attackers Used AI Tools to Access Customer Information - thedigitalbriefnews.com",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lQmttblVqc20zWldNWVlMbHhIcmJ0OVZ0X1NCZldVMVBoR3B2OHlhYV9veU9rUEJuN2ZteXRvb3FJUnZydmplTWdsWkM3MG5DY3B4VUZRMjlBTXFySXJsZnFXeXRBeC1VTDlLYUNFSQ?oc=5",
-     "fonte": "thedigitalbriefnews.com",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI to access customers’ delivery addresses - Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeXdQeXJScTJKQmJMMTZreTJuMXhHdjBxYjRsejh4YzlrRDhaTUVJQXNBTXNfRFladDcxeGl6bER1T1ZwRFdfb2ppaHNNSmR2eFhCVExMNUJBZmQ2QWYzN0I4QmNUZHpJbjByLTRWd1l3RjkxZktRN2R1Ujc4T2RrNzRJNkVhcXM4cjRmaQ?oc=5",
-     "fonte": "Business Insider",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash says hackers used AI tools to access customer data in security breach - KFOX",
-     "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOVFFWNEwyQlo4UTRCa0Ywc1g1d3JhQmxJUHo3QWpxMVEwVFRFemRzV3VUQ2MtdG9PRERnUHl6VGhaV1JORk1JQ0dMRkdnbHBZYzZfTU5xR3V5MEZKSkFLQ0J6LW54RjZnVVVNcFlUbGVCQy0xdXpNZDlFc2g2MTNrTE9ibWhneFBtaDZzdENJRkNrNDVma3JjancyLWhkSmtCaXZZSWc0bkppZ1VuNzVtU09RR01hTzhQVHVUQjhlTS1TQUV4MEVWdzZ2NzU0LWl4eVh6VlVXVmF6SkViMk03OU9GWEVfeW85QTBRbkc4OW9PQ08zMm1oOVlXdWI2eXNxbnM3OUtjTGZyd1JRN2dsRjUyRFlqaVBrNGFVc1lrU3g1RUJ4Wk8yb2ZoZjE5SWsxMldfRzdGamF1d0ZLbC1wMlFia2prenZuQWdaemFJc0l3c0xDcXl2QXRVYVFsWkI2UV94dVJnQ3kzTE81R0pSQjZjMEtPTVk1aWV3a29R?oc=5",
-     "fonte": "KFOX",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash said hackers used AI tools to steal user contact data - Quartz",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82OUFEcnpwaVZTb0dzc3huTlliWHdNdGhleU5wc2IxOG5ra18zNTNaWEd0bEpvMXFVLTZYSmtsM1JDeEcyNEZfZVpPTFJLZkhtNFk2cDNFOEdCREE5Q095UzBtY3ZrY0F0bThwTE9mQ2l1UTJE?oc=5",
-     "fonte": "Quartz",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "AI-wielding crooks help themselves to DoorDash user data",
-     "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-     "fonte": "The Register (segurança)",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Says Hackers Used AI to Steal Customers' Personal Information - Complex",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWI4MnhwWTB5ZTdsbkZIQXVwUDhSaUJwN1E1UElEbG5lTGF1cGlGVTR2a1F5RkYyREw5OE9WYmh6X3NRZ1ktaGtpQTNrNHVmbU1aNVFNbURmV0FXOHlzMF80RXc5MUpnQkg3a2UzdjMzNzdwQUNEVmFmZVhXeDlRWThn?oc=5",
-     "fonte": "Complex",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Data Breach 2026: Hackers Used AI to Access Customer Information, Are You Affected? - Aktualita.co",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamRHdXUzWGFyTC1pZDh2TDJPc2lKMGpvRFZqak9Db2szeGxvdkdCLXVDRThvMFNPc3Q5akNJbERpbDNrRWZfWVlDTHBfbl9SLUtmM2U0cWNJMjFxYlFjbWxUWHpkYklGNXVIVTNlXzBfYVczbEI5NGZtUVd2WV9vOEl1di04Ri0wODJHZ1N3dw?oc=5",
-     "fonte": "Aktualita.co",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame - CNET",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWVk0aWFFYngyQnVDRllhcWhrTHlfTlN5RlF0Y09feGs4RmprMU1oU3ZLOWJ4bzJYN25SOTZaNnI5TF9SaTN5c0xXUzNyanA4dTFQRGpQWTlBcmhvLWdzS1lUWklaZW9EbmlpOG8xcFR3YWU1OHdPWHFoYTE?oc=5",
-     "fonte": "CNET",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole - Inc.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1FPOXdMSUFWQjR4RzVSV3hKU0JwTEZDdC0zNjNJQmt1a1JwTWtHaUdoOXBIYXlieWt5cGUwaGNlNVltbUd2WTJ4Y01LWHotVkk4SUo4MTlpc0dPeFpRWFgxWjREU0s2OG5TZ3plcGJTU0QxV1Ywclk1MXd3ZDBSbTJyTlhMaFpIYTFrOEZDNEtFa3p3OEFyYjZKNnAxTGxvVWJtNk9rbXoyUTlpWUthM3FHVlE3RG1wamtvanBNZy1YRmtNTTRNVHExbTd4QQ?oc=5",
-     "fonte": "Inc.com",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "Hackers Used AI to Steal DoorDash Customer Data—Here’s What to Do ASAP - Reader's Digest",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45ZENyd1NpdUJHSWF6Vi1kcGpUanNqWjR6ZkM4YXZGWk94VHkyaUlHUkItdDgtcDVBbFVCVFB6dHhaQ1EybzlOZmpsLVVlakZWYm9HclRuMVhyRS05Z2dYdlhHNUZlc09nemc?oc=5",
-     "fonte": "Reader's Digest",
-     "data": "2026-12-05"
-    },
-    {
-     "titulo": "DoorDash Confirms AI-Powered Data Breach Across Four Countries, Leaves Victim Count Unclear - www.techtimes.co.uk",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmlPUHlDOVBMYmRyQzgwaTJRYWJ2ZjZROFIwaWVZTHRXbkEyS3RxT1JLZU1zaVBQM1p5NFR5bGZNajZuWW80YU5yYnNTTk5vb05fZFF3RU9ZNExSWVZ1a2NMc3pVNkJFd2EtdzFpSmZJbGpUSkZMY2R2NWswQ1c3OUF2eGVfU2c?oc=5",
-     "fonte": "www.techtimes.co.uk",
-     "data": "2026-12-05"
-    },
-    {
-     "titulo": "Doordash confirms hackers used AI tools to breach customer data across four countries - The Decoder",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWERUeHhreVIzUklsLWJ2dzNLWmdkN3FWZnVwakdNM2JmRDVBY2d6My1aWnNoOVFfb2VXX241Y0pQR3Z1dTNQVnoxUE96Xy1WWWlmR085NEhLX1M3bVlIa0JScFZ6c0pWRVNUaVhzaTc0QWhwU0xiTzFSWnctTVByU185eWF3UjRiZjEyVDFFVDFWWHQ0ZlZuUGpEa1htT0otNW1sZlhpVEp4LWlfQXhj?oc=5",
-     "fonte": "The Decoder",
-     "data": "2026-12-05"
-    },
-    {
-     "titulo": "DoorDash Says Hackers Used ‘AI Tools’ to Steal Customer Data in Major Breach - Charisma Magazine Online",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2RKbThqSTREc19LZWpmMmVIelZZdmRQOU85Q3dEd3RtSVpOMTQ5VE9YcDRXSjR2ODhTMnk1bVJxc01VajhkTzl4MEdVUHVSTlpYZF9WVkxCby1VVUhVYWNGNlFWSVVmeVM4aFpqNGQ5LUdiTm9OMmJJbzN0Q1FOZWtMYVk5Q2VFM0ZCVThnNFJlNXBxaGhHaEp2VndSeWJQQWVDVUhn?oc=5",
-     "fonte": "Charisma Magazine Online",
-     "data": "2026-12-06"
-    },
-    {
-     "titulo": "DoorDash data breach exposes personal info in AI attack - Fox News",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVlFWmVQS21jOVNiajBkTDF3ZWs1NjRBNXE3V0V4ZzNlQVZ1VlpjRi1SQzJEMy0xazU3Z09FODJUNWdDSU5wbkR6THVXMi04ZGJOWUFVd1pTMWN6VlVUZTdrT21rUEhVRl9ITG1zazBiU0ZpeEtRaEg4WTlPRlpaU0xCUmJYN1k50gGOAUFVX3lxTE42c3d1U3pvQXhqU2hmQUxnU2VPV0VoQWxqclBDb0dSU1ZEX0tRVWk5ZGxIbkY1U1lTeVBmLVFNRFBTWmFCSVdtLU9PdllkT2FNV3ZPVVQxRm1vTnZMSUxxN3g5aTFHdlgxRjFDYlJXRHJLZVhPQ0MyX0YxWEdSOGlxQW04ZVJ5UFp6QTBxS0E?oc=5",
-     "fonte": "Fox News",
-     "data": "2026-12-06"
-    },
-    {
-     "titulo": "DoorDash Data Breach: AI Tools Used to Access User Data - Techloy",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
-     "fonte": "Techloy",
-     "data": "2026-12-07"
-    },
-    {
-     "titulo": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing - iTWire",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQmZqNUZ3Vm4yeXR6dnNKSmJUbnNjd18zd0xQcXRkTDBkOEplVW9IYms1ZmNhTTRQbTF4YU5ZYnpta2E5b09wWjZJX3FWSzNyQU5xZDg0Q2wxazMyQzY2QnJtaGIzdXRwdlRwWmJPalk2Z1FYVERGQUNma3J0b1gzeTM1OWtIMC1mbkN1UXpSV04tTWgtNzlCdmpYV2JVOTVlUkZSTG9WZTh2Z05jcWpPQkJrV1lTcVR3cUltUVlUeVg2UndBTHRIZkVYXzdyTU95UkV5dUxpc0J3NlEzNklyNklxTE4?oc=5",
-     "fonte": "iTWire",
-     "data": "2026-12-07"
-    },
-    {
-     "titulo": "Hackers used AI to steal DoorDash names and home addresses, and a tracker counts 273 million accounts - astig.ph",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yX04wTVZhVjI2MXJXeVRTTV8zaVdXYkpTVlM5NXhnT0FwVDRWWlJCQWxIdEYtaGd2MEZiRU56QVdmTXd5RTZRUW44S2pRbWJ2OGNKVzRJcG5WdmM5NzhxUDhNVExSMTJmc3NvQ0ZIN1c?oc=5",
-     "fonte": "astig.ph",
-     "data": "2026-12-07"
-    },
-    {
-     "titulo": "DoorDash suffers massive data breach in AI-powered cyberattack: 273 million users exposed - Tom's Guide",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYndBR1J4ZUpYX01nZm1WVFFIT2lvZFZncjVramR2a1NDZDN5dXctT1NheW9ydEFnbnEtLW1jUVhVX0VZM2xGeWk0ZmU0SWVXWkhPVHFxNjNZNktVcm1qcWxIbzBMMlB5ZmY3T1hQMGFkTU9CTjlHVnZOV2VfbEZVdU9nOHhrclFPOXhsMlZjWkZGdXpIU2F0TjhCMW94eVJ6Q0xPUEVSWWdnTTY4ZGthWEhhb3N2aTJCa3BUTFIzUUtQUGREVFdyQm5yTmJZZ05OZEpLLVFobw?oc=5",
-     "fonte": "Tom's Guide",
-     "data": "2026-12-07"
-    },
-    {
-     "titulo": "DoorDash data breach: Hackers used AI tools to access user names, addresses - Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaF9Lc183eW9kWHM0QlVvQU5IaE0wcFNWNHIyMnd4NXlqQzRDOEl6UDFFS3g1M3RTSWo2V01iMEIwbGQ0aUk4dGRjOXItYkJJRUVRdjBmTmlzYUc1ajdPWkJJNU5paDExbTQ2c0FPTE41WDB0aVY2VHJZblFkZFR6OXk2R0hITGJwOGpYazdQZEdTcFFRRkRxQWdtWmhOcW9IS0kyMW55eVRiYWhFYzlHTDJHVW5keDRDeGYwcDBxbjJZU0R6cjd4dzZB0gHPAUFVX3lxTE9aem1Zald0bGxwcVdqMW5UcEhRbjNrVHo0ZmJlWTdscXpjT3FzN0NPUE83S0tMNGJPeG16d0oyUlNGWXRrOURvNkVxamNUN3VfMWJaWVU5aUpwMUtZaEtTaFJJazlEWlRXdWVzTFBZVnRoTkdyMWllR3lkSVUxdXdzN0wxb1B0OUQ1YVJVM1ZTNXBQTC1GSklxOUJONVFJbXl6YXFVbjFOZ2tZRHNWUC0yd25hY2dlREc1SXNsTWxQYkZQeWtKcnBmMzY4QzhjUQ?oc=5",
-     "fonte": "Business Standard",
-     "data": "2026-12-08"
-    },
-    {
-     "titulo": "Doordash Says Hackers 'Used AI Tools' as Breach Data Is Linked to 273.9 Million Unique Email Addresses - International Business Times UK",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQW0wQ3RMLW9KSEo5SG5ONENCZFZHLVBiNHNUMzNQd0cxaVMzSUsxMENlODdvUDJJd09qMVYxMTdxeUVhQ3hLVU9kdWVFVXdkd21jMm9zY0puT2lrd3ZoRGhhbWdsLVluUElMNF9wX2xBOWdDOFRnS2hLcVhsVjg?oc=5",
-     "fonte": "International Business Times UK",
-     "data": "2026-12-08"
-    },
-    {
-     "titulo": "DoorDash Says Hackers Used AI Tools To Breach User Data - BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjA0eUpnd25vem5obXFnZnlPaUVySUhxenkwY0thU3E0N0FUSnpkMUg4T2c1UTAxeHM0NzBid09pM3hxb3pNTFl1eThjcXBaZWJZY2FqNDlwU0VZU0ItN1I3REZLMEx5c19JeUVJemtubEVUb095VnFPOHRfeHgwMWNoMmtJb1d6eDYwZTU3dk52eXR5S3RIak9PTmQ4dGxN?oc=5",
-     "fonte": "BW Businessworld",
-     "data": "2026-12-08"
-    },
-    {
-     "titulo": "Hackers Used AI to Breach DoorDash, With Nearly 274 Million Email Addresses Reportedly Exposed - www.techtimes.co.uk",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZS12T2thWGRiNnNxWHpyejh4U3ZhaGtnRDFQTDFPV3BsZ3d3Z2w3cXhoaWhVb01DMHlvUXFKcGhzYzBfZWxTUlhjdmlCNHZhRUx1dzBrSXBqZGpxUmpKWTdNUnFDVlNMcmVWbmxBeG1VekVWcXhzemJvVERBQ3p6MFhZTVU?oc=5",
-     "fonte": "www.techtimes.co.uk",
-     "data": "2026-12-09"
     }
    ]
   },
