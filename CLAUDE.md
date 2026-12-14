@@ -79,9 +79,9 @@ um caso tem mais de um incidente.
 
 ### Curadoria
 
-`correcoes.csv` (url, papel, observacao) corrige à mão o papel da IA. Cada linha vale para o incidente
+`correcoes.csv` (url, papel, observacao, pais) corrige à mão o papel da IA e o país (campo vazio não muda nada). Cada linha vale para o incidente
 inteiro a que a notícia pertence no momento da exportação, então sobrevive a reagrupamentos. Papel
-inválido levanta erro.
+ou país inválido levanta erro.
 
 ### Site (`site/`)
 

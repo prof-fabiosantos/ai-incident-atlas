@@ -183,6 +183,26 @@ with patch('requests.post', side_effect=post_simulado), patch('requests.get', si
                   f'correção vale para o incidente inteiro, mesmo com utm no link ({alteradas} notícias)'))
     res.append(ok(ob.tabela_incidentes(con).loc[inc_hf[0], 'papel'] == 'ia_como_ferramenta',
                   'o incidente corrigido muda de categoria na exportação'))
+    con_corr = ob.sqlite3.connect(':memory:')
+    con.backup(con_corr)
+    arquivo.write_text(f'url,papel,observacao,pais\n{inc_hf[1]},,teste,bra\n', encoding='utf-8')
+    ob.aplicar_correcoes(con_corr, arquivo)
+    linha = ob.tabela_incidentes(con_corr).loc[inc_hf[0]]
+    res.append(ok(linha['pais'] == 'bra' and linha['papel'] == 'ia_como_ferramenta',
+                  'correção só do país vale para o incidente inteiro e não mexe no papel'))
+    arquivo.write_text(f'url,papel,observacao,pais\n{inc_hf[1]},,teste,nao_informado\n', encoding='utf-8')
+    ob.aplicar_correcoes(con_corr, arquivo)
+    res.append(ok(ob.tabela_incidentes(con_corr).loc[inc_hf[0], 'pais'] == 'nao_informado',
+                  'correção pode tirar o país de um incidente'))
+    recusadas = 0
+    for pais in ('marte', ''):                           # país inexistente; nem papel nem país
+        arquivo.write_text(f'url,papel,observacao,pais\n{inc_hf[1]},,erro,{pais}\n', encoding='utf-8')
+        try:
+            ob.aplicar_correcoes(con_corr, arquivo)
+        except ValueError:
+            recusadas += 1
+    res.append(ok(recusadas == 2, 'país inválido ou linha sem papel nem país é recusado'))
+    con_corr.close()
     arquivo.write_text('url,papel,observacao\nhttps://x.test/a,inventado,erro\n', encoding='utf-8')
     try:
         ob.aplicar_correcoes(con, arquivo)

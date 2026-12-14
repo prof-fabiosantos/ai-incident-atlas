@@ -92,6 +92,9 @@ uma pergunta por notícia, sem refazer o agrupamento.
 Do mesmo jeito, `python observatorio.py revisar-pais` (ou a ação **revisar-pais**) pergunta de novo só o
 país da organização atingida, para as notícias dos incidentes que ficaram sem país e fora do mapa.
 
+O `correcoes.csv` também corrige o país: deixe `papel` vazio e preencha `pais` com o código de
+`paises.py`, `global` ou `nao_informado` (que tira o incidente do mapa).
+
 ## Coleta automática
 
 O workflow `.github/workflows/atualizar.yml` roda de hora em hora, coleta, classifica, exporta e faz

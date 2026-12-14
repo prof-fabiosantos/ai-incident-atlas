@@ -377,8 +377,8 @@ PAPEIS_DE_ATAQUE = ('agente_em_teste', 'agente_em_producao', 'ia_como_ferramenta
 
 
 def aplicar_correcoes(con, caminho=CORRECOES):
-    """Correções feitas à mão valem sobre a classificação do Jev. Cada linha corrige o papel do
-    incidente inteiro a que a notícia pertence no momento, então sobrevivem a reagrupamentos e
+    """Correções feitas à mão valem sobre a classificação do Jev. Cada linha corrige o papel, o
+    país ou os dois (o que ficar vazio não muda) do incidente inteiro a que a notícia pertence no momento, então sobrevivem a reagrupamentos e
     reclassificações: a exportação as aplica de novo toda vez."""
     caminho = Path(caminho)
     if not caminho.exists():
@@ -388,12 +388,24 @@ def aplicar_correcoes(con, caminho=CORRECOES):
     alteradas = 0
     for n, l in enumerate(linhas, 1):
         papel = (l.get('papel') or '').strip()
-        if papel not in PAPEIS_DE_ATAQUE:
+        pais = (l.get('pais') or '').strip()
+        if not papel and not pais:
+            raise ValueError(f'{caminho.name}, linha {n}: falta o papel ou o país')
+        if pais and pais not in OPCOES_PAIS:
+            raise ValueError(f'{caminho.name}, linha {n}: país "{pais}" não existe (use o código de paises.py, '
+                             'global ou nao_informado)')
+        if papel and papel not in PAPEIS_DE_ATAQUE:
             raise ValueError(f'{caminho.name}, linha {n}: papel "{papel}" não é um de {PAPEIS_DE_ATAQUE}')
         url = url_canonica(l.get('url') or '')
         achada = con.execute('SELECT id, incidente_id FROM noticias WHERE url = ?', (url,)).fetchone()
         if not achada:
             print(f'aviso: {caminho.name}, linha {n}: notícia não encontrada no banco ({url[:80]})')
+            continue
+        if pais:
+            coluna, valor = ('id', achada[0]) if achada[1] is None else ('incidente_id', achada[1])
+            mudadas = con.execute(f'UPDATE noticias SET pais = ? WHERE {coluna} = ?', (pais, valor)).rowcount
+            alteradas += 0 if papel else mudadas
+        if not papel:
             continue
         if achada[1] is not None:
             alteradas += con.execute(
