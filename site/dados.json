@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-14T18:18:24+00:00",
+ "gerado_em": "2026-12-14T18:30:25+00:00",
  "totais": {
-  "incidentes": 258,
-  "casos": 210,
+  "incidentes": 257,
+  "casos": 209,
   "noticias": 2067,
   "repercussoes": 91
  },
@@ -4898,12 +4898,12 @@
    ]
   },
   {
-   "id": 180,
-   "caso": 168,
+   "id": 204,
+   "caso": 194,
    "titulo": "European Commission confirms personal data stolen in AI-assisted cyberattack",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.0,
-   "divergencia": false,
+   "divergencia": true,
    "confirmacao": "oficial",
    "empresa": "nao_informado",
    "defasagem": "nao_informado",
@@ -4926,9 +4926,51 @@
      "data": "2026-11-19"
     },
     {
+     "titulo": "Comissão Europeia confirma que foi alvo de ataque hacker que usou IA - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDd0TmtSdFI0NzdOTGVfX09DbDJFTFlDNlFZVDhDZWUzVTdZQ1NhUV8taGVoX045a3RsS28yNEY4YS15UEpiSmlYNzBpTDU0aUZaaUtfR0JNRENrOEQwM1pEMllOWjNTZG1iSHhuTURvVkhHQlpuc0QtN09XcFdKaFE5QXlRQXM1Y051N3BGN05ZWmFXU203X0pSbmdDaHFsaFpfODhuSlJfM1cwdXkxaTlkVlpzTFlmN0pselVHZF9IUndDa2NXbWhUaDJOU21iOXpr?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Comissão Europeia confirma ataque cibernético com inteligência artificial - Monitor Mercantil",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDYwdXpNTWlGeFo4VF9JYTlGMHp1eHFvaTFEUXBvWHdCQUVsM21qRXpuSk9ELWllSHZuakhwRkFXRG9RT2VoRjNzRDA3aC0yR3RHVl9FY1JwVm5PeUNZQy1ua3Z3QjlGQUlRX0YzRElwc3E4RWNaNDZkNTBmdTlPNFdHZFJnUzJfMHY2RHVDYUd4NzhfVThyNWxZVXk4ZzVxYzFnZnJyS1BSZw?oc=5",
+     "fonte": "Monitor Mercantil",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Ataque hacker com uso de IA atinge Comissão Europeia e ameaça dados - ISTOÉ Independente",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlpTMTdpV1NnWThiZ0diWWwwQ0hqOWcwR2RzczlpOUt2Um1JOWk3VW04NFJDZEdhN2NyNnFxRTIwUmctcko1RGt6UlJpbWJmYVJvTjRJQU1INUFpa2pfM1M5S081WHhWRzhSUW5XUnhCYkg4aHcxV0ZoZzV2TWR6UmFR?oc=5",
+     "fonte": "ISTOÉ Independente",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Comissão Europeia confirma ataque hacker gerado com IA - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUtPNTBsbFFTalJHLVpGX1JmeXc4Y1I3aWdkNzlVbFFMM0Uwci0tTVF5bzRNcmEwb2phRExURVk3cjBaN0Q2OTRoYU1scUl3SEJOUTFHcnF3aWhCQ29ubUpXQnZRQ1FHbXd6V2NjcmJCdmotaXZfWGhvSUprSzNfaldWV3ZHTjF3XzM4aEkxcmt0TThITVN3VXA5SUYzemM?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Comissão Europeia revela ter sido alvo de ciberataques com uso de IA - CartaCapital",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjBRekdxVUVoR0V6c1lRSkdXTFJSMjNITFNtRVVVSFV2Y3JiOU1MaGhKUlNmQ1VOLUF6VEtBUFRWZHBEWUdnQTBhRTFYYmZQUGZLWkVlNFdXVjd1UTA2WmpNbjZ1T0FWRFJPRklHS1EwS2RaQnZKRFFJLUxKaUVNaF9TX3ozWXdSa0MtUFRHZUtLMVk0SENGOTlwOWVhVUprVVJvM0lwcUJQTjcybkdHR1N3?oc=5",
+     "fonte": "CartaCapital",
+     "data": "2026-11-19"
+    },
+    {
      "titulo": "EU Official: Hackers Used AI Tool ARTEX in Attack on European Commission - upday News",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1lIMHE3aW1DY2tzQ0ppNjB6RVc0SEJoSnB6bUFQVjBSOUZuSkZ5RV9WZGo0b0VKTjNqZ2l0RGgzMDZWUjdObGd0eS11a0R4NW5HejEwczNmMUpWeHBjV1R1ZE9QdXBXVU4wdkZ3Z2FyR09FaFV5cHVrVUZldGFzbTZUVXV0eHAyNXZyRTRVR19OYVFqOVd4Tjg4WlJUUDB6SXdIUjY0Yw?oc=5",
      "fonte": "upday News",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Ataque hacker com uso de inteligência artificial compromete dados de funcionários da UE - Vero Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONU1rdW5JcXBPa2xiOURNOVRZTXFvUmdiMWkxTDFIWkFkYS1tQ3ZvclJkcHZrMzRjQ09Ua1Rjc083am5mOWpWd09aQ1dXTllQdTdHaFdVUnFIR0JUSHdLTXg1R3ZLY0VTeWdFVUlUU2pDdlZUcHNZN1NDdlVZZVdUdVFtdV91Z2h0WXpyd1AwVXhIX1R4TTNUODdITU0zWUNpQy00cFVyZ3VlLVBpRXdRamFwME1LRmJQOURN?oc=5",
+     "fonte": "Vero Notícias",
+     "data": "2026-11-19"
+    },
+    {
+     "titulo": "Comissão Europeia confirma ataque hacker com uso de inteligência artificial - Vero Notícias",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzlScDhzWXZaUUQtMlpLMHNwS2NndkcwVkg2NURMazNyRU1sVkRqNTdrS3FVdkFnLVI2S0QtYmlpNUg5RGFYdVBuR1RFUzMtVHRNSWtmV1VBOEhmR0lraWpmNUhNTUtBSFVQZ0hEVlo1YVFEdVlwS0hqSlUxOEUzb1liVVZBaDlHazIzT0stS1VwbmRvNHpXLW4zOWRnWVFESTJKRTZ0eFZPazg?oc=5",
+     "fonte": "Vero Notícias",
      "data": "2026-11-19"
     },
     {
@@ -8344,66 +8386,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcC04YXZ3QVBIaExaXzkzZUEwaVUtQ1VvSEdkUC1lT1pyMGhQRnRYbEtoTWdORmdoaHRMbE9JOG1RZHhERlBjNWlDUWVJcUFMTnRnelJnTWpEMkhJb0hreHg3R2NSMUNTdFRpSXNjdU5sb2ZwSDNmNVZBQWJMUDVRRm5fZDlWRUdicFNfT1pBdmFvVng3M3lKM01ZVmo5aG5VcmY5VWZ3b3pJaWZDdEFkUTBoM3dWTnhMd2tJWW9hNDA?oc=5",
      "fonte": "UOL",
      "data": "2026-11-25"
-    }
-   ]
-  },
-  {
-   "id": 204,
-   "caso": 194,
-   "titulo": "Comissão Europeia confirma que foi alvo de ataque hacker que usou IA - CNN Brasil",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 1.4,
-   "divergencia": false,
-   "confirmacao": "oficial",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "global",
-   "pais_nome": "Vários países",
-   "numerico": null,
-   "primeira": "2026-11-19",
-   "ultima": "2026-11-19",
-   "fontes": [
-    {
-     "titulo": "Comissão Europeia confirma que foi alvo de ataque hacker que usou IA - CNN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDd0TmtSdFI0NzdOTGVfX09DbDJFTFlDNlFZVDhDZWUzVTdZQ1NhUV8taGVoX045a3RsS28yNEY4YS15UEpiSmlYNzBpTDU0aUZaaUtfR0JNRENrOEQwM1pEMllOWjNTZG1iSHhuTURvVkhHQlpuc0QtN09XcFdKaFE5QXlRQXM1Y051N3BGN05ZWmFXU203X0pSbmdDaHFsaFpfODhuSlJfM1cwdXkxaTlkVlpzTFlmN0pselVHZF9IUndDa2NXbWhUaDJOU21iOXpr?oc=5",
-     "fonte": "CNN Brasil",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Comissão Europeia confirma ataque cibernético com inteligência artificial - Monitor Mercantil",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDYwdXpNTWlGeFo4VF9JYTlGMHp1eHFvaTFEUXBvWHdCQUVsM21qRXpuSk9ELWllSHZuakhwRkFXRG9RT2VoRjNzRDA3aC0yR3RHVl9FY1JwVm5PeUNZQy1ua3Z3QjlGQUlRX0YzRElwc3E4RWNaNDZkNTBmdTlPNFdHZFJnUzJfMHY2RHVDYUd4NzhfVThyNWxZVXk4ZzVxYzFnZnJyS1BSZw?oc=5",
-     "fonte": "Monitor Mercantil",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Ataque hacker com uso de IA atinge Comissão Europeia e ameaça dados - ISTOÉ Independente",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlpTMTdpV1NnWThiZ0diWWwwQ0hqOWcwR2RzczlpOUt2Um1JOWk3VW04NFJDZEdhN2NyNnFxRTIwUmctcko1RGt6UlJpbWJmYVJvTjRJQU1INUFpa2pfM1M5S081WHhWRzhSUW5XUnhCYkg4aHcxV0ZoZzV2TWR6UmFR?oc=5",
-     "fonte": "ISTOÉ Independente",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Comissão Europeia confirma ataque hacker gerado com IA - Pasquale Pillitteri",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUtPNTBsbFFTalJHLVpGX1JmeXc4Y1I3aWdkNzlVbFFMM0Uwci0tTVF5bzRNcmEwb2phRExURVk3cjBaN0Q2OTRoYU1scUl3SEJOUTFHcnF3aWhCQ29ubUpXQnZRQ1FHbXd6V2NjcmJCdmotaXZfWGhvSUprSzNfaldWV3ZHTjF3XzM4aEkxcmt0TThITVN3VXA5SUYzemM?oc=5",
-     "fonte": "Pasquale Pillitteri",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Comissão Europeia revela ter sido alvo de ciberataques com uso de IA - CartaCapital",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZjBRekdxVUVoR0V6c1lRSkdXTFJSMjNITFNtRVVVSFV2Y3JiOU1MaGhKUlNmQ1VOLUF6VEtBUFRWZHBEWUdnQTBhRTFYYmZQUGZLWkVlNFdXVjd1UTA2WmpNbjZ1T0FWRFJPRklHS1EwS2RaQnZKRFFJLUxKaUVNaF9TX3ozWXdSa0MtUFRHZUtLMVk0SENGOTlwOWVhVUprVVJvM0lwcUJQTjcybkdHR1N3?oc=5",
-     "fonte": "CartaCapital",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Ataque hacker com uso de inteligência artificial compromete dados de funcionários da UE - Vero Notícias",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONU1rdW5JcXBPa2xiOURNOVRZTXFvUmdiMWkxTDFIWkFkYS1tQ3ZvclJkcHZrMzRjQ09Ua1Rjc083am5mOWpWd09aQ1dXTllQdTdHaFdVUnFIR0JUSHdLTXg1R3ZLY0VTeWdFVUlUU2pDdlZUcHNZN1NDdlVZZVdUdVFtdV91Z2h0WXpyd1AwVXhIX1R4TTNUODdITU0zWUNpQy00cFVyZ3VlLVBpRXdRamFwME1LRmJQOURN?oc=5",
-     "fonte": "Vero Notícias",
-     "data": "2026-11-19"
-    },
-    {
-     "titulo": "Comissão Europeia confirma ataque hacker com uso de inteligência artificial - Vero Notícias",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzlScDhzWXZaUUQtMlpLMHNwS2NndkcwVkg2NURMazNyRU1sVkRqNTdrS3FVdkFnLVI2S0QtYmlpNUg5RGFYdVBuR1RFUzMtVHRNSWtmV1VBOEhmR0lraWpmNUhNTUtBSFVQZ0hEVlo1YVFEdVlwS0hqSlUxOEUzb1liVVZBaDlHazIzT0stS1VwbmRvNHpXLW4zOWRnWVFESTJKRTZ0eFZPazg?oc=5",
-     "fonte": "Vero Notícias",
-     "data": "2026-11-19"
     }
    ]
   },
