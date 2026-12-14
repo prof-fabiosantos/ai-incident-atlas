@@ -36,9 +36,10 @@ do GitHub Actions, não na máquina local, por isso as operações pagas rodam p
 gh workflow run atualizar.yml -R prof-fabiosantos/ai-incident-atlas -f acao=coletar -f maximo=100
 gh workflow run atualizar.yml -R prof-fabiosantos/ai-incident-atlas -f acao=reagrupar      # ~2.000 chamadas
 gh workflow run atualizar.yml -R prof-fabiosantos/ai-incident-atlas -f acao=revisar-papel  # 1 pergunta por notícia de agente
+gh workflow run atualizar.yml -R prof-fabiosantos/ai-incident-atlas -f acao=revisar-pais   # 1 pergunta por notícia de incidente sem país
 ```
 
-Na linha de comando, `reagrupar`, `reclassificar` e `revisar-papel` pedem confirmação; `--sim` a pula
+Na linha de comando, `reagrupar`, `reclassificar`, `revisar-papel` e `revisar-pais` pedem confirmação; `--sim` a pula
 (é o que o workflow usa) e, em `reagrupar`, imprime no log a nota de cada comparação. Confirme o custo
 com a pessoa antes de disparar reagrupamento, reclassificação ou revisão.
 

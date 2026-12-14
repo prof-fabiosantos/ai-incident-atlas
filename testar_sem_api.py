@@ -193,6 +193,25 @@ with patch('requests.post', side_effect=post_simulado), patch('requests.get', si
     res.append(ok(revisadas >= 2 and all(depois in ob.PAPEIS_DE_ATAQUE for _, depois, _ in mudancas),
                   f'revisar-papel só troca entre papéis de ataque ({revisadas} revisadas, {len(mudancas)} mudaram)'))
 
+    # Numa cópia em memória, para não mexer nos países que o painel confere a seguir.
+    con_pais = ob.sqlite3.connect(':memory:', check_same_thread=False)
+    con.backup(con_pais)
+    sem_pais = con_pais.execute(f'SELECT COUNT(*) {ob.SEM_PAIS}').fetchone()[0]
+    com_pais = con_pais.execute("SELECT id, pais FROM noticias WHERE pais != 'nao_informado' ORDER BY id").fetchall()
+    with patch.object(ob, 'jev', return_value={'pais': {'choice': 'nao_informado'}}):
+        revisadas, mudancas = ob.revisar_pais(con_pais, 'chave-falsa')
+    res.append(ok(revisadas == sem_pais > 0 and not mudancas, 'revisar-pais não muda nada sem país identificado'))
+    with patch.object(ob, 'jev', return_value={'pais': {'choice': 'bra'}}) as falso:
+        revisadas, mudancas = ob.revisar_pais(con_pais, 'chave-falsa')
+    res.append(ok(falso.call_count == sem_pais == len(mudancas)
+                  and all(list(c.args[2]) == ['pais'] for c in falso.call_args_list),
+                  f'revisar-pais faz só a pergunta do país, uma por notícia ({revisadas})'))
+    depois = dict(con_pais.execute('SELECT id, pais FROM noticias').fetchall())
+    res.append(ok(all(depois[i] == p for i, p in com_pais)
+                  and con_pais.execute(f'SELECT COUNT(*) {ob.SEM_PAIS}').fetchone()[0] == 0,
+                  'revisar-pais preserva os países já informados'))
+    con_pais.close()
+
     print('7. Painel')
     at = AppTest.from_file(str(PASTA / 'painel.py'), default_timeout=60).run()
     metricas = {m.label: m.value for m in at.metric}

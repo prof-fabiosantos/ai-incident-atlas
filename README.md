@@ -89,6 +89,9 @@ Para revisar de uma vez o papel das notícias classificadas como ataque de agent
 instruções, use `python observatorio.py revisar-papel` (ou a ação **revisar-papel** no *Run workflow*):
 uma pergunta por notícia, sem refazer o agrupamento.
 
+Do mesmo jeito, `python observatorio.py revisar-pais` (ou a ação **revisar-pais**) pergunta de novo só o
+país da organização atingida, para as notícias dos incidentes que ficaram sem país e fora do mapa.
+
 ## Coleta automática
 
 O workflow `.github/workflows/atualizar.yml` roda de hora em hora, coleta, classifica, exporta e faz
@@ -110,7 +113,7 @@ Cada push republica o site.
 ## Limites
 
 A classificação é automática e pode errar. A gravidade reflete o que a notícia relatou, não uma apuração
-própria. Nenhum incidente é colocado num país que a notícia não citou. O repositório guarda apenas
+própria. O país de um incidente só é marcado quando a notícia o informa ou cita uma organização claramente ligada a ele. O repositório guarda apenas
 título, link, veículo e data de cada matéria; o texto completo continua no veículo de origem.
 
 Encontrou um erro de classificação ou um incidente que falta?

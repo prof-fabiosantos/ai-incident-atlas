@@ -85,6 +85,9 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   doc = montado.doc;
   ok(doc.querySelectorAll('#mapa path.com-dado').length === 2, 'dois países pintados');
   ok(!doc.getElementById('mapa-caixa').hidden, 'mapa visível');
+  const total = comPais.incidentes.length;
+  ok(doc.getElementById('conta-mapa').textContent.startsWith(`${total} de ${total} `),
+     `quantos incidentes estão no mapa (${doc.getElementById('conta-mapa').textContent})`);
 
   console.log('3. Clique no país filtra e limpa');
   const antes = doc.querySelectorAll('.incidente').length;
@@ -105,6 +108,7 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   await espera(400);
   doc = montado.doc;
   ok(doc.getElementById('mapa-caixa').hidden, 'mapa escondido em vez de vazio');
+  ok(doc.getElementById('conta-mapa').hidden, 'sem mapa, sem a contagem do mapa');
   ok(doc.getElementById('nota-mapa').textContent.includes('Nenhuma das notícias'),
      'explicação no lugar do mapa');
 

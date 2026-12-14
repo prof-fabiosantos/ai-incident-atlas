@@ -69,6 +69,7 @@ h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 0 0 12px; let
 h2 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
 .ajuda, .nota { color: var(--texto-2); font-size: 13.5px; margin: 0; }
 .nota { margin-top: 10px; }
+.conta-mapa { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
 
 .mapa-caixa {
   position: relative; background: var(--fundo-2); border: 1px solid var(--borda);

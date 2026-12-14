@@ -88,9 +88,11 @@ const TEXTOS = {
       meses_antes: 'meses antes da notícia', nao_informado: 'em data não informada' },
     niveis: ['Sem impacto externo', 'Acesso indevido', 'Organização comprometida',
       'Várias organizações', 'Infraestrutura crítica'],
-    nota_mapa: (fora) => `${fora} incidente(s) sem país informado ou com vítimas em vários países não aparecem `
-      + 'no mapa. Nenhum incidente é colocado num país que a notícia não citou.',
-    nota_sem_mapa: (n) => `Nenhuma das notícias destes ${n} incidente(s) informou o país da organização `
+    conta_mapa: (no, total) => `${no} de ${total} incidente${total > 1 ? 's' : ''} com país identificado`,
+    nota_mapa: (fora) => (fora ? `${fora} incidente(s) sem país identificado ou com vítimas em vários países não `
+      + 'aparecem no mapa. ' : '') + 'O país só é marcado quando a notícia o informa ou cita uma organização '
+      + 'claramente ligada a ele.',
+    nota_sem_mapa: (n) => `Nenhuma das notícias destes ${n} incidente(s) permite identificar o país da organização `
       + 'atingida, então não há o que desenhar no mapa.',
     dica_pais: (nome, total) => `<b>${nome}</b>${total} incidente${total > 1 ? 's' : ''}`,
     relacionados: (inc) => `${inc} incidentes relacionados`,
@@ -167,9 +169,11 @@ const TEXTOS = {
       meses_antes: 'months before the article', nao_informado: 'on an unreported date' },
     niveis: ['No external impact', 'Unauthorised access', 'One organisation compromised',
       'Several organisations', 'Critical infrastructure'],
-    nota_mapa: (fora) => `${fora} incident(s) with no country reported, or with victims in several countries, `
-      + 'are not on the map. No incident is placed in a country the article did not name.',
-    nota_sem_mapa: (n) => `None of the articles behind these ${n} incident(s) reported the country of the `
+    conta_mapa: (no, total) => `${no} of ${total} incident${total > 1 ? 's' : ''} with an identified country`,
+    nota_mapa: (fora) => (fora ? `${fora} incident(s) with no identified country, or with victims in several `
+      + 'countries, are not on the map. ' : '') + 'A country is only assigned when the article states it or names '
+      + 'an organisation clearly tied to it.',
+    nota_sem_mapa: (n) => `None of the articles behind these ${n} incident(s) identifies the country of the `
       + 'affected organisation, so there is nothing to draw on the map.',
     dica_pais: (nome, total) => `<b>${nome}</b>${total} incident${total > 1 ? 's' : ''}`,
     relacionados: (inc) => `${inc} related incidents`,
@@ -437,6 +441,8 @@ function desenharMapa(estado, visiveis, dica, aoMudar) {
   const caixa = document.getElementById('mapa-caixa');
   const ajuda = document.getElementById('ajuda-mapa');
   const nota = document.getElementById('nota-mapa');
+  const conta = document.getElementById('conta-mapa');
+  conta.hidden = !contagem.length;
   if (!contagem.length) {            // sem país não há mapa: um mapa vazio parece defeito
     caixa.hidden = true;
     ajuda.hidden = true;
@@ -493,8 +499,9 @@ function desenharMapa(estado, visiveis, dica, aoMudar) {
     `<span>1</span><span class="barra" style="background:linear-gradient(90deg,${paradas})"></span>` +
     `<span>${maximo}</span><span>${t('legenda')}</span>`;
 
-  const fora = visiveis.length - contagem.reduce((s, c) => s + c.total, 0);
-  nota.textContent = t('nota_mapa')(fora);
+  const noMapa = contagem.reduce((s, c) => s + c.total, 0);
+  conta.textContent = t('conta_mapa')(noMapa, visiveis.length);
+  nota.textContent = t('nota_mapa')(visiveis.length - noMapa);
 }
 
 function desenharTempo(semanas, categoria = 'todas') {

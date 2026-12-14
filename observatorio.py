@@ -11,7 +11,8 @@ Uso pela linha de comando (com a variável TYPESAFE_API_KEY definida):
     python observatorio.py reclassificar    # passa tudo pelo Jev de novo e reagrupa (custa caro)
     python observatorio.py reclassificar 50 # só as 50 notícias mais recentes
     python observatorio.py revisar-papel    # pergunta de novo só o papel das notícias de agente
-    Acrescente --sim a reagrupar ou reclassificar para pular a confirmação (uso no GitHub Actions).
+    python observatorio.py revisar-pais     # pergunta de novo só o país dos incidentes fora do mapa
+    Acrescente --sim a reagrupar, reclassificar ou às revisões para pular a confirmação (uso no GitHub Actions).
 """
 import csv
 import hashlib
@@ -154,9 +155,13 @@ PERGUNTAS_NOTICIA = {
     'empresa': {'type': 'choice', 'instructions': 'De qual empresa é o agente ou modelo de IA envolvido?',
                 'criteria': EMPRESAS},
     'pais': {'type': 'choice', 'instructions':
-        'Em que país fica a organização atingida pelo incidente? Só escolha um país se a notícia '
-        'disser onde ela fica. Não deduza pelo país do veículo que publicou a notícia, pelo idioma '
-        'do texto, nem pela sede da empresa de IA envolvida. Na dúvida, escolha nao_informado.',
+        'Em que país fica a organização atingida pelo incidente? Escolha um país se a notícia disser '
+        'onde ela fica ou se citar pelo nome uma organização atingida cujo país seja inequívoco e de '
+        'conhecimento geral, como um órgão de governo, um banco público ou uma grande empresa (CIA: '
+        'Estados Unidos; Caixa Econômica Federal: Brasil). Se o nome existir em mais de um país, como '
+        'Medicare, e a notícia não esclarecer qual é, escolha nao_informado. Não deduza pelo país do '
+        'veículo que publicou a notícia, pelo idioma do texto, pelo país dos atacantes, nem pela sede '
+        'da empresa de IA cujo modelo ou agente fez o ataque. Na dúvida, escolha nao_informado.',
         'criteria': OPCOES_PAIS},
     'defasagem': {'type': 'choice', 'instructions':
         'Quanto tempo antes da publicação o incidente aconteceu?', 'criteria': DEFASAGENS},
@@ -419,6 +424,40 @@ def revisar_papel(con, chave, papeis=('agente_em_teste', 'agente_em_producao'), 
                 if novo != n['papel'] and novo in PAPEIS_DE_ATAQUE:
                     con.execute('UPDATE noticias SET papel = ? WHERE id = ?', (novo, n['id']))
                     mudancas.append((n['papel'], novo, n['titulo']))
+                if progresso:
+                    progresso(i, len(alvo))
+        except Exception:
+            for f in futuros:
+                f.cancel()
+            con.commit()                           # guarda o que já foi revisado
+            raise
+    con.commit()
+    return len(alvo), mudancas
+
+
+# Notícias sem país dos incidentes em que nenhuma fonte informou o país: são os que faltam no mapa.
+SEM_PAIS = '''FROM noticias WHERE COALESCE(pais, 'nao_informado') = 'nao_informado' AND incidente_id IN (
+    SELECT incidente_id FROM noticias WHERE incidente_id IS NOT NULL GROUP BY incidente_id
+    HAVING SUM(COALESCE(pais, 'nao_informado') != 'nao_informado') = 0)'''
+
+
+def revisar_pais(con, chave, progresso=None):
+    """Pergunta de novo ao Jev só o país da organização atingida, com as instruções atuais, para as
+    notícias de SEM_PAIS. Uma pergunta por notícia, sem refazer o agrupamento."""
+    colunas = ['id', 'titulo', 'resumo', 'fonte', 'publicada_em']
+    alvo = [dict(zip(colunas, l)) for l in con.execute(
+        f"SELECT id, titulo, COALESCE(resumo, ''), fonte, publicada_em {SEM_PAIS}")]
+    pergunta = {'pais': PERGUNTAS_NOTICIA['pais']}
+    mudancas = []
+    with ThreadPoolExecutor(CHAMADAS_SIMULTANEAS) as ex:
+        futuros = {ex.submit(jev, chave, estado(n), pergunta): n for n in alvo}
+        try:
+            for i, f in enumerate(as_completed(futuros), 1):
+                n = futuros[f]
+                novo = f.result()['pais']['choice']
+                if novo != 'nao_informado' and novo in OPCOES_PAIS:
+                    con.execute('UPDATE noticias SET pais = ? WHERE id = ?', (novo, n['id']))
+                    mudancas.append((novo, n['titulo']))
                 if progresso:
                     progresso(i, len(alvo))
         except Exception:
@@ -710,7 +749,8 @@ if __name__ == '__main__':
                 print(f'{nome}: FALHOU — {e}')
         sys.exit(0)
 
-    if comando not in ('exemplo', 'atualizar', 'reagrupar', 'reclassificar', 'revisar-papel') or not chave:
+    if comando not in ('exemplo', 'atualizar', 'reagrupar', 'reclassificar', 'revisar-papel',
+                       'revisar-pais') or not chave:
         print(__doc__)
         sys.exit(1)
 
@@ -730,6 +770,22 @@ if __name__ == '__main__':
         print(f'\n{total} notícia(s) revisada(s), {len(mudancas)} mudaram de papel:')
         for antes, depois, titulo in sorted(mudancas):
             print(f'  {antes} -> {depois}: {titulo[:100]}')
+        print('Rode "python exportar.py site" para atualizar o site.')
+        sys.exit(0)
+
+    if comando == 'revisar-pais':
+        quantas = con.execute(f'SELECT COUNT(*) {SEM_PAIS}').fetchone()[0]
+        print(f'Isso vai perguntar de novo ao Jev só o país de {quantas} notícia(s) de incidentes sem país: '
+              f'{quantas} chamadas de uma pergunta, sem refazer o agrupamento.')
+        if not confirmar('Continuar?'):
+            print('Cancelado.')
+            sys.exit(0)
+        copia = copia_de_seguranca()
+        print(f'Cópia de segurança em {copia}' if copia else 'Sem banco anterior para copiar.')
+        total, mudancas = revisar_pais(con, chave, progresso=lambda i, t: barra(i, t, 'revisadas'))
+        print(f'\n{total} notícia(s) revisada(s), {len(mudancas)} ganharam país:')
+        for pais, titulo in sorted(mudancas):
+            print(f'  {pais}: {titulo[:100]}')
         print('Rode "python exportar.py site" para atualizar o site.')
         sys.exit(0)
 

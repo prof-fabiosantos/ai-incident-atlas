@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       acao:
-        description: 'coletar: busca notícias novas. reagrupar: refaz incidentes e casos do acervo (cobra as comparações do Jev). revisar-papel: pergunta de novo só o papel da IA das notícias de agente'
+        description: 'coletar: busca notícias novas. reagrupar: refaz incidentes e casos do acervo (cobra as comparações do Jev). revisar-papel: pergunta de novo só o papel da IA das notícias de agente. revisar-pais: pergunta de novo só o país dos incidentes fora do mapa'
         type: choice
-        options: [coletar, reagrupar, revisar-papel]
+        options: [coletar, reagrupar, revisar-papel, revisar-pais]
         default: coletar
       maximo:
         description: 'Máximo de notícias novas nesta coleta'
@@ -42,7 +42,7 @@ jobs:
         run: pip install requests feedparser pandas
 
       - name: Coletar e classificar
-        if: github.event.inputs.acao != 'reagrupar' && github.event.inputs.acao != 'revisar-papel'
+        if: github.event.inputs.acao != 'reagrupar' && github.event.inputs.acao != 'revisar-papel' && github.event.inputs.acao != 'revisar-pais'
         env:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
           MAXIMO_NOTICIAS: ${{ github.event.inputs.maximo || '40' }}
@@ -60,6 +60,12 @@ jobs:
           TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
         run: python observatorio.py revisar-papel --sim
 
+      - name: Revisar o país
+        if: github.event.inputs.acao == 'revisar-pais'
+        env:
+          TYPESAFE_API_KEY: ${{ secrets.TYPESAFE_API_KEY }}
+        run: python observatorio.py revisar-pais --sim
+
       - name: Exportar o JSON do site
         run: python exportar.py site
 
@@ -75,6 +81,8 @@ jobs:
               git commit -m "dados: acervo reagrupado em $(date -u +%Y-%m-%d)"
             elif [ "${{ github.event.inputs.acao }}" = 'revisar-papel' ]; then
               git commit -m "dados: papel da IA revisado em $(date -u +%Y-%m-%d)"
+            elif [ "${{ github.event.inputs.acao }}" = 'revisar-pais' ]; then
+              git commit -m "dados: país revisado em $(date -u +%Y-%m-%d)"
             else
               git commit -m "dados: coleta automática de $(date -u +%Y-%m-%d)"
             fi
