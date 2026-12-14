@@ -93,7 +93,8 @@ Do mesmo jeito, `python observatorio.py revisar-pais` (ou a ação **revisar-pai
 país da organização atingida, para as notícias dos incidentes que ficaram sem país e fora do mapa.
 
 O `correcoes.csv` também corrige o país: deixe `papel` vazio e preencha `pais` com o código de
-`paises.py`, `global` ou `nao_informado` (que tira o incidente do mapa).
+`paises.py`, `global` ou `nao_informado` (que tira o incidente do mapa). Para juntar um
+incidente repetido a outro, ponha em `juntar_a` o link de uma notícia do incidente que deve ficar.
 
 ## Coleta automática
 

@@ -376,10 +376,30 @@ CORRECOES = PASTA / 'correcoes.csv'
 PAPEIS_DE_ATAQUE = ('agente_em_teste', 'agente_em_producao', 'ia_como_ferramenta', 'ataque_a_ia')
 
 
+def juntar_incidentes(con, url, url_destino):
+    """Passa o incidente da notícia `url` para dentro do incidente da notícia `url_destino`. O caso
+    vai junto, com as repercussões, quando não sobra nele nenhum outro incidente. Devolve quantas
+    notícias mudaram de incidente, ou None se uma das duas não está num incidente."""
+    achadas = [con.execute('SELECT incidente_id, caso_id FROM noticias WHERE url = ? AND incidente_id IS NOT NULL',
+                           (url_canonica(u),)).fetchone() for u in (url, url_destino)]
+    if None in achadas:
+        return None
+    (incidente, caso), (destino, caso_destino) = achadas
+    if incidente == destino:
+        return 0
+    mudadas = con.execute('UPDATE noticias SET incidente_id = ?, caso_id = ? WHERE incidente_id = ?',
+                          (destino, caso_destino, incidente)).rowcount
+    if not con.execute('SELECT 1 FROM noticias WHERE caso_id = ? AND incidente_id IS NOT NULL', (caso,)).fetchone():
+        con.execute('UPDATE noticias SET caso_id = ? WHERE caso_id = ?', (caso_destino, caso))
+    return mudadas
+
+
 def aplicar_correcoes(con, caminho=CORRECOES):
-    """Correções feitas à mão valem sobre a classificação do Jev. Cada linha corrige o papel, o
-    país ou os dois (o que ficar vazio não muda) do incidente inteiro a que a notícia pertence no momento, então sobrevivem a reagrupamentos e
-    reclassificações: a exportação as aplica de novo toda vez."""
+    """Correções feitas à mão valem sobre a classificação do Jev. Cada linha corrige o papel, o país
+    ou os dois (o que ficar vazio não muda) do incidente inteiro a que a notícia pertence no momento,
+    ou junta com `juntar_a` um incidente repetido a outro. As junções vêm primeiro, para o papel e o
+    país valerem para o incidente já junto. Sobrevivem a reagrupamentos e reclassificações: a
+    exportação as aplica de novo toda vez."""
     caminho = Path(caminho)
     if not caminho.exists():
         return 0
@@ -387,10 +407,19 @@ def aplicar_correcoes(con, caminho=CORRECOES):
         linhas = list(csv.DictReader(l for l in f if l.strip() and not l.lstrip().startswith('#')))
     alteradas = 0
     for n, l in enumerate(linhas, 1):
+        destino = (l.get('juntar_a') or '').strip()
+        if destino:
+            mudadas = juntar_incidentes(con, l.get('url') or '', destino)
+            if mudadas is None:
+                print(f'aviso: {caminho.name}, linha {n}: não deu para juntar, falta uma das notícias num incidente')
+            alteradas += mudadas or 0
+    for n, l in enumerate(linhas, 1):
         papel = (l.get('papel') or '').strip()
         pais = (l.get('pais') or '').strip()
         if not papel and not pais:
-            raise ValueError(f'{caminho.name}, linha {n}: falta o papel ou o país')
+            if (l.get('juntar_a') or '').strip():
+                continue
+            raise ValueError(f'{caminho.name}, linha {n}: falta o papel, o país ou juntar_a')
         if pais and pais not in OPCOES_PAIS:
             raise ValueError(f'{caminho.name}, linha {n}: país "{pais}" não existe (use o código de paises.py, '
                              'global ou nao_informado)')

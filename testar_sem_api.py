@@ -194,6 +194,21 @@ with patch('requests.post', side_effect=post_simulado), patch('requests.get', si
     ob.aplicar_correcoes(con_corr, arquivo)
     res.append(ok(ob.tabela_incidentes(con_corr).loc[inc_hf[0], 'pais'] == 'nao_informado',
                   'correção pode tirar o país de um incidente'))
+    outro = con_corr.execute('SELECT url, incidente_id, caso_id FROM noticias WHERE incidente_id IS NOT NULL '
+                             'AND caso_id != (SELECT caso_id FROM noticias WHERE url = ?)', (inc_hf[1],)).fetchone()
+    antes_juntar = len(ob.tabela_incidentes(con_corr))
+    total_caso = con_corr.execute('SELECT COUNT(*) FROM noticias WHERE caso_id = ?', (outro[2],)).fetchone()[0]
+    arquivo.write_text('url,papel,observacao,pais,juntar_a\n'
+                       f'{inc_hf[1]},,teste,bra,\n{outro[0]},,teste,,{inc_hf[1]}\n', encoding='utf-8')
+    ob.aplicar_correcoes(con_corr, arquivo)
+    tab = ob.tabela_incidentes(con_corr)
+    res.append(ok(len(tab) == antes_juntar - 1 and outro[1] not in tab.index and tab.loc[inc_hf[0], 'pais'] == 'bra',
+                  'juntar_a une dois incidentes, e a correção de país vale para o conjunto'))
+    res.append(ok(total_caso > 0 and not con_corr.execute('SELECT COUNT(*) FROM noticias WHERE caso_id = ?',
+                                                        (outro[2],)).fetchone()[0],
+                  'o caso que ficou sem incidentes vai junto, com as repercussões'))
+    ob.aplicar_correcoes(con_corr, arquivo)
+    res.append(ok(len(ob.tabela_incidentes(con_corr)) == antes_juntar - 1, 'aplicar a junção de novo não muda nada'))
     recusadas = 0
     for pais in ('marte', ''):                           # país inexistente; nem papel nem país
         arquivo.write_text(f'url,papel,observacao,pais\n{inc_hf[1]},,erro,{pais}\n', encoding='utf-8')

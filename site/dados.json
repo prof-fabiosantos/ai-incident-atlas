@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-14T18:13:40+00:00",
+ "gerado_em": "2026-12-14T18:18:24+00:00",
  "totais": {
-  "incidentes": 261,
-  "casos": 213,
+  "incidentes": 258,
+  "casos": 210,
   "noticias": 2067,
   "repercussoes": 91
  },
@@ -4458,6 +4458,12 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "DoorDash é hackeada com IA e expõe nomes, endereços e telefones - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFJTdTA0d2ZNaTRqTkZjYmEwNko4WTZkczVDWm9DSkpLQ3BjSDMtM2ViT3dQS3d2OW4tYUpwc21fLVE2ZXFoRmh2bGRiQlkzUWE1T1RkckNLYkhxZGRrZVhPbTVob2dCeThRQUZkRjJqYVdRdjRrcEFkd3ZLZGN6VndTSFhGQQ?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-04"
+    },
+    {
      "titulo": "AI-wielding crooks help themselves to DoorDash user data",
      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
      "fonte": "The Register (segurança)",
@@ -4778,30 +4784,6 @@
    ]
   },
   {
-   "id": 189,
-   "caso": 178,
-   "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.0,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-11-28",
-   "ultima": "2026-11-28",
-   "fontes": [
-    {
-     "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEFYalNCaWd1WGZCb1VHeWJ1bUExUG5fVnlyemF5NDd6X1cxb29ZR08yZjBETTVZWnNEeDZLbk53enE5b1pVZFAxaGhvcXNuakZrMU42WWVKU3FfdHA5c2RNZ3UxMlhINjFab3RvNjNCWXFsZnYtbDhDNTJ0UWM2cXJVaGh2OHNSYk9fWTI4X241c2Jab2pnaVkteEw3YXM?oc=5",
-     "fonte": "Startup Fortune",
-     "data": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": 242,
    "caso": 232,
    "titulo": "Hackers breach CIA using AI - NewsBytes",
@@ -5080,30 +5062,6 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjFQcHBHNjlqQjdOLXREaXN1azBlLTViSFkyOUREMlF5RjJDYnFTSkJ3WGctMkx1WDB3SEI5c3Fxc1ZJS2J1OUdUenp0ZjkwOFZhYkRnNml0U0czYVRHRTMwZFhLWUZIMXo2M1hMVkZwZk9DcnhsbUlUNjBwWHpqWjVKengyMmRwVnhmVjhtUUFDUGlwRnRQNkFNWU5fQQ?oc=5",
      "fonte": "OrcaRouter",
      "data": "2026-12-09"
-    }
-   ]
-  },
-  {
-   "id": 256,
-   "caso": 247,
-   "titulo": "DoorDash é hackeada com IA e expõe nomes, endereços e telefones - Pasquale Pillitteri",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.0,
-   "divergencia": false,
-   "confirmacao": "nao_confirmado",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-04",
-   "ultima": "2026-12-04",
-   "fontes": [
-    {
-     "titulo": "DoorDash é hackeada com IA e expõe nomes, endereços e telefones - Pasquale Pillitteri",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFJTdTA0d2ZNaTRqTkZjYmEwNko4WTZkczVDWm9DSkpLQ3BjSDMtM2ViT3dQS3d2OW4tYUpwc21fLVE2ZXFoRmh2bGRiQlkzUWE1T1RkckNLYkhxZGRrZVhPbTVob2dCeThRQUZkRjJqYVdRdjRrcEFkd3ZLZGN6VndTSFhGQQ?oc=5",
-     "fonte": "Pasquale Pillitteri",
-     "data": "2026-12-04"
     }
    ]
   },
@@ -5402,9 +5360,15 @@
    "pais": "usa",
    "pais_nome": "Estados Unidos",
    "numerico": "840",
-   "primeira": "2026-11-29",
-   "ultima": "2026-11-30",
+   "primeira": "2026-11-28",
+   "ultima": "2026-12-01",
    "fontes": [
+    {
+     "titulo": "College Board takes CSS Profile offline after hack it ties to AI tools - Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEFYalNCaWd1WGZCb1VHeWJ1bUExUG5fVnlyemF5NDd6X1cxb29ZR08yZjBETTVZWnNEeDZLbk53enE5b1pVZFAxaGhvcXNuakZrMU42WWVKU3FfdHA5c2RNZ3UxMlhINjFab3RvNjNCWXFsZnYtbDhDNTJ0UWM2cXJVaGh2OHNSYk9fWTI4X241c2Jab2pnaVkteEw3YXM?oc=5",
+     "fonte": "Startup Fortune",
+     "data": "2026-11-28"
+    },
     {
      "titulo": "College Board says hackers likely used AI to access student accounts - NPR",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUhKVzlmekh0dWt3VE5SWXM1SWpiRUxvRkJYbEExTkNtSzVTM3BTamFRa0FweERkdC1RdVRXWjhWVTRvTHJaWFh4bmkxTHR0R3k4TlJGcDVNR1FhXzl1MVp3S0xERXNvQnA5a00yek5TYUJiX2ROdGNDRU1jZ3VMRHVkUkNJbnVPeWpkNHJSV3RaNU44LW85MA?oc=5",
@@ -5434,6 +5398,12 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmN2ZktZcWZwWDI4SVNZSHBhTnpLS0xnMzJDVVlnb1lKdm9Xa2JaYWVrY1ZOazVWeFhZUWNySi1wUUVlalBEa004TGUwZWdYOEI5M1psUjhZNjRjVUQ4dkg3emFHc25XLVRjQzd4OFI1eGpIOGlZY05ydlc3M3pFWXhnNkdYZkhiZzcxTE5udlJmdnU3RURoQUQ5RVlzdkxRUmxVUGJYU0lYTmE1S25kME5hcGpGRGNycExrMmNrZ2MtSjBFaXRjNlQyWGFQcjA?oc=5",
      "fonte": "Inc.com",
      "data": "2026-11-30"
+    },
+    {
+     "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85a1RwUENzMHpYLUMwUjI4cy1KY2lkSDBKbW9ueHNRb05TdU5KcEVpTU5mb3Y0M2M0aTBvRGxkODkyUVdpcEtBTjZvMk5LWWZ4YXBfcnN0eTZidDIzSzhaMG1XeTNtbzBS?oc=5",
+     "fonte": "Futurism",
+     "data": "2026-12-01"
     }
    ]
   },
@@ -8632,30 +8602,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3Y3eGpxWmdIbGZwdURCbnlUc00xWXgtd3VITWxtU0x4Vzg3VmQ1ZXVneW50SG1wRXUzMEdQV3pmTUFyM1k2OXI3TmpsVUI1VjI1S0xuaUVUbW9FT1R1U0h4N1FLWVhQb05FdDdDZ1hPUnU4SFVIaTN3Ul9vN1ZXVHhuUE9ucFZVVnc?oc=5",
      "fonte": "CityNews Calgary",
      "data": "2026-09-24"
-    }
-   ]
-  },
-  {
-   "id": 197,
-   "caso": 184,
-   "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 1.1,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-01",
-   "ultima": "2026-12-01",
-   "fontes": [
-    {
-     "titulo": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers - Futurism",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85a1RwUENzMHpYLUMwUjI4cy1KY2lkSDBKbW9ueHNRb05TdU5KcEVpTU5mb3Y0M2M0aTBvRGxkODkyUVdpcEtBTjZvMk5LWWZ4YXBfcnN0eTZidDIzSzhaMG1XeTNtbzBS?oc=5",
-     "fonte": "Futurism",
-     "data": "2026-12-01"
     }
    ]
   },
