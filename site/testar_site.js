@@ -36,6 +36,11 @@ ok(semanas.length > 0 && semanas.every(s => /^\d{4}-\d{2}-\d{2}$/.test(s.semana)
 ok(semanas.reduce((s, x) => s + x.total, 0) === dados.incidentes.filter(i => i.primeira).length,
    'nenhum incidente se perde na série');
 ok(new Date(semanas[0].semana + 'T00:00:00Z').getUTCDay() === 1, 'semanas começam na segunda-feira');
+const ateDepois = a.porSemana([{ primeira: '2026-12-01' }], '2026-12-14T17:40:06+00:00');
+ok(ateDepois.map(s => s.semana + ':' + s.total).join() === '2026-11-30:1,2026-12-07:0,2026-12-14:0',
+   'a série vai até a semana da última coleta, com zero onde não há incidente');
+ok(a.porSemana([{ primeira: '2026-12-14' }], '2026-12-01T00:00:00+00:00').length === 1 && !a.porSemana([], '2026-12-14').length,
+   'a data da coleta não corta nem inventa semanas');
 
 const casos = a.agruparPorCaso(dados.incidentes);
 ok(casos.reduce((s, c) => s + c.incidentes.length, 0) === dados.incidentes.length, `agrupamento por caso (${casos.length} casos)`);

@@ -243,8 +243,9 @@ function inicioDaSemana(iso) {
   return d.toISOString().slice(0, 10);
 }
 
-/* Total por semana, separado também por categoria para as barras empilhadas. */
-function porSemana(incidentes) {
+/* Total por semana, separado também por categoria para as barras empilhadas. Com `ate` (a data da
+   última coleta), a série vai até aquela semana, mesmo que ela ainda não tenha incidente. */
+function porSemana(incidentes, ate = null) {
   const vazia = () => ({ total: 0, agentes: 0, hackers: 0, contra_ia: 0, outros: 0 });
   const mapa = new Map();
   incidentes.forEach((i) => {
@@ -259,7 +260,9 @@ function porSemana(incidentes) {
   if (!chaves.length) return [];
   const saida = [];
   const atual = new Date(chaves[0] + 'T00:00:00Z');
-  const fim = new Date(chaves[chaves.length - 1] + 'T00:00:00Z');
+  const ultima = chaves[chaves.length - 1];
+  const semanaAte = ate ? inicioDaSemana(ate.slice(0, 10)) : ultima;
+  const fim = new Date((semanaAte > ultima ? semanaAte : ultima) + 'T00:00:00Z');
   while (atual <= fim) {                   // semanas sem incidente entram como zero
     const chave = atual.toISOString().slice(0, 10);
     saida.push({ semana: chave, ...(mapa.get(chave) || vazia()) });
@@ -307,7 +310,7 @@ function iniciar() {
     montarVistas(estado, desenhar);
     montarFiltros(estado, desenhar);
     desenharMapa(estado, visiveis, dica, desenhar);
-    desenharTempo(porSemana(visiveis), estado.filtros.categoria);
+    desenharTempo(porSemana(visiveis, estado.dados.gerado_em), estado.filtros.categoria);
     desenharLista(estado, visiveis);
   }
 }
@@ -537,9 +540,9 @@ function desenharTempo(semanas, categoria = 'todas') {
     .append('title')
     .text((p) => t('dica_semana')(p.data.total, formatarData(p.data.semana)) + detalhe(p.data));
 
-  const passo = Math.ceil(semanas.length / 10);
+  const passo = Math.ceil(semanas.length / 10);   // contado do fim: a semana mais recente sempre tem data
   svg.append('g').attr('class', 'eixo').attr('transform', `translate(0,${altura - margem.baixo})`)
-    .call(d3.axisBottom(x).tickValues(semanas.filter((_, i) => i % passo === 0).map((s) => s.semana))
+    .call(d3.axisBottom(x).tickValues(semanas.filter((_, i) => (semanas.length - 1 - i) % passo === 0).map((s) => s.semana))
       .tickFormat(formatarEixo));
   svg.append('g').attr('class', 'eixo').attr('transform', `translate(${margem.esquerda},0)`)
     .call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('d')));

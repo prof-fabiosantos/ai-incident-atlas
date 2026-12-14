@@ -66,6 +66,12 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   ok(doc.querySelectorAll('.incidente').length === original.incidentes.length,
      `um bloco por incidente (${doc.querySelectorAll('.incidente').length})`);
   ok(doc.querySelectorAll('#tempo rect.barra').length > 0, 'linha do tempo desenhada');
+  const app = require(path.join(SITE, 'app.js'));
+  const semanas = app.porSemana(original.incidentes, original.gerado_em);
+  const rotulos = [...doc.querySelectorAll('#tempo .eixo')][0].querySelectorAll('.tick');
+  ok(rotulos[rotulos.length - 1].__data__ === semanas[semanas.length - 1].semana
+     && semanas[semanas.length - 1].semana >= app.inicioDaSemana(original.gerado_em.slice(0, 10)),
+     `a semana da última coleta está no eixo, com data (${rotulos[rotulos.length - 1].__data__})`);
   ok(doc.getElementById('gerado').textContent !== 'carregando…', 'data da última atualização preenchida');
   const interface_ = doc.body.cloneNode(true);       // os títulos das matérias podem dizer "caso"
   interface_.querySelectorAll('.titulo-incidente, .fontes').forEach((el) => el.remove());
