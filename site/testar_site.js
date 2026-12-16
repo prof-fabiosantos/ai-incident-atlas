@@ -36,6 +36,9 @@ ok(semanas.length > 0 && semanas.every(s => /^\d{4}-\d{2}-\d{2}$/.test(s.semana)
 ok(semanas.reduce((s, x) => s + x.total, 0) === dados.incidentes.filter(i => i.primeira).length,
    'nenhum incidente se perde na série');
 ok(new Date(semanas[0].semana + 'T00:00:00Z').getUTCDay() === 1, 'semanas começam na segunda-feira');
+ok(a.periodoDaSemana('2026-12-14', 'pt') === '14–20/12' && a.periodoDaSemana('2026-11-30', 'pt') === '30/11–06/12'
+   && a.periodoDaSemana('2026-12-14', 'en') === '12/14–20' && a.periodoDaSemana('2026-12-28', 'en') === '12/28–01/03',
+   'rótulo do eixo com o período da semana, de segunda a domingo');
 const ateDepois = a.porSemana([{ primeira: '2026-12-01' }], '2026-12-14T17:40:06+00:00');
 ok(ateDepois.map(s => s.semana + ':' + s.total).join() === '2026-11-30:1,2026-12-07:0,2026-12-14:0',
    'a série vai até a semana da última coleta, com zero onde não há incidente');

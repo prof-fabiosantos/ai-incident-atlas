@@ -1,3 +1,5 @@
+[hidden] { display: none !important; }   /* senão o display de .grupo e outros mostra o que devia sumir */
+
 :root {
   --fundo: #0d1117;
   --fundo-2: #131c26;

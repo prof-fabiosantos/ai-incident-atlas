@@ -553,9 +553,18 @@ function formatarData(iso) {                 // 2026-09-14 → 14/09/2026 ou 09/
   return idioma === 'pt' ? `${d}/${m}/${a}` : `${m}/${d}/${a}`;
 }
 
+/* A semana inteira, de segunda a domingo: 14–20/12, 30/11–06/12 (em inglês, 12/14–20, 11/30–12/06). */
+function periodoDaSemana(iso, lingua) {
+  const fim = new Date(iso + 'T00:00:00Z');
+  fim.setUTCDate(fim.getUTCDate() + 6);
+  const [, m1, d1] = iso.split('-');
+  const [, m2, d2] = fim.toISOString().slice(0, 10).split('-');
+  if (lingua === 'pt') return m1 === m2 ? `${d1}–${d2}/${m1}` : `${d1}/${m1}–${d2}/${m2}`;
+  return m1 === m2 ? `${m1}/${d1}–${d2}` : `${m1}/${d1}–${m2}/${d2}`;
+}
+
 function formatarEixo(iso) {
-  const [, m, d] = iso.split('-');
-  return idioma === 'pt' ? `${d}/${m}` : `${m}/${d}`;
+  return periodoDaSemana(iso, idioma);
 }
 
 function desenharLista(estado, visiveis) {
@@ -615,6 +624,6 @@ function desenharLista(estado, visiveis) {
 if (typeof document !== 'undefined') iniciar();
 if (typeof module !== 'undefined') {
   module.exports = { aplicarFiltros, contarPorPais, porSemana, agruparPorCaso, nivel,
-    inicioDaSemana, chaveNumerica, detectarIdioma, categoriaDe, ordenarIncidentes, categoriaDoEndereco, CATEGORIAS, TEXTOS,
+    inicioDaSemana, periodoDaSemana, chaveNumerica, detectarIdioma, categoriaDe, ordenarIncidentes, categoriaDoEndereco, CATEGORIAS, TEXTOS,
     definirIdioma: (i) => { idioma = i; }, idiomaAtual: () => idioma };
 }

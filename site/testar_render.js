@@ -44,6 +44,9 @@ function montar(dados, lingua) {
   global.topojson = topojson;
   dom.window.console = { error: (...a) => erros.push(a.join(' ')), log: () => {} };
   delete require.cache[require.resolve(path.join(SITE, 'app.js'))];
+  const estilo = dom.window.document.createElement('style');   // para conferir o que fica escondido de fato
+  estilo.textContent = fs.readFileSync(path.join(SITE, 'styles.css'), 'utf8');
+  dom.window.document.head.appendChild(estilo);
   require(path.join(SITE, 'app.js'));
   return { dom, doc: dom.window.document, erros };
 }
@@ -67,6 +70,9 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
      `um bloco por incidente (${doc.querySelectorAll('.incidente').length})`);
   ok(doc.querySelectorAll('#tempo rect.barra').length > 0, 'linha do tempo desenhada');
   const app = require(path.join(SITE, 'app.js'));
+  const grupoPais = doc.getElementById('grupo-pais');
+  ok(grupoPais.hidden && doc.defaultView.getComputedStyle(grupoPais).display === 'none',
+     'sem país escolhido, o filtro de país não aparece');
   const semanas = app.porSemana(original.incidentes, original.gerado_em);
   const rotulos = [...doc.querySelectorAll('#tempo .eixo')][0].querySelectorAll('.tick');
   ok(rotulos[rotulos.length - 1].__data__ === semanas[semanas.length - 1].semana
@@ -101,7 +107,9 @@ const clique = (dom, elemento) => elemento.dispatchEvent(new dom.window.MouseEve
   await espera(150);
   const depois = doc.querySelectorAll('.incidente').length;
   ok(depois < antes, `a lista encolheu ao clicar no país (${antes} para ${depois})`);
-  ok(!doc.getElementById('grupo-pais').hidden, 'apareceu o botão de limpar o país');
+  ok(!doc.getElementById('grupo-pais').hidden && doc.getElementById('limpar-pais').textContent.trim()
+     && doc.defaultView.getComputedStyle(doc.getElementById('grupo-pais')).display !== 'none',
+     'apareceu o botão de limpar o país, com o nome dele');
   clique(montado.dom, doc.getElementById('limpar-pais'));
   await espera(150);
   ok(doc.querySelectorAll('.incidente').length === antes, 'limpar o país traz a lista de volta');
