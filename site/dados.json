@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-14T18:30:25+00:00",
+ "gerado_em": "2026-12-16T07:03:53+00:00",
  "totais": {
-  "incidentes": 257,
-  "casos": 209,
-  "noticias": 2067,
+  "incidentes": 262,
+  "casos": 214,
+  "noticias": 2107,
   "repercussoes": 91
  },
  "incidentes": [
@@ -252,6 +252,12 @@
      "data": "2026-11-27"
     },
     {
+     "titulo": "Swiss AI Agent Cyberattacks Confirmed: Five Cases, Three Targeted Critical Infrastructure - Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcWdYdVUtXy1fdTZHMWZlX3JzT0VIVWdOdUdlZERTUDRodEloV01ESk9mUFNmSXBYNGFPTmZubk9wdHlhQjQ1Q0hIYy1CYkFzZzFobTdDRExhWS1CSjNNbVlIZ244b29FNklaS00zTXlTRWpsMmlvU2tpQnJzeExLSmJacW5qWnVSSDJKbDRwU0gwRVlNSWE1RVltR3RrTGVzQWtyUFlZWkNxMi1NYUN3dzI4UHRLWDhId1AwZWt4eHlWVjVOU0NTbnk5Q2dqQ1VReUo4Zk5ENnp1QQ?oc=5",
+     "fonte": "Tech Times",
+     "data": "2026-11-27"
+    },
+    {
      "titulo": "Switzerland’s first AI-agent hacks breached two infrastructure operators - Martin Cid Magazine",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlEtT3NOXzNEM3kzZVZaNV91alh2SjYzcXBPcGd1ZEZBeE54Ti10djMzLW16U2NvbnFQOTcxbEdqNThBVHA1aU93ZlAtcjNXckU4T3BIc1BnZ0tWdk42NS0ybjBCM0x0YjBFbllmM3JPcS1lRlo1OEIyZ01UOTdta3hLekE4QUlONldJbzFNTHZxQml5bHV6Y0YwZ1RTTmlOZWFFV2RGdDZCa3NwV0tZSmdpdw?oc=5",
      "fonte": "Martin Cid Magazine",
@@ -339,6 +345,12 @@
      "titulo": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
      "fonte": "The Hacker News",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "AI-Enabled Hackers Breach Canada's Export Control System - BankInfoSecurity",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTFkNDJfMThseUtFLXpoSDJfSlViQk1PNG9HajExSUhmV0xIajhVLV9pQldzaFpRT210V1BBakJ6U1ZDdlVkNlVJTXJBV1JKYk4tYXNXOV9EUWVsaXdaczJjaE16WHRmWjNuNlF5ak9VTVZFdjVCcVNaZWtUd0tFc2xKLTZlX09vQmVDaW0tSWl4bFlUWF9SQjhzcjE?oc=5",
+     "fonte": "BankInfoSecurity",
      "data": "2026-12-01"
     },
     {
@@ -699,7 +711,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-04",
-   "ultima": "2026-12-14",
+   "ultima": "2026-12-15",
    "fontes": [
     {
      "titulo": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
@@ -870,6 +882,12 @@
      "data": "2026-12-11"
     },
     {
+     "titulo": "NASA é hackeada com IA junto com 80 órgãos do governo dos EUA - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON21lbXlBVjc4a0hUUEp5a1Q4dHVmZVBXUG80Q1dETnVXekZXdlo2Y1hYd0RjOWRGNVRod1FWbEJkLW96T3VVOXVZcldNREZLdVh4TDNMc2xaN09CdmFza1BoeTFpMTdyOHFaRVJsQVZzY1hXdVNMd0RCb053emZOdmFDOXhzWW5CTnNxQ19yNWluUk1PX3c?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-12"
+    },
+    {
      "titulo": "Researchers say Chinese-speaking hackers used AI to breach 81 US government servers - Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa3pSSE1rRWZkWnhZNUUwQjVFSU5tZHFmMENYSHBxS0dYbmdvVGZqazBEOHlyUjJSejFmeUJIQ2R6Y1oxLVRReDVEaUR0Ty14ZnRFQWU3NGFQQXFPNDhnTlZaZlBiVkdTbjNpMGxEbnZIMEJCb0lIUzBBOElMU0hsaWFoMDV4TzhZRF9aczRn?oc=5",
      "fonte": "Crypto Briefing",
@@ -888,6 +906,12 @@
      "data": "2026-12-13"
     },
     {
+     "titulo": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+     "fonte": "Reuters",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "AI-Powered Hackers Reportedly Breach NASA and Nearly 80 US Agencies - أراجيك - Arageek",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVR6WVVOV2NLa0hYZlR6SHNEMGRtS3h6aUwxUFhOU3kwaXBEODNZcm5FODNxOGZzdlFPT3paWUZVMk55RHpCcmVQUzIyQ092SHR4aDhkM0xNUmFBYXpCS0N0VGN6QXlobGpmZHJ2QmxSTHZ6WFRwaGpJd1czSUFWNkkzblhwNTBRVENhWEdEa1lydTFXY1ZCQjV3?oc=5",
      "fonte": "أراجيك - Arageek",
@@ -898,6 +922,42 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEt2Rk9WSDhVSS00RTk5eXpOVGRvVHJZc09pZVZzQmdMaDMtUlpaZ1p3cjJ6aV8xUU12UWVZMjBlLUhPQXNaNG03SlU0ek52WDlzZXBMa0FXdDQyWW5TQUpYNTJCRlNYTjJJczgwXzdXN19ta0ptVXJ0ZVpuUFZPZUJqNFNrNGFpcHpBbzdBaW0yVVFMRFdZSDdQOHZqYjlsLWcw?oc=5",
      "fonte": "USA Herald",
      "data": "2026-12-14"
+    },
+    {
+     "titulo": "Hackers using AI managed to breach dozens of government servers within hours of Microsoft patching a newly discovered vulnerability. - The Verge",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVTNVRDBDMm1GZFhnR2hmbFJzT0NvTTJheGZyeWo3STgxMFpmWVhKVi03NEg4Rk9fZDhJemxnREMyZ3pRaWFsbExPdlVieHF3aDhPS3UzcW1EaVJiWWpQLU5PQi1XRUlwUU1weHRWM29nWWh2LWcyWXgxX3FhWmE1cHlpaS1NY1I0aFRTSG5hb01GdW5rdC1fbWprTnZHM2ZKRzNCWm56cktqSXpweG9IVXFtMWxHM0k4M1MwYndEcVM3blhDM0J2YUdBbDlhZVptTHlvUzcyZ0s2d25OX1NYNFVHYU14S25nYkdmTHh5VUdpT1RnRkRQb2tDbkRvc2lhX2UzcTRLXzFGb0tkV1ZXQUdkNTVLYXplVWdv?oc=5",
+     "fonte": "The Verge",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Hackers used AI to attack NASA and nearly 80 U.S. government agencies - Ukranews",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0h4UVBBNjhrYXkxb1d0cnI4QVI4aFQzVVd3MEhoN3Y1WlRXbU4zcmVvRHNXa3N1OThCZXVzaTF5dzJ3LUJqTS01SUZiRkNvcndycElPRFdUaXliVW9wb0FGbTR4ZWt3dElzWmxoMUQ5LVFnTUMwQUFNQ2FpM2FLT2FEZUUyZi1VZmRxbHliZzRDbkVJaDZQcFp2OVN1WVpIUjBJU2JyY05pS2hKbW5FbzBsQlZ4dkVlS0lRclFwRllNSnI40gHKAUFVX3lxTE9lRF9qTXlnenhNM25iQzBPcjYtSkFsU3NBbWNRdC1FZ1A4U1BsN09kWFhRY2FVRnFfODd0bDFpbl83TlBXbHl3a2RyeWRwWmEzM3V4S0ZqbFEySlQweDU4M0dYUXNlZ3FyNExXNFJjZHE3UEpONlF4N0ktVmpHZ1VhS2h3X0dpdnQxUHBxdV8zOWVpZmRVcG95WkhOOFNYSjZLOVdZc2FON0xkelVRc0ZFWE9PWk1KbGxzYVF6U0toLW95d3BCTW13bGc?oc=5",
+     "fonte": "Ukranews",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-powered hack hits NASA, Nevada nuclear test site and 80+ US agencies - 헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQk12MDg5OWpqQmIzaGxQSXpZeHJVb1NDdHEzRklYU1JpRnFKOGY4MTVFc2FRWXoxVmFXWWhtdVVVaHRxWmMxRUIyQjRxeG4tdzNvUTZB?oc=5",
+     "fonte": "헤럴드경제",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Two Hackers Using AI Breach Nearly 80 U.S. Government Agencies - The SOFX Report",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWlYSmpSRDFSQVc4SmRJWi0waGRtZ0lKRFR1LXRKNHU3aHd5TUZKVFY4UDdzcWVlZG13TG5QOWVmMHV5WEtXRHNPS2lNX2psZ1huUlpEdTQtWk1vYnRsU0djaHhTTzhnb3U0UGxPY0k1a2d0NzBJcDlkVXdnNm1pYmRaYXMzZGFaZlFF?oc=5",
+     "fonte": "The SOFX Report",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "AI hackers breach nearly 80 federal systems via Microsoft flaw - Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDJrQ1czSUw1TnRUeUZUZkVPLV9LRVJTVVEzRVY2Y1B5NTgyRUx5dllmOU9DaHQxMTJvVWZzc3BOZ2JIMW1Ed3pjTjI2SHhLb2JaUTdXSVVXV0w2UWdFSmdhNWNQUV9CaHI1MVEyWlg1NWxlcTZyVFhxU3JYYUx3Um5XSkR3VVk?oc=5",
+     "fonte": "Cybernews",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "AI-Powered Hackers Breach NASA, US Energy Department and Dozens of Government Agencies Using Critical Microsoft Vulnerability - LinkedIn",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlRnTmZJQVRyRGRvMDhJSjdkNjNrQU9DVkFLQWJlblpscFRzNWJYaERneHp0eEJzY0g1QU5xdk9SM01ncXMyZ0NRTl9sRGxMaTFJWFhsZTZDRUNORTdYUlBLVXpseG5YSjVPVUJ5WElJMWJ4bUFlbU5PRnlqOG1UeHFkd3ZZOEZnRGJwaFhtdkUxUQ?oc=5",
+     "fonte": "LinkedIn",
+     "data": "2026-12-15"
     }
    ]
   },
@@ -1156,6 +1216,36 @@
      "url": "https://www.darkreading.com/threat-intelligence/attackers-manipulate-ai-chatbots-mass-disinformation-phishing-campaign",
      "fonte": "Dark Reading",
      "data": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "caso": 258,
+   "titulo": "CERT.PT e Modat revelam ataque com IA a organismos públicos em Portugal - TechBit",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "prt",
+   "pais_nome": "Portugal",
+   "numerico": "620",
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "CERT.PT e Modat revelam ataque com IA a organismos públicos em Portugal - TechBit",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YMjRGMEFnUHotcDBzbFRkUFo5clJHVHpTUDF6T0Y2X2RaZ1hMaXZNUWhNS210WmpQSTN3VE9BeVZHUnh4cUFvRHVCQkE4V3FsbTFFWXNBX2Q5QndEZVE0YXlKQkpqYUhCOXJ2RWp4bWx2MjJlLUt6Si1ha2Y?oc=5",
+     "fonte": "TechBit",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Agente de inteligência artificial foi utilizado para atacar quatro organismos públicos portugueses - Expresso",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMHJRZkVVWXp6NXpaOG5oMkg2VEs2VG5tTnNBdTJKOWdWazhVNW9iSmhqVWl1NERxQVVEaVNZQXRPdXFXcDhqODBtMDNIbXlfZk1kOGNKSFpnS3FBdFEtRlhGaXJjUWJlWHZ4UUpRY19mRkFEXzdtVGFMeDVaWmRMV2JGNG9pVklVUWdxd0g5QW9EQXo0MEZIM1dOMlhhQ2xyZW82eGt0WW1lTHNpQXU1Qk44azRxWHhrUXNCZDR5T2lZSXNkZ212TDFOR0F3YUFncGtTVHMycFEwbnFjOWVTSG9jUmxvMjNOeTd2Qnp1V3A?oc=5",
+     "fonte": "Expresso",
+     "data": "2026-12-15"
     }
    ]
   },
@@ -2572,6 +2662,30 @@
      "url": "https://www.theregister.com/security/2026/10/08/shai-hulud-worm-makes-jump-to-ai-infrastructure-with-tensorlake-compromise/5302054",
      "fonte": "The Register (segurança)",
      "data": "2026-10-08"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "caso": 255,
+   "titulo": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models - Tom's Hardware",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-12",
+   "ultima": "2026-12-12",
+   "fontes": [
+    {
+     "titulo": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models - Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOTUw1clJNaHVoSE1heVdWRGpIMTI3dTdVbkpXYmtRTFk4Q0I4T2owOGNFd29MRFFPUnJSclloY0NmcXE4U1RhRTd4clRHaGVDZVlIRDFJM1pJd01tZm53LVd5TFZFLUl1LVY2ZGVXbU1xQ3RiODRtdHdwN01QY0FLNWJBMF9YVmhuRTVqc005cDZubGJjd2RHMGZLbFdVUnl1SXA3a3N0a1BiU0gyXzJCVmRhQXo0SkphbWxpMXFZd1FPS3RpWFllYjhYRG15RWZCX0o2X3gzUUhJelhONWxaazdEdWc0Q01HbVlRa0QwNEo5NlUzRlJOcTFLZ1pOeVpvWWZ5dEVyZUdUTWlDSmhhUkdGUXZKSzFJdkYxcTl2bWdSSzB3eHU2a3pVYWZDRkZiNlEtalowc1FVRTk5YldpN3N2ZjFGbmNMc2RRYkJZVEdoUnQySUJTVkxwMWZWekowT1pPR2hBdWZvVi1OSWNTNWhqektXMC1FbkZNdWUzM1JJaWZ4TkgwQXJNSmlOZ0ZCX09N?oc=5",
+     "fonte": "Tom's Hardware",
+     "data": "2026-12-12"
     }
    ]
   },
@@ -4658,6 +4772,30 @@
    ]
   },
   {
+   "id": 263,
+   "caso": 256,
+   "titulo": "Chainalysis: violação 'agêntica' expôs os tokens de todos os usuários - OrcaRouter",
+   "papel": "agente_em_producao",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "Chainalysis: violação 'agêntica' expôs os tokens de todos os usuários - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzJuUXQxUHZuZDM4VGVqb2llcEdFQTZnS3kzQVhET1FYc29EblBsanZLS01PeXpEeFRVcW1yNmV4RDVmS1hBVHpwWlhmTWhEcWlfM0VyTk01aWVsc3JVX080N3Y5bWpBRlZGQU5HeC1GakJXb29wYS0ycnFWaGxhQUZpSm5LY0kyMkJZblE1RlQ2SldndGpB?oc=5",
+     "fonte": "OrcaRouter",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
    "id": 258,
    "caso": 251,
    "titulo": "Grécia reforça segurança digital após ataque hacker com inteligência artificial - Gazeta do Povo",
@@ -5026,6 +5164,30 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkcyRVUtZWdoemxiVjVmT3V1RDhjajEwanlpaTBRSWhtQnhQWHJHMGJNdFV6Zm90ZE51WDFBY05WaTI1Wjg5TjZiZS03VXFQQXRHWWNtVnpLYWkyeFp3WnYxV1RSTl9zT25PQjREbWtITlFZWENaS3NQdUVxaHBodg?oc=5",
      "fonte": "Vietnam.vn",
      "data": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "caso": 257,
+   "titulo": "Agente de IA suspeito explora falha crítica no Citrix NetScaler e rouba configurações em seis horas - news.lavx.hu",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "Agente de IA suspeito explora falha crítica no Citrix NetScaler e rouba configurações em seis horas - news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWJLSU82ZW9ReDNPVWFtaU1nTDNyd29lNW9aWXVQZHF6eXlmekduTTM3d1I0SzM0T1E0UzVTLUZWTXM0MzdPU3VhWUppcThjeDg4VVVwWGx6VU5WLWk1VGFoblcyS1NxZFNycXBYTVB6UDg1ZXVvYWlfanNpUnI3cklkMXd5NzlINThrZkt4TllUOXV6SHFwZFNXSFY5ckdBSFZTVXgzTDF4UHl6NFk2VnpoMS1PNEkwMVJ2bnFEX0ZHeF9kVzUwbG96czd3N3c?oc=5",
+     "fonte": "news.lavx.hu",
+     "data": "2026-12-15"
     }
    ]
   },
@@ -7636,6 +7798,30 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzNNb0tLZUZydUx0UTVfb08wa1cwQUJneUJFNFE4QjNDRzdZRXFfa19ld0RzVlE1N3o2WUZQNEZYdmZ6WDE5T2dqNDdlemsyQ1pVWTlnNl9oV2lNdkkzbFRyb0liSU5FUmN0T18xbUM0aEJJNHJOSkhFMU50aUhGQ2FaWWRwZw?oc=5",
      "fonte": "SpaceMoney",
      "data": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "caso": 259,
+   "titulo": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach - AI Weekly",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach - AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2h1WmVFeFBSVW9HOVRfRW0zSGpqTVZkaW5XTm5FUnlzS0tFd0ZfY0JkZ2txaTI2YW1lR1dFN1R6WlFaZkVhcUJsMzFEb3FNSERfR1lpNXJFZTJDb0pfTFVOcEFNcVByV2k5MXA2RWh4dURVMDJEbV96MnVIa0RzYlNQc3pDVHNUa28tYUxyczNMMGZSUnI0ejNabDJoTWFCbE1ZR1Rn?oc=5",
+     "fonte": "AI Weekly",
+     "data": "2026-12-15"
     }
    ]
   },
