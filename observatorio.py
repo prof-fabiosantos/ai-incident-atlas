@@ -250,12 +250,20 @@ def item(url, titulo, resumo, fonte, publicada_em):
 
 
 # ------------------------------------------------------------------ coleta
+ESPERAS_LIMITE = (10, 30)   # segundos antes de repetir um pedido recusado por excesso (HTTP 429 ou 503)
+
+
 def coletar_rss(url_feed, nome_fonte=None):
-    try:
-        r = requests.get(url_feed, timeout=(10, 30), headers={'User-Agent': AGENTE})
-        r.raise_for_status()
-    except requests.RequestException as e:
-        raise FalhaExterna(f'{type(e).__name__}: {e}') from e
+    for espera in (*ESPERAS_LIMITE, None):
+        try:
+            r = requests.get(url_feed, timeout=(10, 30), headers={'User-Agent': AGENTE})
+            if r.status_code in (429, 503) and espera is not None:
+                time.sleep(espera)
+                continue
+            r.raise_for_status()
+            break
+        except requests.RequestException as e:
+            raise FalhaExterna(f'{type(e).__name__}: {e}') from e
     feed = feedparser.parse(r.content)
     if not feed.entries:
         # Alguns feeds trazem caracteres de controle inválidos. Tenta limpar antes de desistir.
@@ -280,6 +288,23 @@ def coletar_google_noticias(indice=0):
     url = (f'https://news.google.com/rss/search?q={quote(consulta + " when:30d")}'
            f'&hl={idioma}&gl={pais}&ceid={pais}:{idioma.split("-")[0]}')
     return coletar_rss(url)
+
+
+def coletar_tudo():
+    """Google Notícias e feeds. Uma fonte que falha vira aviso e não derruba as outras: o Google às
+    vezes recusa uma das buscas por excesso de pedidos. Devolve (itens, erros, descartados, lidas),
+    em que `lidas` conta as fontes que responderam."""
+    itens, erros = [], []
+    for i in range(len(CONSULTAS_NOTICIAS)):
+        if i:
+            time.sleep(2)                          # buscas seguidas demais é o que o Google recusa
+        try:
+            itens += coletar_google_noticias(i)
+        except FalhaExterna as e:
+            erros.append(f'Google Notícias, busca {i + 1}: {e}')
+    feeds, erros_feeds, descartados = coletar_feeds()
+    lidas = len(CONSULTAS_NOTICIAS) + len(FEEDS) - len(erros) - len(erros_feeds)
+    return itens + feeds, erros + erros_feeds, descartados, lidas
 
 
 def fala_de_ia(n):
@@ -873,11 +898,12 @@ if __name__ == '__main__':
     if comando == 'exemplo':
         itens = ler_csv()
     else:
-        itens = [n for i in range(len(CONSULTAS_NOTICIAS)) for n in coletar_google_noticias(i)]
-        feeds, erros, descartados = coletar_feeds()
-        itens += feeds
+        itens, erros, descartados, lidas = coletar_tudo()
         for e in erros:
             print('aviso:', e)
+        if not lidas:                              # nenhuma fonte respondeu: a falha tem de aparecer
+            print('Nenhuma fonte respondeu; nada foi coletado.')
+            sys.exit(1)
         print(f'{descartados} notícias dos feeds descartadas por não falarem de IA')
     maximo = int(os.environ.get('MAXIMO_NOTICIAS', 50))
     r = processar(con, chave, itens, maximo=maximo,

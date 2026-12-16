@@ -11,6 +11,7 @@ import sys
 import tempfile
 from pathlib import Path
 from unittest.mock import MagicMock, patch
+from urllib.parse import parse_qs, urlsplit
 
 PASTA = Path(__file__).parent
 BANCO_TESTE = Path(tempfile.mkdtemp()) / 'teste.db'
@@ -133,6 +134,24 @@ with patch('requests.post', side_effect=post_simulado), patch('requests.get', si
     res.append(ok(r['novas'] == 0 and chamadas == antes, 'segunda carga do exemplo não chamou o Jev'))
 
     print('3. Coleta de Google Notícias e GDELT')
+    recusas = {'n': 0}
+
+    def get_com_recusa(url, **kw):                 # o Google recusa a 1ª busca duas vezes e a 2ª sempre
+        r = get_simulado(url, **kw)
+        busca = parse_qs(urlsplit(url).query).get('q', [''])[0]
+        if 'news.google.com' in url and (busca.startswith(ob.CONSULTAS_NOTICIAS[1][0])
+                                         or (busca.startswith(ob.CONSULTAS_NOTICIAS[0][0]) and recusas['n'] < 2)):
+            recusas['n'] += busca.startswith(ob.CONSULTAS_NOTICIAS[0][0])
+            r.status_code = 429
+            r.raise_for_status.side_effect = ob.requests.HTTPError('429 Client Error: Too Many Requests')
+        return r
+    with patch('requests.get', side_effect=get_com_recusa), patch.object(ob.time, 'sleep') as dormiu:
+        todos, erros, _, lidas = ob.coletar_tudo()
+    res.append(ok(len(erros) == 1 and 'busca 2' in erros[0] and '429' in erros[0] and todos
+                  and lidas == len(ob.CONSULTAS_NOTICIAS) + len(ob.FEEDS) - 1,
+                  f'busca recusada pelo Google vira aviso e não derruba a coleta ({erros})'))
+    res.append(ok(recusas['n'] == 2 and any(c.args == (ob.ESPERAS_LIMITE[0],) for c in dormiu.call_args_list),
+                  'a busca recusada é repetida depois de uma pausa'))
     itens = ob.coletar_google_noticias() + ob.coletar_gdelt()
     r = ob.processar(con, 'chave-falsa', itens)
     res.append(ok(r['novas'] == 4, f"4 notícias novas: link com utm e duplicata entre fontes descartados ({r['novas']})"))
