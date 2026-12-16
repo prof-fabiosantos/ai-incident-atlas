@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T07:03:53+00:00",
+ "gerado_em": "2026-12-16T12:14:02+00:00",
  "totais": {
-  "incidentes": 262,
-  "casos": 214,
-  "noticias": 2107,
+  "incidentes": 268,
+  "casos": 220,
+  "noticias": 2147,
   "repercussoes": 91
  },
  "incidentes": [
@@ -152,30 +152,6 @@
    ]
   },
   {
-   "id": 259,
-   "caso": 252,
-   "titulo": "Ataque hacker com IA derruba sites do governo dos EUA - CNN Brasil",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.9,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-11",
-   "ultima": "2026-12-11",
-   "fontes": [
-    {
-     "titulo": "Ataque hacker com IA derruba sites do governo dos EUA - CNN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRFWGxQbG12dlBCUzFKSmROc3BtV05JWVZONEpMT3RPOUZqWWFmVUlkdXlhMEQ3MUZfSjRISEtnM29jUlViZ1cwT0xsMFdXdEdjZTlQSk9sNXBTaVNNV2NkV0Q5OTFFaXA3d0JLRGExR0RKdWdSWDdWWVpZbGRpeTBEYUJCdllKZnBReUJoZi1pMDRPNEZUTVRJV01EUQ?oc=5",
-     "fonte": "CNN Brasil",
-     "data": "2026-12-11"
-    }
-   ]
-  },
-  {
    "id": 156,
    "caso": 144,
    "titulo": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
@@ -262,6 +238,30 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlEtT3NOXzNEM3kzZVZaNV91alh2SjYzcXBPcGd1ZEZBeE54Ti10djMzLW16U2NvbnFQOTcxbEdqNThBVHA1aU93ZlAtcjNXckU4T3BIc1BnZ0tWdk42NS0ybjBCM0x0YjBFbllmM3JPcS1lRlo1OEIyZ01UOTdta3hLekE4QUlONldJbzFNTHZxQml5bHV6Y0YwZ1RTTmlOZWFFV2RGdDZCa3NwV0tZSmdpdw?oc=5",
      "fonte": "Martin Cid Magazine",
      "data": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "caso": 261,
+   "titulo": "Estado nos EUA declara emergência após ataques cibernéticos com IA - CNN Brasil",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-12",
+   "ultima": "2026-12-12",
+   "fontes": [
+    {
+     "titulo": "Estado nos EUA declara emergência após ataques cibernéticos com IA - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNE5MZkpTSnNFUVVFeHN5QmQ0a2ctUkVmdVpJZzY3Z0U5cjJHb05aWXBmak9CRVNWYzJueHAxUXVjcEJXN2k0TzRMQlpjYTV4YzFRNVRDS2ZaMzdhWW03eC02dkJxNzRPVnJNZHFNQjJod2ZQV1k0ODd0RnZtcGtVbk9pOUxPOFdocVozb3gybWlLRWhhenZwZ2U2Ymd1YlFiNHNmV3Z6blZVbGdnajkySUpqNFJaNmwtV2FraDFYdndjUUJXM3M1WmU3OVN3bmxJ?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-12"
     }
    ]
   },
@@ -354,6 +354,12 @@
      "data": "2026-12-01"
     },
     {
+     "titulo": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft - Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUZTWFZFNnZQU0s5Ml9fNzh1SmJVMG5COEU0Vmlzb1RyTXA3N1JwbUdkODEzMEpuWnphcUlNMW15N1hjcGl0MHI4RktXa3MwLWJJQmY0YnJTZUpFa3hmREY3c0FiZTllb3VpV1QwbzZmU1RJZXNmUjBUT1Rydk9WLTEwM3J6c2FjYlVFag?oc=5",
+     "fonte": "Decrypt",
+     "data": "2026-12-01"
+    },
+    {
      "titulo": "AI-enabled hackers breach Canada’s govt networks, export permit system - Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYklKZzFmQzFHWF9acl9ENTd6NUVaOW92WXBVdERVZFNKLUNrR01rOTBKRVhtOTQ5bXdyUmhtX2JhenRUc2xoWGVzcG1GMGJVLU1KY1RWd0JWYmJCZzN6UzBxTjFqSjVmOE5mWUJic3BwMWZaWXJ1T1VZcmg2RjdrSURLc21RMER2cHFBVlV3VlpBemRSUy0tT01VZFBkMkhJVXd4aElWN3YzMkJMNEhJOQ?oc=5",
      "fonte": "Türkiye Today",
@@ -423,6 +429,12 @@
      "titulo": "AI-Enabled Hackers Compromise 125,000 Files in Canadian Military Export System Breach - The SOFX Report",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHdfVHBnQUVMME8yRENPS1FxNW1CbDg0Mkx0eWZsdzBPTkM4U1JKYlJfSWV6TUMyRFc1YlM2RFlkak5ySnpSbmdUMEMyTWJtOG96dlo0N2JkdmRkdkZ4czU5dlVDMmVPeHpPUmlfY0tVNjhYQnNVOTZHbXc2cW1FaEgyeXRSdWRyYjYySHc3ejRJdk55T28wNW1wUll1Z3B5S0dUam9OLTRtQQ?oc=5",
      "fonte": "The SOFX Report",
+     "data": "2026-12-02"
+    },
+    {
+     "titulo": "Canada cyberattack: Prime Minister Mark Carney confirms government data breach involving AI-powered tools - Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGg4Q0UwN3ptVVloVUFFdFhJV2tUZ2lFcUh3YjM1T3FoMFNrWFk0VEYwd1JiNUFWNE1BdlFlQi1sMUFxYXhpc2QycmxZSDJmRnB2Y0ZSdkpmZEVWUFpSNmtOME5mRGpuZ3JSa0tQaE5NencyN0xqSWphRC0tNXVWampfNVBhd1ZIdmtxeTJleVdZUW9SdU5rNzRxRF9yVS10Y3RKOXkwMVlqcEJJXy1va3JaTGRIbnJyMG5tMkxiRzZOZmgzZVNSZmhBaXRQWTR0MUxFUkFoOVpMVzVLRVlCNnpSONIB6AFBVV95cUxPSjd4c2FhNms2c2Z4RUJfX3N0VTlJUHdjbGt6aHM2bkRIWk9TLWs5YnhVU1U0dTg2WDNCMFFsTUplOEg0VUxJRlJXWWtkNE1sejBNZV91MEl4NW1jOWcwRFBfcFFJU05JWGlqcG9ZVGZxQzBTS3h4a1N3UHcyS3JIX1k2ejdld2tRYW05QVhFU1FNNEFzZHBMSFItVjRKUU82YTRfS2JqZzNKcTY2QmZUYmtsUFBmTHpMXy1uY1hfV05EYzk3bWVNUUVfZTAyeVk4YjZWbWEtZVNCVlpVcWhvTjhLdHNpSDNJ?oc=5",
+     "fonte": "Firstpost",
      "data": "2026-12-02"
     }
    ]
@@ -500,6 +512,30 @@
    ]
   },
   {
+   "id": 271,
+   "caso": 264,
+   "titulo": "Two Hackers Breach U.S. Nuclear Labs With AI - 조선일보",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.5,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "Two Hackers Breach U.S. Nuclear Labs With AI - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3JDQWFGZkdEWkhMQWpPaHdBNHlZd1dzYkpNdTM3MTBQNFdLVXlwR3pIdTJVVVp1bVNTdDByUk8xMGJRSTBXOUplQW84ZnBBczVJYzNzNDgxcjVXWXc3eHI1Mjh0R181SGlRcmtCX2VDdmI3Mjk1eDZudXVWNDZzSlQyaU04dXlO?oc=5",
+     "fonte": "조선일보",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
    "id": 188,
    "caso": 177,
    "titulo": "TCE Weekly Roundup: AI Agents Breach Swiss Infrastructure - The Cyber Express",
@@ -572,137 +608,11 @@
    ]
   },
   {
-   "id": 53,
-   "caso": 35,
-   "titulo": "AI agent breaches Australian health database in first known government system hack - WKYC",
-   "papel": "agente_em_producao",
-   "gravidade": 3.3,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "aus",
-   "pais_nome": "Austrália",
-   "numerico": "036",
-   "primeira": "2026-09-28",
-   "ultima": "2026-09-28",
-   "fontes": [
-    {
-     "titulo": "AI agent breaches Australian health database in first known government system hack - WKYC",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWtkNHVyOTZWR29FbWFiWk1vUkFSUDJmcVJyS3MyNlZwOU1md2ZFQWJ0RUJKNG5VLVlHdlV2SnVZQmU5cnpReVI5X284dlpfbVRRNzlZcThyY05fRzBJRnVldlBqMlVwRFhWUVp3MkZsZV9VVVFhSDhVUlZHZE9qckNvM1REcmNUbnhUSGJpZXdSMDJHdnc0OFJieDRpdjA?oc=5",
-     "fonte": "WKYC",
-     "data": "2026-09-28"
-    }
-   ]
-  },
-  {
-   "id": 157,
-   "caso": 145,
-   "titulo": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records - CyberSecurityNews",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.3,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "outra",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-11-09",
-   "ultima": "2026-11-09",
-   "fontes": [
-    {
-     "titulo": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records - CyberSecurityNews",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93U1NlMkh6ZEw3SDZESG1OUWRjQnJSUTZQbUY5MXhIRU9OejdodzhHMUpwMTNfUEJzVW1jaXZad2RscXRqak9kWnVZdEoxUXVoTE1CRHJQNWF0VG1RVkRpN05ja0JhZUdncDhvOGpLOVJCX2wt0gF6QVVfeXFMTk5vOWVFdVh0RkpkTzhvWk55NnJNaVlwbEozQTVCWU1XVlZ6TlNyM2JjYjRJNThwSUR6VFREc3l2alUyU0ZYZ3hwYkJZdzVTbHVZczNzbC1OMXpBcTdnTEJ2OEtMSnRsWUtYQTdKZ1dUY1htU0pIRmpRMmc?oc=5",
-     "fonte": "CyberSecurityNews",
-     "data": "2026-11-09"
-    }
-   ]
-  },
-  {
-   "id": 187,
-   "caso": 175,
-   "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.2,
-   "divergencia": true,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-11-25",
-   "ultima": "2026-12-05",
-   "fontes": [
-    {
-     "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkpmendVYzNZNFpzdV9CTzRFc0ttcGl0Vms2UENrNXo4cmRvS1FWOXY3MFoxeklkQXhPcmt0Uklqc1pObFg0ZXE5c2pWamNzU1A0bFZPcS1hRmFFOURjOWRlcXU5ZzlBNVpkVlFISkdQZkdxbEFmUVU1YnF0Z2g5U2pCUEhORm9WaEpwRGhwbUIyQVRuTC1WVzhGbWxUU2QtcldtQTNTYTk1WXc5YjdYUlJlNk8wS3pFOVVDVGtOZGZ4b0daRGZvWUs4TG9Xa2lMaWNmNjBNYTRvRjZmU0lNZi1UandCUS1IeUdfdGxKRW9VamdLbUdMNHg5QdIBgAJBVV95cUxQT3cybk5ZSTlpMVdzeUwzTUkyRDdxNlZZVnRBWl9nMThFWS1keDRKNnRTeVcwS2ppMnpnZ2FqT1NGdW9iLThaRzNodmZ2blZ1SHpMazJ1UzJSLVRRaGNiQmZ5aEN4YlFyd1FwUE9wXzJ1NkRVNmpVT2g5NzhoZGVUem82YXNOcFRGYk1tWXNxRFE3WWtqdVBlOURXeXJtYy1yOWZodjExVjN0c1c5ZHZWd1BGdEVCVnZVQm1HSnFZRnNNaGRlUWh4dUkzc1p4UEY5LS1YeDU0ZjMzbTV5Y2lPNlQ1ZXFzbW9nblBuM3pXOFZIeGVrLWNYTzhZbWNZVmdm?oc=5",
-     "fonte": "The Times of India",
-     "data": "2026-11-25"
-    },
-    {
-     "titulo": "Hackers used AI to attack US intelligence agencies - Mezha",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ua0tYdGR3cmZHQ0k2X3BOQVF0elVQREppb2ZhTXNBcURJVS1XZlRBQW9XbkEzQ1dkcUFwYXpYUmo0T2tpZWd1Z2xtV3NaU1NkX0ZZLWFUWmFLSjJodnfSAWNBVV95cUxOXzhicEFaNGJiaWlNanpSSFRDTDY4a0JiQVJmMVNyQWlGSGdEOXIwc0djYmhSazBRZnkxZDV4S1JXMTF4Vy1JRFpFR2dldi1RNjN6QS1pcG5kRVZYYnprRjlJZ1U?oc=5",
-     "fonte": "Mezha",
-     "data": "2026-11-25"
-    },
-    {
-     "titulo": "Free AI Hacking Tool Artex Is Suspected in Breach of CIA Intelligence System - Startup Fortune",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWxiR2wwUmRWMUNjREJidk1RLXdtT2RkT3Z5YUVJXzU2S2ZHUXZlVHVyRHB5bExKOVhRQ2NMZlE1eW5NS0MxSjFDOExaanZnSUdvR29NdzZHZ2tzZE9ZV3gzN2hOTFIyV3VhV1c0cWtJTmpDZFdYZGQyY0ViU0pMeEp3bmh5ZUFVQkVlbXUzNE5DbWxQVVpHdkF5aW5pcDVCOEo2Zkhybw?oc=5",
-     "fonte": "Startup Fortune",
-     "data": "2026-11-25"
-    },
-    {
-     "titulo": "Hackers may have used AI tool to attack CIA and other US spy agencies - The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb2JCUkF3aG1vdG82Q3RETVlIWllWMW42amgzZjJNVDcyNE9kRGlGa0dNT3FGdzVEN0VJcU13cndqZ2hHZ0NGQ3hFTGVRRW93Z1BsdTdDbkNQUGluZW04MGljZnQ3U056bGJpTHE0TmVVMTBaZ3dpTndvWHJ1WlFuc09JRmktdldKUzRfVFN6M3JmQk0yVWlzYTc1MDIybWNoWENPbDZZRldMVHdlZ2IzVUFmUC1TUXo1dEVSaWR2blcxd096eUFLWHV4TkYzYkctUHgwMWZOa2FDeHJVb0xFUWhlSm40SmfSAewBQVVfeXFMTms4T3ZBV20td1lQbGFNZWJRVFVULXZqRTN0TzFJcjVtWVZFQURQR183VjhZS2c0YUxyYkNvbmhZdkVNelNydzJkbm9ieXk2LVE1LXNYcWxlT1dEN0NXZU1TaEphUWFRRmUxVGFFVG1SQ0gwVF9hUDhiSnZfTF91dEcwbjZ6eEsxLUFTM0xJWWlUMVBncmJxRjNqYWdIYmIyVWdRR2c3cEQ5NUJJbXc4WWJHSFJ3MHJCYTBEdlV4R1lWUlRpM2tXdm9IZDFhbmYzYjJHSC01VzBTcERJcHJxZzg2SEZEZzhkcDVYMEc?oc=5",
-     "fonte": "The Times of India",
-     "data": "2026-11-25"
-    },
-    {
-     "titulo": "'No Classified Networks Accessed' — CIA, ODNI and NGA Breached by Hackers Who May Have Used AI Hacking Tool ARTEX - Latin Times",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ic0gxTy1jMHJIV29VakNFeEI1dC0wR0hpNTFmMmFxakR2X2d3WU9Oa0JxdnRXeVhvM21Nc1lVMjBpc1BVM3NlZVhCMEhNZHpsOHIzbjdnQjhmWFMzbmdFVDRoZjhVSjRtNWZpejU0emdPeDBlWDQyQXljd0I?oc=5",
-     "fonte": "Latin Times",
-     "data": "2026-11-28"
-    },
-    {
-     "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1iMEtobkpmc2xYN2ZoYU9EcWlTSDJGekR6SUtKcFJPcnJWTEpYRDZKUS1NMlRPU1BkSVV4VGhHZUpkeVQ3ZW5RbG1aUW5HZ00yRDNsNExwTDRFVnBJQUhkUFJGYzd2S0VMVWxITmtBMnU2eUQyaDdVTTNBNDl4bjQtS3FhOHhIMmpTNThBVnVpb01RWHczSA?oc=5",
-     "fonte": "The Independent",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "China Linked Hackers Breach US Government Systems Using AI - cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1TVM4SHc1Q25YVFhMR0tFbWlqQkdYUHFKLWJWWGlxX09qZjdiN25pMGpERlJQeURIQmVoN216MTNvc2RJaFE4Y2Juanp0Qk5iLUNiTFhldFg1S3Y0UWZlTlFGb3I5d24tZjgw?oc=5",
-     "fonte": "cwibc.co.id",
-     "data": "2026-12-04"
-    },
-    {
-     "titulo": "China-Linked Hackers Used AI To Target FBI, US Govt Systems; Similar Cyberattacks Reported Globally - News18",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWNkUUQ1UW1Va09pMXdnS3hMY2o0cXQwcUZtVmJFME5fSDloR2VoSzF2MUhaVElsVjdwZzRHcmNHMTMyODJ1d2xtQlRMRUhWR09mZGRveUhma3lGRTRBYkJTdE9jazNYYnlwVDExeDFlYTFDZWZKd1lpT1ZCU0dMaFliX3NKTWZoYm1GTktpYjlTOWs4anV1UVdB0gGfAUFVX3lxTE9BWFVicXhGVUszRFFzWGprSGtFUk9XcXNrUkFLUEFDblVLUTBjeENKV182NzJjODJhVVA1OFNLVDQyTE5VcE5zcE94NnpaRXZPTURQSmhSU1lnd0hrR0lsRGR4dldOUWtQeVFxX00wV0hPbDB0dVg1U3oyQXAtUDQ4cllPaVR3S2xyNUJRTFd0RlpYZnlVck5YUG1RSnVDTQ?oc=5",
-     "fonte": "News18",
-     "data": "2026-12-05"
-    },
-    {
-     "titulo": "China-Linked Hackers Suspected Of Using AI To Breach US Government Agencies - BusinessToday Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUlIZnROTm8yUE1WdmdIQmFMR05SYU90WmJLcjJ1bnZ3Q3hjWktaUzlRLTBjcDhEUGhvZXNIU3BIelpTeHhJX1p5amR4d0U4Q3pCbHpvVXJGZnF5VkxrcDR1ckhZeElmSXZESGJCNkhTeExHNnF0TWxBX2puZXdBT2dFbFo1anF4MUlSUDJXdFpsVVJNbGVCMW4zRllDRXFWeHppRGhfWVdlLVBGMlFfMXpKalFoUXAtbkcxWQ?oc=5",
-     "fonte": "BusinessToday Malaysia",
-     "data": "2026-12-05"
-    },
-    {
-     "titulo": "Chinese Hackers Reportedly Used AI to Breach CIA and FBI Systems - Wide Open Country",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWNULWFQNUdybi1PQjFQR3hDTUQ5c0oxZVUxSnBabk14ZHV5SEFtZVAzWkl4ZUpWcHdtRG53UXp5WnI5VjVkNVdFSzA4aXZ0dkdkQ1o0b2RHcWJkWGR1dE1Zbm5hOW5EV0VkMXI5eVE0LXJPS3FoRmJKNEZnT1FUME5SelBmUGlDa3djZmZ3bmc0dEZGT3BRa3FOT3k?oc=5",
-     "fonte": "Wide Open Country",
-     "data": "2026-12-05"
-    }
-   ]
-  },
-  {
    "id": 228,
    "caso": 174,
-   "titulo": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say - CNN",
+   "titulo": "AI-powered hackers exploited one Microsoft flaw to strike 80+ U.S. organizations, NASA included - How-To Geek",
    "papel": "ia_como_ferramenta",
-   "gravidade": 3.2,
+   "gravidade": 3.3,
    "divergencia": true,
    "confirmacao": "imprensa",
    "empresa": "nao_informado",
@@ -711,7 +621,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-04",
-   "ultima": "2026-12-15",
+   "ultima": "2026-12-16",
    "fontes": [
     {
      "titulo": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
@@ -900,6 +810,12 @@
      "data": "2026-12-13"
     },
     {
+     "titulo": "Chinese-Speaking Hackers Breach US Government Servers Using AI Tools - MENAFN.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZG9uMnpmX0FsUnBSX2ZVMENlUTdWa2VCLThjYU1XWVhpeGw4dXJJbl9xRXZGR0oxc3kzanVoZWFlQUQ1SEsxMlpQeDhjWEYxaldjc1hBNDJNaGZzN1RaZDRwR3NOX1JRLWJKODlYbTJjMjgzYU1UZ1lRTWVwMUNsSXN3eGV3WlNaRjVTeWk3RWN3M01qbEprSEFDandZTnc?oc=5",
+     "fonte": "MENAFN.com",
+     "data": "2026-12-13"
+    },
+    {
      "titulo": "Hackers breach 81 US government servers in under 13 hours using AI - UkrMedia News",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJYU21CYkI3Vk5wcUkwbjZGNU94cGNuU1U2Y3hYeWtoZVNBUkJSeEFHYVZFSmp2dEwxNkxKUjc2cjJxZnp2MGNvNWRYMlhVbnREQXZsSFpXV0g4TVBVWWpsSlJkTThqRUtia3hzN1A1RFdId2lGSERQR1R6NENKUzZNdzc0bE1BU1FWQVBxYTFUZw?oc=5",
      "fonte": "UkrMedia News",
@@ -930,6 +846,36 @@
      "data": "2026-12-14"
     },
     {
+     "titulo": "AI-Powered Hackers Breach NASA and Nearly 80 US Agencies - SQ Magazine",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15aTBfVk1YS0IzOXRoYWxodkF6U3Boalc1NlpULXFfQ0xyWHpSYWd0dVZkejdqYkx2ZVVjN1hnTHdyQVlPV0hveXdtV0VBck8tOTFPV1o4TEJkZDRyZkRlaE9neXlDandZNDRRNQ?oc=5",
+     "fonte": "SQ Magazine",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "NASA está entre as 80 vítimas da nova onda de ataques hackers feitos com IA - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNclVoS09MdkhzNDVWWjZ4MVlPbkdnWThrbUFUbWJBajl6b2hBNnlmZFhSX1FhRGR2WlhTdEh5Q0ZaYVpQeUJjT19NdW1RLW45a0NEZHFHeGVHbHJxTHIzN19rcHRwdTJ6cVlRM3otUm1kMkhIR1hSMHVtUHk5c1Z0Q3l0Y3lOY2xRQWpnWmpKTTN5TWs2ZHRUak9PSHduN0R0VlBtTEJ6dTl6SjhyNndVUmxkSGhwRm9kMXN5bk5yaE1ZeUFlM2U2Q2RmZ2syV1RrMm1vcVhZVVEwYWl0?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA - G1",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmlGcFlxRjVWZ3NhZnBhNEYzTVd4cm50dmJuQW4zMkVaOHFBTEotc1gtc3FmVkIyNWdTNi1PWVdDcWRoUUhETFZ0c1hXS1loMlNJaE1YWmNWdkxGY295T1hDUWtyMm5hTEE3Z3JVdk9EQ0JxdTFhRW9OSVpDVWN6TTQ0NEUxdEF2ZEZ0NjMwVGVCX2VpM094NTVfUXhmV0c2RXVRTDZCTTM4ak1XeU4zU0ZOQTk0UdIBxAFBVV95cUxObkJsRVJ4d3gxM2VSNXlpeVhsMm51eXA3eTBaMF9fMEhxbnp1bzV0TENqWTVHdl9fbUZZTXVQVWhjemQ4VExRb3ZVZ1FVTDJMUlMxSGYzR2V6QVhJcjdIQ0hmMU0tMEhZbDFPVmtqbFlzT0xOeVdLazJPRnNsZVFDQU0xcXpFSVFIb0ZtQUI1UXFBSzRKOE5FMGw2UDN1Nk1icDdKXzhhdk1ja0t0dFBraFBMLXBHUWh2eVZXamFxeC01R1F1?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IOGRFa1djOC1jM29vT0xZMEN4QWI2V2J4Q05tblhNRVNaVkpObU5hZFJUazhiVXJlREdqM3RMOEwySER6SC1DUkgzNTRLVHZyS3ZwdElWZWNObjRqMjd5T0tVRlFXNlBvZ3BXYXBDWFdYaXNuRWdYekw2NElMZ9IBgwFBVV95cUxPaEczRG1JbXpOVWhCVzNrWWZhVVBkazNBTGVjcWMtUjkweXc1V3hNbmRtU1NUcV9Xd013UkF1Zk83aklVR2FfTmQ5SFU2MGVoMEh2eTA4alhLSzFaczNHcTg0aTZobGlYd3lacHhzaFdPSGozSHE5TEtvMElVZEprQ3B3Zw?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-powered hackers exploited one Microsoft flaw to strike 80+ U.S. organizations, NASA included - How-To Geek",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN2pMaUhSdDloV0RHLXNweFJ4bDdZb3pnV1MxUEU1SnY5a2xRalBzR0xfSkkweTloY1pGaWh6bkZiRlpTdHlzODVjOWVmTFJXSktLVXJfZGJvdjBsS2xRck5PeE9TQURVc29GR014OW9RSDl3MXo4N2NvZ0JtNmVDN1llaDk1Q0xiNl9zYmFpSi1zYVp3VzhJZlIteVFRNTExaDR4aEduTW9mTUVMWG9QaFZCdzFOMWRzWXBOVQ?oc=5",
+     "fonte": "How-To Geek",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "Hackers used AI to attack NASA and nearly 80 U.S. government agencies - Ukranews",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0h4UVBBNjhrYXkxb1d0cnI4QVI4aFQzVVd3MEhoN3Y1WlRXbU4zcmVvRHNXa3N1OThCZXVzaTF5dzJ3LUJqTS01SUZiRkNvcndycElPRFdUaXliVW9wb0FGbTR4ZWt3dElzWmxoMUQ5LVFnTUMwQUFNQ2FpM2FLT2FEZUUyZi1VZmRxbHliZzRDbkVJaDZQcFp2OVN1WVpIUjBJU2JyY05pS2hKbW5FbzBsQlZ4dkVlS0lRclFwRllNSnI40gHKAUFVX3lxTE9lRF9qTXlnenhNM25iQzBPcjYtSkFsU3NBbWNRdC1FZ1A4U1BsN09kWFhRY2FVRnFfODd0bDFpbl83TlBXbHl3a2RyeWRwWmEzM3V4S0ZqbFEySlQweDU4M0dYUXNlZ3FyNExXNFJjZHE3UEpONlF4N0ktVmpHZ1VhS2h3X0dpdnQxUHBxdV8zOWVpZmRVcG95WkhOOFNYSjZLOVdZc2FON0xkelVRc0ZFWE9PWk1KbGxzYVF6U0toLW95d3BCTW13bGc?oc=5",
      "fonte": "Ukranews",
@@ -948,6 +894,18 @@
      "data": "2026-12-15"
     },
     {
+     "titulo": "AI-Powered Hackers Exploit Microsoft IIS Vulnerability to Breach NASA and 80 U.S. Government Agencies - Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zdjNROG1raFRMZ25Wcko3Sm1RMk1HYW42ZUhobmtnOV92SUp1SzBibVh6Ylc5VEZmNlk4bjhOdjJMT1VqamdyS2hqd0dEZ3htQm5kOC1oSVVucXFmTWtNZ0M2cTBhSV810gFoQVVfeXFMTzN2M1E4bWtoVExnblZySjdKbVEyTUdhbjZlSGhua2c5X3ZJSnVLMGJtWHpiVzlURmY2WThuOE52MkxPVWpqZ3JLaGp3R0RneG1CbmQ4LWhJVW5xcWZNa01nQzZxMGFJXzU?oc=5",
+     "fonte": "Cyber Press",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Two Hackers Used AI to Break Into NASA and a U.S. Nuclear Lab Through One Flaw - Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSC1SeURra1RQajdMd1hlYnUydFc1TE5CYmhtZTRvTUJidEl1Z2drVEt3eW9YWkotQVhnT29rS0pSMHRSTU40dnJrNVpzdjhJQnNKQXR3N2RiTXhESnRsRXA1ZFJWNF9NVm1ycFRoQ1V2RTZNY1c1REZuUDhXZnM3NTNGXzUtTjRtZUNOa1RSZ1VvektacFlSdUUxSWRzdG5hcWkzVUtuY1dSSmJSUEZ4MXJVNVB5VF84Nzh1Tg?oc=5",
+     "fonte": "Around Prague",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "AI hackers breach nearly 80 federal systems via Microsoft flaw - Cybernews",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbDJrQ1czSUw1TnRUeUZUZkVPLV9LRVJTVVEzRVY2Y1B5NTgyRUx5dllmOU9DaHQxMTJvVWZzc3BOZ2JIMW1Ed3pjTjI2SHhLb2JaUTdXSVVXV0w2UWdFSmdhNWNQUV9CaHI1MVEyWlg1NWxlcTZyVFhxU3JYYUx3Um5XSkR3VVk?oc=5",
      "fonte": "Cybernews",
@@ -958,6 +916,144 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlRnTmZJQVRyRGRvMDhJSjdkNjNrQU9DVkFLQWJlblpscFRzNWJYaERneHp0eEJzY0g1QU5xdk9SM01ncXMyZ0NRTl9sRGxMaTFJWFhsZTZDRUNORTdYUlBLVXpseG5YSjVPVUJ5WElJMWJ4bUFlbU5PRnlqOG1UeHFkd3ZZOEZnRGJwaFhtdkUxUQ?oc=5",
      "fonte": "LinkedIn",
      "data": "2026-12-15"
+    },
+    {
+     "titulo": "AI-powered hackers breach 81 US government servers in under 13 hours, hitting NASA and energy agencies - India Weekly",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1ptdDA1N3JTVTJpWk9LcVNSS3BDWWVhb01WYWo0SzJRaTM5M3RuVnU0YW12bzBudExiNDdfMThIZ0tiN05RVnpkM0VKOFcydHl6WTNjZUlEd0ZrY1drSDBmcFdtdTZWOW5TNTRpdWN4NmtBZnp0ZHFhM1UyTUFkZWJjaWxZTHg0ZUY4WE03RDE0RWFxeHM0dlRZS2ItSFo0RmIxRmdyUGRaVTJRdkUySHJnWXRzT2toUUJtOEZoV2hkRTd5X2RSeWhB?oc=5",
+     "fonte": "India Weekly",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "AI-Powered Hackers Exploit Microsoft IIS Flaw to Breach NASA and 80 US Government Agencies - GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UY1lMNjFhT25oTDFXQksteU84dTlnZV9JU0pFaEpfXzVuWm1BV3BuUDJKOHR1Y1dBeHpDMEE0bXRyMnVRYUZLdG5JaDFMMkVpSnBiRWJZMlZVbXpBX1d2SXBYYnpFVzTSAWxBVV95cUxQZWZPU2xBNlduVGR1bGdUb2Z0dk1idHFXbnZQLXhUNDhlN3FtRHFnWmlLaTA4d19RVlgwRkt1MnJXUE5KVDl6REZzMGw1M1k4NWpLNVdMSFQyU3VVOFBtQktvSktPVk1DTkFJVkU?oc=5",
+     "fonte": "GBHackers News",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "caso": 35,
+   "titulo": "AI agent breaches Australian health database in first known government system hack - WKYC",
+   "papel": "agente_em_producao",
+   "gravidade": 3.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "aus",
+   "pais_nome": "Austrália",
+   "numerico": "036",
+   "primeira": "2026-09-28",
+   "ultima": "2026-09-28",
+   "fontes": [
+    {
+     "titulo": "AI agent breaches Australian health database in first known government system hack - WKYC",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWtkNHVyOTZWR29FbWFiWk1vUkFSUDJmcVJyS3MyNlZwOU1md2ZFQWJ0RUJKNG5VLVlHdlV2SnVZQmU5cnpReVI5X284dlpfbVRRNzlZcThyY05fRzBJRnVldlBqMlVwRFhWUVp3MkZsZV9VVVFhSDhVUlZHZE9qckNvM1REcmNUbnhUSGJpZXdSMDJHdnc0OFJieDRpdjA?oc=5",
+     "fonte": "WKYC",
+     "data": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "caso": 145,
+   "titulo": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records - CyberSecurityNews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-09",
+   "ultima": "2026-11-09",
+   "fontes": [
+    {
+     "titulo": "Jailbroken DeepSeek AI Agent Breaches European Telecom and Accesses Millions of Patient Records - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93U1NlMkh6ZEw3SDZESG1OUWRjQnJSUTZQbUY5MXhIRU9OejdodzhHMUpwMTNfUEJzVW1jaXZad2RscXRqak9kWnVZdEoxUXVoTE1CRHJQNWF0VG1RVkRpN05ja0JhZUdncDhvOGpLOVJCX2wt0gF6QVVfeXFMTk5vOWVFdVh0RkpkTzhvWk55NnJNaVlwbEozQTVCWU1XVlZ6TlNyM2JjYjRJNThwSUR6VFREc3l2alUyU0ZYZ3hwYkJZdzVTbHVZczNzbC1OMXpBcTdnTEJ2OEtMSnRsWUtYQTdKZ1dUY1htU0pIRmpRMmc?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "caso": 175,
+   "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.2,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-11-25",
+   "ultima": "2026-12-05",
+   "fontes": [
+    {
+     "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkpmendVYzNZNFpzdV9CTzRFc0ttcGl0Vms2UENrNXo4cmRvS1FWOXY3MFoxeklkQXhPcmt0Uklqc1pObFg0ZXE5c2pWamNzU1A0bFZPcS1hRmFFOURjOWRlcXU5ZzlBNVpkVlFISkdQZkdxbEFmUVU1YnF0Z2g5U2pCUEhORm9WaEpwRGhwbUIyQVRuTC1WVzhGbWxUU2QtcldtQTNTYTk1WXc5YjdYUlJlNk8wS3pFOVVDVGtOZGZ4b0daRGZvWUs4TG9Xa2lMaWNmNjBNYTRvRjZmU0lNZi1UandCUS1IeUdfdGxKRW9VamdLbUdMNHg5QdIBgAJBVV95cUxQT3cybk5ZSTlpMVdzeUwzTUkyRDdxNlZZVnRBWl9nMThFWS1keDRKNnRTeVcwS2ppMnpnZ2FqT1NGdW9iLThaRzNodmZ2blZ1SHpMazJ1UzJSLVRRaGNiQmZ5aEN4YlFyd1FwUE9wXzJ1NkRVNmpVT2g5NzhoZGVUem82YXNOcFRGYk1tWXNxRFE3WWtqdVBlOURXeXJtYy1yOWZodjExVjN0c1c5ZHZWd1BGdEVCVnZVQm1HSnFZRnNNaGRlUWh4dUkzc1p4UEY5LS1YeDU0ZjMzbTV5Y2lPNlQ1ZXFzbW9nblBuM3pXOFZIeGVrLWNYTzhZbWNZVmdm?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Hackers used AI to attack US intelligence agencies - Mezha",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ua0tYdGR3cmZHQ0k2X3BOQVF0elVQREppb2ZhTXNBcURJVS1XZlRBQW9XbkEzQ1dkcUFwYXpYUmo0T2tpZWd1Z2xtV3NaU1NkX0ZZLWFUWmFLSjJodnfSAWNBVV95cUxOXzhicEFaNGJiaWlNanpSSFRDTDY4a0JiQVJmMVNyQWlGSGdEOXIwc0djYmhSazBRZnkxZDV4S1JXMTF4Vy1JRFpFR2dldi1RNjN6QS1pcG5kRVZYYnprRjlJZ1U?oc=5",
+     "fonte": "Mezha",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Free AI Hacking Tool Artex Is Suspected in Breach of CIA Intelligence System - Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWxiR2wwUmRWMUNjREJidk1RLXdtT2RkT3Z5YUVJXzU2S2ZHUXZlVHVyRHB5bExKOVhRQ2NMZlE1eW5NS0MxSjFDOExaanZnSUdvR29NdzZHZ2tzZE9ZV3gzN2hOTFIyV3VhV1c0cWtJTmpDZFdYZGQyY0ViU0pMeEp3bmh5ZUFVQkVlbXUzNE5DbWxQVVpHdkF5aW5pcDVCOEo2Zkhybw?oc=5",
+     "fonte": "Startup Fortune",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "Hackers may have used AI tool to attack CIA and other US spy agencies - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb2JCUkF3aG1vdG82Q3RETVlIWllWMW42amgzZjJNVDcyNE9kRGlGa0dNT3FGdzVEN0VJcU13cndqZ2hHZ0NGQ3hFTGVRRW93Z1BsdTdDbkNQUGluZW04MGljZnQ3U056bGJpTHE0TmVVMTBaZ3dpTndvWHJ1WlFuc09JRmktdldKUzRfVFN6M3JmQk0yVWlzYTc1MDIybWNoWENPbDZZRldMVHdlZ2IzVUFmUC1TUXo1dEVSaWR2blcxd096eUFLWHV4TkYzYkctUHgwMWZOa2FDeHJVb0xFUWhlSm40SmfSAewBQVVfeXFMTms4T3ZBV20td1lQbGFNZWJRVFVULXZqRTN0TzFJcjVtWVZFQURQR183VjhZS2c0YUxyYkNvbmhZdkVNelNydzJkbm9ieXk2LVE1LXNYcWxlT1dEN0NXZU1TaEphUWFRRmUxVGFFVG1SQ0gwVF9hUDhiSnZfTF91dEcwbjZ6eEsxLUFTM0xJWWlUMVBncmJxRjNqYWdIYmIyVWdRR2c3cEQ5NUJJbXc4WWJHSFJ3MHJCYTBEdlV4R1lWUlRpM2tXdm9IZDFhbmYzYjJHSC01VzBTcERJcHJxZzg2SEZEZzhkcDVYMEc?oc=5",
+     "fonte": "The Times of India",
+     "data": "2026-11-25"
+    },
+    {
+     "titulo": "'No Classified Networks Accessed' — CIA, ODNI and NGA Breached by Hackers Who May Have Used AI Hacking Tool ARTEX - Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ic0gxTy1jMHJIV29VakNFeEI1dC0wR0hpNTFmMmFxakR2X2d3WU9Oa0JxdnRXeVhvM21Nc1lVMjBpc1BVM3NlZVhCMEhNZHpsOHIzbjdnQjhmWFMzbmdFVDRoZjhVSjRtNWZpejU0emdPeDBlWDQyQXljd0I?oc=5",
+     "fonte": "Latin Times",
+     "data": "2026-11-28"
+    },
+    {
+     "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNem1iMEtobkpmc2xYN2ZoYU9EcWlTSDJGekR6SUtKcFJPcnJWTEpYRDZKUS1NMlRPU1BkSVV4VGhHZUpkeVQ3ZW5RbG1aUW5HZ00yRDNsNExwTDRFVnBJQUhkUFJGYzd2S0VMVWxITmtBMnU2eUQyaDdVTTNBNDl4bjQtS3FhOHhIMmpTNThBVnVpb01RWHczSA?oc=5",
+     "fonte": "The Independent",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China Linked Hackers Breach US Government Systems Using AI - cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1TVM4SHc1Q25YVFhMR0tFbWlqQkdYUHFKLWJWWGlxX09qZjdiN25pMGpERlJQeURIQmVoN216MTNvc2RJaFE4Y2Juanp0Qk5iLUNiTFhldFg1S3Y0UWZlTlFGb3I5d24tZjgw?oc=5",
+     "fonte": "cwibc.co.id",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-Linked Hackers Used AI To Target FBI, US Govt Systems; Similar Cyberattacks Reported Globally - News18",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWNkUUQ1UW1Va09pMXdnS3hMY2o0cXQwcUZtVmJFME5fSDloR2VoSzF2MUhaVElsVjdwZzRHcmNHMTMyODJ1d2xtQlRMRUhWR09mZGRveUhma3lGRTRBYkJTdE9jazNYYnlwVDExeDFlYTFDZWZKd1lpT1ZCU0dMaFliX3NKTWZoYm1GTktpYjlTOWs4anV1UVdB0gGfAUFVX3lxTE9BWFVicXhGVUszRFFzWGprSGtFUk9XcXNrUkFLUEFDblVLUTBjeENKV182NzJjODJhVVA1OFNLVDQyTE5VcE5zcE94NnpaRXZPTURQSmhSU1lnd0hrR0lsRGR4dldOUWtQeVFxX00wV0hPbDB0dVg1U3oyQXAtUDQ4cllPaVR3S2xyNUJRTFd0RlpYZnlVck5YUG1RSnVDTQ?oc=5",
+     "fonte": "News18",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "China-Linked Hackers Suspected Of Using AI To Breach US Government Agencies - BusinessToday Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUlIZnROTm8yUE1WdmdIQmFMR05SYU90WmJLcjJ1bnZ3Q3hjWktaUzlRLTBjcDhEUGhvZXNIU3BIelpTeHhJX1p5amR4d0U4Q3pCbHpvVXJGZnF5VkxrcDR1ckhZeElmSXZESGJCNkhTeExHNnF0TWxBX2puZXdBT2dFbFo1anF4MUlSUDJXdFpsVVJNbGVCMW4zRllDRXFWeHppRGhfWVdlLVBGMlFfMXpKalFoUXAtbkcxWQ?oc=5",
+     "fonte": "BusinessToday Malaysia",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Chinese Hackers Reportedly Used AI to Breach CIA and FBI Systems - Wide Open Country",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWNULWFQNUdybi1PQjFQR3hDTUQ5c0oxZVUxSnBabk14ZHV5SEFtZVAzWkl4ZUpWcHdtRG53UXp5WnI5VjVkNVdFSzA4aXZ0dkdkQ1o0b2RHcWJkWGR1dE1Zbm5hOW5EV0VkMXI5eVE0LXJPS3FoRmJKNEZnT1FUME5SelBmUGlDa3djZmZ3bmc0dEZGT3BRa3FOT3k?oc=5",
+     "fonte": "Wide Open Country",
+     "data": "2026-12-05"
     }
    ]
   },
@@ -1220,6 +1316,30 @@
    ]
   },
   {
+   "id": 272,
+   "caso": 265,
+   "titulo": "Ataque hacker feito com IA afeta a Nasa e outras empresas nos Estados Unidos - Times Brasil | CNBC",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Ataque hacker feito com IA afeta a Nasa e outras empresas nos Estados Unidos - Times Brasil | CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWJQdWRPUjA0NmsxWnJjamFodEd3TnFqcV9aMEhMQVFWbUNORXdxY2RRa3lOMGgtTUVhNWgtcDF4M21md1NTeHRybndNYlM4bTdlV0k3TkFLemhvTFR3QjZiSjBTZVlZUFV3c1hBSS05U05HZGRHRm5nSmVURjdzODVWaXNtUTNuc08yZWdPQjBJUFIwODJlQ0I3X0VMNngtOUNsLWZjbUs?oc=5",
+     "fonte": "Times Brasil | CNBC",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
    "id": 265,
    "caso": 258,
    "titulo": "CERT.PT e Modat revelam ataque com IA a organismos públicos em Portugal - TechBit",
@@ -1233,7 +1353,7 @@
    "pais_nome": "Portugal",
    "numerico": "620",
    "primeira": "2026-12-15",
-   "ultima": "2026-12-15",
+   "ultima": "2026-12-16",
    "fontes": [
     {
      "titulo": "CERT.PT e Modat revelam ataque com IA a organismos públicos em Portugal - TechBit",
@@ -1246,6 +1366,42 @@
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMHJRZkVVWXp6NXpaOG5oMkg2VEs2VG5tTnNBdTJKOWdWazhVNW9iSmhqVWl1NERxQVVEaVNZQXRPdXFXcDhqODBtMDNIbXlfZk1kOGNKSFpnS3FBdFEtRlhGaXJjUWJlWHZ4UUpRY19mRkFEXzdtVGFMeDVaWmRMV2JGNG9pVklVUWdxd0g5QW9EQXo0MEZIM1dOMlhhQ2xyZW82eGt0WW1lTHNpQXU1Qk44azRxWHhrUXNCZDR5T2lZSXNkZ212TDFOR0F3YUFncGtTVHMycFEwbnFjOWVTSG9jUmxvMjNOeTd2Qnp1V3A?oc=5",
      "fonte": "Expresso",
      "data": "2026-12-15"
+    },
+    {
+     "titulo": "Agente de IA ataca organismos públicos portugueses com “truques velhos” e consegue dados de 170.328 utilizadores - SIC Notícias",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSmxIemxJTFcyV2hvUjNtYXFEZUkzb3pmMmJPNTRrSldDdzhaQmZmNTFucV8zZkN5WUNLb3lhNHhwOGNqZTRaUFJMcFRxbzMyTlpPcVl2a1lKT2w0SkRvaVBSZDc3eGt5QXBCa0UxWVp3VV83TnI3Sk9WOGYxcWtnWGlqN1ViQ0gzY01WMGUxZmRzdGExNXVhcVgyS3NiTWpOcERpWm1QTDNLU0R2WkZDNUJGcTZsWUVfcElyTV9HUkRyV2paSU1ZNTRMc0o3a0paa2hHT1dDMGF1TmhSQVhmdWJpckZlcjlyZ0haWFRmMGN6YzZfSnNETkVZU0EwOGthZFFpYjZDT0FuUG5PcEJhc1VRQ0Q5dw?oc=5",
+     "fonte": "SIC Notícias",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 270,
+   "caso": 263,
+   "titulo": "Agências espacial, de energia e de patentes dos EUA são atingidas por ataques com IA - InfoMoney",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados - Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdXpkVDdiQTRSZ0cwYnZYM0FUdXlSaVdidVE1NzBxQ2I3ZV9OM2FKemhzd09jLVMzMWVrUUcwRl90U3p3eFZhUG9oNE5vVlYwS1FibFYxVGNwalJOaUtxTE9YR2VfRk83TVVTSHhmUm1WQjZhdVBSTDFYeWdmQnl0QTJudTFtXzFEZmxQdnUyVUtBYUdEVEVDY0JoUlFwdmRKV1FjQ1ZpZkRqRnFWclk1Ql93bHBNdTNWTkpVQVFyclhacmJLWkJubU9EakpHUzRwSkdmenlENXZkUm5wTDEwNnZCY3p3cm5ldVR1TmhQeXVONkRVTzdVbjhXSFZFNnRNS1FocE9uc9IBlgJBVV95cUxQanpiNjBGZjhTY2k1dm1xVjdLOWs3eWVXbDF2eGdleVJCN3NIVHA2WENWQzlVdEVLcXh2cEdtd1dLdUpFYWNFLXZFRDhWbUlPdjhaYXZqYkVPcDB6d1BMVnY5U1Y0cjk3bWNjWFpRT29XM1V0ZDh0NTRmM0xzMUhmWG1rQ3VSRTFWNkF0bDJ2WUpwN2YyNDdISTczbTZkSFhjN2RVVkdhbHAwMExrV2c0ZzJYdkxKdU5oMEY5Uk1EOXdRU3J0U1VJS0VqR3pTN3plb2NTa3RLdHVDLWlESDBteVVMNnBUNGZYXzZQdVdFS0wzVVBUS19ZdUE4T3JTLVF0akxKQW1PSWsxQmZpMnZkRTVnVDB3QQ?oc=5",
+     "fonte": "Valor Econômico",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Agências espacial, de energia e de patentes dos EUA são atingidas por ataques com IA - InfoMoney",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcE9XU1VDRy1xZFBaWHZrSnBFbFltRHgyTkVpVmRBLW50T1dpMmpVeXQzczc2TTVJZUZfRWxGZ0JtdTlqX21XWHYtZGpBcFNwcmVTbXhjaDV2Z0lnZWl0S1hOVU9oUUhlRHpFNDhlbEJvNHQ3TjhvZDlIMXhYQjI3NVFNc1NFSElJMlpHbE42Rm1SSXR3M3hwVTVjVDhPamk5cVBZYkE0R0FuRDRvWWtCck5GWV9tMTR1aDhF0gHAAUFVX3lxTE91NXVucmVIdmJOY0FtSnFGb1JuVjRRMk5Va3VMVDYwVTlMSUo1WFlJaGVXdlU0RWphNy1rWnItSFZheWg2XzBTVUpIYjE3UUNHRlgtZE1CNF9qRHdrMTJEQlVjb3A1VjVRLXhJeEF5T0x1Q3RHZVhPWkFuY2dGYmQ5aXU2TGNnQTNoUzhfSzU0WjRrZE5fNTFrMVo3Yjg1Z29FaTZYZ2hzRktRZWtLbHpqVGxBZExvc0Y3dXRSUFU0dQ?oc=5",
+     "fonte": "InfoMoney",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -1570,6 +1726,36 @@
      "url": "https://www.npr.org/2026/08/01/nx-s1-5914852/anthropic-openai-models-hack-cybersecurity",
      "fonte": "NPR",
      "data": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "caso": 252,
+   "titulo": "Hackers usaram IA para atacar 80 sites do governo dos EUA, diz apuração - CNN Brasil",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-11",
+   "ultima": "2026-12-13",
+   "fontes": [
+    {
+     "titulo": "Ataque hacker com IA derruba sites do governo dos EUA - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRFWGxQbG12dlBCUzFKSmROc3BtV05JWVZONEpMT3RPOUZqWWFmVUlkdXlhMEQ3MUZfSjRISEtnM29jUlViZ1cwT0xsMFdXdEdjZTlQSk9sNXBTaVNNV2NkV0Q5OTFFaXA3d0JLRGExR0RKdWdSWDdWWVpZbGRpeTBEYUJCdllKZnBReUJoZi1pMDRPNEZUTVRJV01EUQ?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-11"
+    },
+    {
+     "titulo": "Hackers usaram IA para atacar 80 sites do governo dos EUA, diz apuração - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVm5CX3otVTkyZ19iSjlzcVFOTFJNMEhRMTlQOHdHb3R6a0FzSVh0anJINGxVVTlzMU5QTngyUFF2UkFTWUtmLS01ekdiUW0tMEVuU28wN3U0Smg5UXdhRzQ5WHhsNm0wb0p1b1hRSFZPZnpnZ0hXVFlDNHFuLTFRb3VMXzVtUGdoYy1laXhZM1czZmJCSmhKWi1LSTBMTFhfeG81NVplR0JwTEpjc05JaDhXeFU?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-13"
     }
    ]
   },
@@ -2914,6 +3100,30 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZUlhQ3dEOGZsa1pRVFJfZ3N2R1BXZ096cmU1UTVfNmJUZ3JVMFppUThMajRlczNraWg3dURXWGhOUmt4LTdjNVlMR2NnN3YyRmp4Y3l0cXE5OEpPNlh5UWxLdUtoSmk5TnZhOHA4T0tTR3UtQ3E5MjJVV0RnX0tWR0dWMkdfcVZqV2V4aC1iMWpiYl9jVjR6TA?oc=5",
      "fonte": "Pleno.News",
      "data": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "caso": 262,
+   "titulo": "AI-Powered Hackers Target 100 Companies in a Month as Cybercrime Industrializes - 조선일보",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "AI-Powered Hackers Target 100 Companies in a Month as Cybercrime Industrializes - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXVzMzVyOUtwY29qTGZ5aVh4WnRsZVpweldVZE51RC1wZFFoSXVMa24tMGJld3Y0U0g2MERWVzdEWWRURDcxa05sNFpObzZDczlsRUVtVjFKYnMyUVE3d2NHbmVFUzZKV1I1dmlGd0lzajk4T0JqUjVlOXZZUWJBcVNRcnFHeG5s?oc=5",
+     "fonte": "조선일보",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -8266,6 +8476,30 @@
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lbWFQelU3djV4ajlyWTZQNURYSUVtcVF4bFNLUkRla3BVbWpfNFlaUUtGMS1pTWhBRUVRZXhjM3lNZTNwekNteGdGbTlQVGdNeWp5dFd6M3V5eXdheXdsX1pUMA?oc=5",
      "fonte": "BBC",
      "data": "2026-09-26"
+    }
+   ]
+  },
+  {
+   "id": 267,
+   "caso": 260,
+   "titulo": "China-linked hackers target Korean foreign policy organizations using AI tools - Korea JoongAng Daily",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-17",
+   "ultima": "2026-11-17",
+   "fontes": [
+    {
+     "titulo": "China-linked hackers target Korean foreign policy organizations using AI tools - Korea JoongAng Daily",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ0YnQxaE1ybHFDUXdZcU9SZDE5aTIyb19Ba1Y5LUZBOTFrdVlsWkZTWVFWaGw2aER6OVBzelJyY2tzZTJJSUlsTkZlaUxjZWR0bWdrVW4xQlIwV2VGOGNibTJXVVo3ZmhLT1I5dFlaUDBTclIyZG1DcXVPMWhKN2l1aUtDU2VDVDBVc1lUU25ZVno0SV9aUzk3MW9MVHdzUWxjUlJaeENUN2xzSW5nbWhYOEdzM2k2OVhRazZla3QzYWk1c1RVSHVR?oc=5",
+     "fonte": "Korea JoongAng Daily",
+     "data": "2026-11-17"
     }
    ]
   },
