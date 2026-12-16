@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T12:14:02+00:00",
+ "gerado_em": "2026-12-16T18:09:08+00:00",
  "totais": {
-  "incidentes": 268,
-  "casos": 220,
-  "noticias": 2147,
+  "incidentes": 273,
+  "casos": 225,
+  "noticias": 2187,
   "repercussoes": 91
  },
  "incidentes": [
@@ -440,30 +440,6 @@
    ]
   },
   {
-   "id": 260,
-   "caso": 253,
-   "titulo": "Ataque Hacker na Caixa Econômica Federal Causa Desvio de R$ 140 Milhões - boca.com.br",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.6,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "bra",
-   "pais_nome": "Brasil",
-   "numerico": "076",
-   "primeira": "2026-12-11",
-   "ultima": "2026-12-11",
-   "fontes": [
-    {
-     "titulo": "Ataque Hacker na Caixa Econômica Federal Causa Desvio de R$ 140 Milhões - boca.com.br",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85MkZOZk1ha1U3NnluMEpiSGt2Zm4xSFVhUmxld3BVLTIwZ0k4eUZNOXppVG5qMmx5MWNfa3VITnduSzZ6eHZvZ2o1NVNtcnI5QnlvLVQ2NzNKV0Y0c3I1OTZDc01rVWxvOXFnTGJORW42VXJM?oc=5",
-     "fonte": "boca.com.br",
-     "data": "2026-12-11"
-    }
-   ]
-  },
-  {
    "id": 125,
    "caso": 112,
    "titulo": "PHP2Shell Attack Roots 25 Servers, Breaches U.S. Government-Affiliated Network",
@@ -792,6 +768,12 @@
      "data": "2026-12-11"
     },
     {
+     "titulo": "AI Powered Hackers Breach 80 US Government Websites - cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yUWZRSDBpekJjSjA2WVQzcWdWWkdCWE1HYmZxWUdEc0F0dFN6M1JyVzRKZEF5WGtwRXV2Yi05Y2hiSGp3UkVKVk5NeHZJZGY1bWxFRmdlanJubGZxME1JLXlaZDBNNXhHOEUxaFl1WTQ?oc=5",
+     "fonte": "cwibc.co.id",
+     "data": "2026-12-12"
+    },
+    {
      "titulo": "NASA é hackeada com IA junto com 80 órgãos do governo dos EUA - Pasquale Pillitteri",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON21lbXlBVjc4a0hUUEp5a1Q4dHVmZVBXUG80Q1dETnVXekZXdlo2Y1hYd0RjOWRGNVRod1FWbEJkLW96T3VVOXVZcldNREZLdVh4TDNMc2xaN09CdmFza1BoeTFpMTdyOHFaRVJsQVZzY1hXdVNMd0RCb053emZOdmFDOXhzWW5CTnNxQ19yNWluUk1PX3c?oc=5",
      "fonte": "Pasquale Pillitteri",
@@ -822,9 +804,21 @@
      "data": "2026-12-13"
     },
     {
+     "titulo": "Ataque hacker à Nasa com IA atinge cerca de 80 órgãos dos EUA - Portal iG",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45NmF4TTZiRzdLNFQtVnQ1NFp2TmZGRnRuYnBwakhrZFBhRFp5WmhFclNLSk9ackQwSTZzWnlORVQydXdfellKU3Z3U2MwcGNEdi1PaFJtTWhud1VjZTBoOWFHUjRCTTRsUWJIRFoyUE42QUE5MHFuZXdJWHJpQQ?oc=5",
+     "fonte": "Portal iG",
+     "data": "2026-12-13"
+    },
+    {
      "titulo": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
      "fonte": "Reuters",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "US space, energy and patent agencies hit by new AI hacking wave, data shows - ET Telecom",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbEdjMEJiYjF2VnpabVE1aUZEeFlXM3BKRmdxRjRUd2VjNi1IaDJmV2p5emVoeXlJX0RkVHRrVXNJaWNxR0NJVUNiVnI5VVI2NXZSQXhtbW4zNTJXN3hMNDkwTzMzTWFzSVhIUkl4TFc2Vk5GTzFtY2VwU3dSZk40UWdmek9PNE5qaXdmTXloRE5Ya1gxQ3FkR09nZ2pTZDJhTmJmNElGeUdHZ0tQcG5hMjlybVVCUmJwMUFHNk1aX2hZY0oxeUhJUng5N1hOejJ1U093UjNqWE1EaWRzTWFhc1dRWmk1em9WMW9PRg?oc=5",
+     "fonte": "ET Telecom",
      "data": "2026-12-14"
     },
     {
@@ -858,6 +852,12 @@
      "data": "2026-12-14"
     },
     {
+     "titulo": "Ataques com IA atingem Nasa e Departamento de Energia - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmthNzk4Nm85RFl1UlZtMkkycEhaYUhYMjhXTEFoWk5QM3NoR3hiNDlFbmRXSVlwYUhVNGFTNVlWVUJZZVF3a1lXam1McDB4cE9FWUxNc2FGU01zUkZyLUN5WTNVWVZOdkRBVUtQZC1pdUY4bi00NU00ZnptM2RsNzU0Y2JCa3EwTDE3NXpWVFQ3RGsyaHVQeHRqbHhTdTg?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA - G1",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmlGcFlxRjVWZ3NhZnBhNEYzTVd4cm50dmJuQW4zMkVaOHFBTEotc1gtc3FmVkIyNWdTNi1PWVdDcWRoUUhETFZ0c1hXS1loMlNJaE1YWmNWdkxGY295T1hDUWtyMm5hTEE3Z3JVdk9EQ0JxdTFhRW9OSVpDVWN6TTQ0NEUxdEF2ZEZ0NjMwVGVCX2VpM094NTVfUXhmV0c2RXVRTDZCTTM4ak1XeU4zU0ZOQTk0UdIBxAFBVV95cUxObkJsRVJ4d3gxM2VSNXlpeVhsMm51eXA3eTBaMF9fMEhxbnp1bzV0TENqWTVHdl9fbUZZTXVQVWhjemQ4VExRb3ZVZ1FVTDJMUlMxSGYzR2V6QVhJcjdIQ0hmMU0tMEhZbDFPVmtqbFlzT0xOeVdLazJPRnNsZVFDQU0xcXpFSVFIb0ZtQUI1UXFBSzRKOE5FMGw2UDN1Nk1icDdKXzhhdk1ja0t0dFBraFBMLXBHUWh2eVZXamFxeC01R1F1?oc=5",
      "fonte": "G1",
@@ -888,6 +888,12 @@
      "data": "2026-12-14"
     },
     {
+     "titulo": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+     "fonte": "Dark Reading",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "Two Hackers Using AI Breach Nearly 80 U.S. Government Agencies - The SOFX Report",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZWlYSmpSRDFSQVc4SmRJWi0waGRtZ0lKRFR1LXRKNHU3aHd5TUZKVFY4UDdzcWVlZG13TG5QOWVmMHV5WEtXRHNPS2lNX2psZ1huUlpEdTQtWk1vYnRsU0djaHhTTzhnb3U0UGxPY0k1a2d0NzBJcDlkVXdnNm1pYmRaYXMzZGFaZlFF?oc=5",
      "fonte": "The SOFX Report",
@@ -897,6 +903,12 @@
      "titulo": "AI-Powered Hackers Exploit Microsoft IIS Vulnerability to Breach NASA and 80 U.S. Government Agencies - Cyber Press",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zdjNROG1raFRMZ25Wcko3Sm1RMk1HYW42ZUhobmtnOV92SUp1SzBibVh6Ylc5VEZmNlk4bjhOdjJMT1VqamdyS2hqd0dEZ3htQm5kOC1oSVVucXFmTWtNZ0M2cTBhSV810gFoQVVfeXFMTzN2M1E4bWtoVExnblZySjdKbVEyTUdhbjZlSGhua2c5X3ZJSnVLMGJtWHpiVzlURmY2WThuOE52MkxPVWpqZ3JLaGp3R0RneG1CbmQ4LWhJVW5xcWZNa01nQzZxMGFJXzU?oc=5",
      "fonte": "Cyber Press",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Over 80 US government agencies were attacked by hackers using AI. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1psbFpEQV9RM2pMTGlGdDBtaktrS2V5bW5pbnNxRzlJaVhNX0dOeWpNSm1ab2dvcEVMUkdfUkVBQjNoVURaRUNkdDExTnVpMmYyOGF2ZjRJckVVOF9vbVAzeWdVMzRnRVNvLXFXRkU5dUdfWWRrRGFTTldiai1kMmNmbXowOGs4T0pDQg?oc=5",
+     "fonte": "Vietnam.vn",
      "data": "2026-12-15"
     },
     {
@@ -1460,6 +1472,36 @@
    ]
   },
   {
+   "id": 275,
+   "caso": 268,
+   "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "deu",
+   "pais_nome": "Alemanha",
+   "numerico": "276",
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+     "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+     "fonte": "Dark Reading",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
    "id": 76,
    "caso": 60,
    "titulo": "South Korean Regulators Confirm AI Agent Breached 16 Banks and Lenders - Startup Fortune",
@@ -1726,6 +1768,30 @@
      "url": "https://www.npr.org/2026/08/01/nx-s1-5914852/anthropic-openai-models-hack-cybersecurity",
      "fonte": "NPR",
      "data": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "caso": 266,
+   "titulo": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+     "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -2504,6 +2570,30 @@
    ]
   },
   {
+   "id": 274,
+   "caso": 267,
+   "titulo": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "Shai-Hulud Returns, This Time Targeting AI Agents",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+     "fonte": "Dark Reading",
+     "data": "2026-12-14"
+    }
+   ]
+  },
+  {
    "id": 102,
    "caso": 85,
    "titulo": "A hacker broke into John Deere and SharkNinja with an army of AI agents - The Verge",
@@ -2620,6 +2710,36 @@
      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
      "fonte": "The Hacker News",
      "data": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "caso": 253,
+   "titulo": "Caixa: ataque hacker desvia R$ 140 milhões por Pix e banco reage; entenda - TudoCelular.com",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "bra",
+   "pais_nome": "Brasil",
+   "numerico": "076",
+   "primeira": "2026-12-11",
+   "ultima": "2026-12-13",
+   "fontes": [
+    {
+     "titulo": "Ataque Hacker na Caixa Econômica Federal Causa Desvio de R$ 140 Milhões - boca.com.br",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85MkZOZk1ha1U3NnluMEpiSGt2Zm4xSFVhUmxld3BVLTIwZ0k4eUZNOXppVG5qMmx5MWNfa3VITnduSzZ6eHZvZ2o1NVNtcnI5QnlvLVQ2NzNKV0Y0c3I1OTZDc01rVWxvOXFnTGJORW42VXJM?oc=5",
+     "fonte": "boca.com.br",
+     "data": "2026-12-11"
+    },
+    {
+     "titulo": "Caixa: ataque hacker desvia R$ 140 milhões por Pix e banco reage; entenda - TudoCelular.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1kwd2QwY3VSSURwcHB0VklvaDNGT2dJWHE3Z2d1Y1lsald6OUdSRlg1QTBTWVROQjM4RWp5RWl2R0d2V2lyTFpEdnJIaGMwSWxjWF9qaXN2X2JYTWxfS1FEU2E5U0l1VFpRWU5CRGVhRWJlR2sxV1RkNDZQLV9fa2xUV084ZUJ6WUFac0lLZXB3dllaYk51QllGeW1OaS15OVA0Mw?oc=5",
+     "fonte": "TudoCelular.com",
+     "data": "2026-12-13"
     }
    ]
   },
@@ -2872,6 +2992,30 @@
      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOTUw1clJNaHVoSE1heVdWRGpIMTI3dTdVbkpXYmtRTFk4Q0I4T2owOGNFd29MRFFPUnJSclloY0NmcXE4U1RhRTd4clRHaGVDZVlIRDFJM1pJd01tZm53LVd5TFZFLUl1LVY2ZGVXbU1xQ3RiODRtdHdwN01QY0FLNWJBMF9YVmhuRTVqc005cDZubGJjd2RHMGZLbFdVUnl1SXA3a3N0a1BiU0gyXzJCVmRhQXo0SkphbWxpMXFZd1FPS3RpWFllYjhYRG15RWZCX0o2X3gzUUhJelhONWxaazdEdWc0Q01HbVlRa0QwNEo5NlUzRlJOcTFLZ1pOeVpvWWZ5dEVyZUdUTWlDSmhhUkdGUXZKSzFJdkYxcTl2bWdSSzB3eHU2a3pVYWZDRkZiNlEtalowc1FVRTk5YldpN3N2ZjFGbmNMc2RRYkJZVEdoUnQySUJTVkxwMWZWekowT1pPR2hBdWZvVi1OSWNTNWhqektXMC1FbkZNdWUzM1JJaWZ4TkgwQXJNSmlOZ0ZCX09N?oc=5",
      "fonte": "Tom's Hardware",
      "data": "2026-12-12"
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "caso": 270,
+   "titulo": "Hackers usam IA para extorquir hospital e expõem pacientes nus - UOL",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Hackers usam IA para extorquir hospital e expõem pacientes nus - UOL",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3pyVWoycmJOQWJaaUZtUlF4QUNreDJmNGxhQWFUQVd1QjNUdjE1TGJJX25KZi1aekxfMXdRaWdpbmdSdTRxSTQ1OFZ2RjItLWEtTVVoSlVjZ1NDbzE0b2NrR2RFeXRvY0tjcmhIa0h6U1p3UExBX2lxdEV2dXpEeXFpdTBhb1BpWHBRLUp0UUlMYkFxNmFJcGtsMDNROFRCYTZhZkVGaWFHLUhsOEhDaFYtZGZvMHE2bnlBTnRRUTc?oc=5",
+     "fonte": "UOL",
+     "data": "2026-12-16"
     }
    ]
   },
@@ -5870,6 +6014,60 @@
    ]
   },
   {
+   "id": 276,
+   "caso": 269,
+   "titulo": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "meses_antes",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "caso": 259,
+   "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-15",
+   "ultima": "2026-12-15",
+   "fontes": [
+    {
+     "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-15"
+    },
+    {
+     "titulo": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach - AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2h1WmVFeFBSVW9HOVRfRW0zSGpqTVZkaW5XTm5FUnlzS0tFd0ZfY0JkZ2txaTI2YW1lR1dFN1R6WlFaZkVhcUJsMzFEb3FNSERfR1lpNXJFZTJDb0pfTFVOcEFNcVByV2k5MXA2RWh4dURVMDJEbV96MnVIa0RzYlNQc3pDVHNUa28tYUxyczNMMGZSUnI0ejNabDJoTWFCbE1ZR1Rn?oc=5",
+     "fonte": "AI Weekly",
+     "data": "2026-12-15"
+    }
+   ]
+  },
+  {
    "id": 206,
    "caso": 2,
    "titulo": "Agentes da OpenAI acessam sistemas do governo sem autorização - CISO Advisor",
@@ -8008,30 +8206,6 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzNNb0tLZUZydUx0UTVfb08wa1cwQUJneUJFNFE4QjNDRzdZRXFfa19ld0RzVlE1N3o2WUZQNEZYdmZ6WDE5T2dqNDdlemsyQ1pVWTlnNl9oV2lNdkkzbFRyb0liSU5FUmN0T18xbUM0aEJJNHJOSkhFMU50aUhGQ2FaWWRwZw?oc=5",
      "fonte": "SpaceMoney",
      "data": "2026-11-11"
-    }
-   ]
-  },
-  {
-   "id": 266,
-   "caso": 259,
-   "titulo": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach - AI Weekly",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 1.7,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-15",
-   "ultima": "2026-12-15",
-   "fontes": [
-    {
-     "titulo": "Suspected AI Agent Chains Public PoC to Six-Hour Autonomous Citrix NetScaler Breach - AI Weekly",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2h1WmVFeFBSVW9HOVRfRW0zSGpqTVZkaW5XTm5FUnlzS0tFd0ZfY0JkZ2txaTI2YW1lR1dFN1R6WlFaZkVhcUJsMzFEb3FNSERfR1lpNXJFZTJDb0pfTFVOcEFNcVByV2k5MXA2RWh4dURVMDJEbV96MnVIa0RzYlNQc3pDVHNUa28tYUxyczNMMGZSUnI0ejNabDJoTWFCbE1ZR1Rn?oc=5",
-     "fonte": "AI Weekly",
-     "data": "2026-12-15"
     }
    ]
   },
