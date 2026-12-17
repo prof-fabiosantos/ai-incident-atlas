@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T15:33:53+00:00",
+ "gerado_em": "2026-12-17T19:09:01+00:00",
  "totais": {
   "incidentes": 278,
   "casos": 230,
-  "noticias": 2249,
+  "noticias": 2254,
   "repercussoes": 91
  },
  "incidentes": [
@@ -3282,6 +3282,12 @@
      "data": "2026-12-17"
     },
     {
+     "titulo": "Hackers Breach US Justice Department Alert System in AI-Powered IIS Attack - Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTdEd5OG8xZGEwaFhmSFdINE1rVHdyUlVqbkUyb2cyR1QySE50cUlnRVBPVDBHY2tIV21VM2I5ZFdOcE5CMV9sYWJjMjNFSjhQalh4OFJxSVI4eHR1eTBCT1Y5cDZEeVZrU1dXetIBbEFVX3lxTFBTdEd5OG8xZGEwaFhmSFdINE1rVHdyUlVqbkUyb2cyR1QySE50cUlnRVBPVDBHY2tIV21VM2I5ZFdOcE5CMV9sYWJjMjNFSjhQalh4OFJxSVI4eHR1eTBCT1Y5cDZEeVZrU1dXeg?oc=5",
+     "fonte": "Cyber Press",
+     "data": "2026-12-17"
+    },
+    {
      "titulo": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw - CyberSecurityNews",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43YlhHVHJDemFHbzRNbVkzc25qOWNrMGlYNjlXeEhkcjByMVo3R0ZJd09fRTVuVl9VdjdtRVZaU3BteVQySkhycFRfNDZQNnFFb3BtU0EwZUJZdHlia1FHWkVFbTdnT3BCMEtzeG9pazJ3NUV6VDZkX3F1emjSAYIBQVVfeXFMUDFhLVlUenkwT0RIaEJjSVNjWUNoYnBmLV9HZW1sRVBGdXpYRjJHYWd4S25xNDRjc21BS01IQnNLMURpV1N6dkpvbjhpejNQVU5GZTY4bHNoMmVpZE9wbGxMOE1wTENRdWRvVlVhLVFvcV9iaFVfTktxNW1nYkswSGhNUQ?oc=5",
      "fonte": "CyberSecurityNews",
@@ -3291,6 +3297,12 @@
      "titulo": "AI-Powered Hackers Breach U.S. Justice Department Through Critical Microsoft IIS Vulnerability - GBHackers News",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZlZteEotaGlJenNQeDB2djI2c1VwaDVrQjdJVm5fVHcweUR2VjBQN3pUVzluQ3NFWWp0QWU3WGlUVnUzMElJNktTN1hudFJhbEVIVTFDR2lnRzlIYWhZbEt3YkI0dl9JMEMzaEd0cS1SOTk5ekJ5dDVnWdIBgAFBVV95cUxPOVBjaXd5dnFGRFpmbXJudG16VTF5R29XRERFLXN6dDRabURGcnpYS2taaTR1czhqWWFEeWRuUDBPUWNlbUx4T3JfMEMzYUcya0g0enJGRU5Vckpjcm56aUV4Wk10ZnhJMGlRaFNtemRNc1FXYlY0Zl9tS3VKajI1Xw?oc=5",
      "fonte": "GBHackers News",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+     "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+     "fonte": "The Register (segurança)",
      "data": "2026-12-17"
     }
    ]
@@ -5788,6 +5800,12 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCUkg3VUFoQWIzLWhtajhURTZJUkdWV2lCQ0VUQkhDWTVwYloybjBWV3YzOEFTLVBreWd4WF9CdndabThtNjJTd0QxRkEwaHdYOGh4RzFwdlV6TUd5Q3NlYXpWaU1BVmdFRnFrR1hURdIBdEFVX3lxTE9MWE9NQW1hNzFLU3M0dVlyR2tzQUdoWFhRU05BT0IxWG5ZQldnM2VQLXc4UUxLNmZKUFN0eGEzNmVwMEZUS0hDcy11dm9DQWw0Y0g0X1ZtZ1daSGpDSlhnUnZFaUtTOTlOa2lQbXpidXlac0pf?oc=5",
      "fonte": "CyberSecurityNews",
      "data": "2026-12-13"
+    },
+    {
+     "titulo": "AI agent hacked a lender for 54 hours, Group-IB reveals its logs - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdnFEM1NVWDBWOWEyN2ZFczE0UjZyMlVaX3l2NVB1elZCMndEbDhBcFVIa241ZmtDcTRxUldUbVQwUHBRajJMWlpEcG44ZmNtOWpabG9CY0t1R2RndU1JNWUzci1zSC1vZ0JQZXRoRlFtWVk1LWJGUU5RYTBrTEtKUzkteWhwazlMbnpZOA?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-14"
     },
     {
      "titulo": "Agente de IA hackeia uma financeira por 54 horas, Group-IB revela os logs - Pasquale Pillitteri",
