@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T06:19:49+00:00",
+ "gerado_em": "2026-12-17T13:32:44+00:00",
  "totais": {
   "incidentes": 278,
   "casos": 230,
-  "noticias": 2224,
+  "noticias": 2238,
   "repercussoes": 91
  },
  "incidentes": [
@@ -822,6 +822,12 @@
      "data": "2026-12-13"
     },
     {
+     "titulo": "Chinese-Speaking Hackers Breach 81 US Servers With AI - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVTlReEw5V2trODVqQnZsN1ZZNFZUQkdmZWRlVkQ5MTFsMExtLWplUmFiaHlzUThzc21sOGRyUkxTSFQxRUhScHJCamw3aFh3UzJCSFNyWEVJM1YxRElva1JDMW5XUkNKVDIzOHFLQzB1SnlqS1BKTlh3X0JKSW50Mm0xNmNnUTdKQ1JTVU9hdnVRN0c0cnZTVmZIclVRcmZP?oc=5",
+     "fonte": "shattered.io",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
      "fonte": "Reuters",
@@ -918,6 +924,12 @@
      "data": "2026-12-15"
     },
     {
+     "titulo": "AI-Powered Hackers Exploit Microsoft IIS Vulnerability to Breach 80 U.S. Government Agencies - Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51QkxPdkVrbkoyeE5rYXpVNWdpbGN1SFFwakdYclNjYjNKbFR0eWpyUnh1YUp1aVdfbVZBSnh4c2Z0NlRkU3daLWVyWEh3MzVud2ZfS3VtMENyN05FS2syStIBYEFVX3lxTE51QkxPdkVrbkoyeE5rYXpVNWdpbGN1SFFwakdYclNjYjNKbFR0eWpyUnh1YUp1aVdfbVZBSnh4c2Z0NlRkU3daLWVyWEh3MzVud2ZfS3VtMENyN05FS2sySg?oc=5",
+     "fonte": "Cyber Press",
+     "data": "2026-12-15"
+    },
+    {
      "titulo": "Over 80 US government agencies were attacked by hackers using AI. - Vietnam.vn",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1psbFpEQV9RM2pMTGlGdDBtaktrS2V5bW5pbnNxRzlJaVhNX0dOeWpNSm1ab2dvcEVMUkdfUkVBQjNoVURaRUNkdDExTnVpMmYyOGF2ZjRJckVVOF9vbVAzeWdVMzRnRVNvLXFXRkU5dUdfWWRrRGFTTldiai1kMmNmbXowOGs4T0pDQg?oc=5",
      "fonte": "Vietnam.vn",
@@ -1000,6 +1012,42 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93U1NlMkh6ZEw3SDZESG1OUWRjQnJSUTZQbUY5MXhIRU9OejdodzhHMUpwMTNfUEJzVW1jaXZad2RscXRqak9kWnVZdEoxUXVoTE1CRHJQNWF0VG1RVkRpN05ja0JhZUdncDhvOGpLOVJCX2wt0gF6QVVfeXFMTk5vOWVFdVh0RkpkTzhvWk55NnJNaVlwbEozQTVCWU1XVlZ6TlNyM2JjYjRJNThwSUR6VFREc3l2alUyU0ZYZ3hwYkJZdzVTbHVZczNzbC1OMXpBcTdnTEJ2OEtMSnRsWUtYQTdKZ1dUY1htU0pIRmpRMmc?oc=5",
      "fonte": "CyberSecurityNews",
      "data": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "caso": 276,
+   "titulo": "Hackers com IA atacam sistema de alertas do DOJ enquanto falha NemesIIS se espalha pelo mundo - Cryptopolitan",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.2,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers usaram IA para invadir sistema de alerta de emergência do Departamento de Justiça dos EUA por falha da Microsoft, dizem pesquisadores - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRNR3pJX0xEdWlPMUFkVFlhbGtfeEhUZ2g4Yjk5YnBoNjU2aV9DNlNEZTZvQVdEeWdxcUFKV05jR3JFc0RYRWg3alVqeUFiVE1SelpOY0JRbXo0R0ZhRnRoSkVrWmQtZldIcU40cDBzRVVWUGw4TUFIcEgzME9BMWpEMUl3RFQ4QWlNZmdhaHVZdW1Kdm9iallFYlNfdUJOWGtZSFJQSQ?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers com IA atacam sistema de alertas do DOJ enquanto falha NemesIIS se espalha pelo mundo - Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIUFREQkxTLUFXbVJhUHZvcF9CNjFMYXRMS1g2X2hvS0tsQmYwRFZ5bFZhdFR6blRNWnRjWW5TMVR3N29BZXpLekR4Z1F2V3luRlo4alhUWXQ3eW1KT0lYTTJNMER0MXhQS3RjcjZmWmlMaXdxbndMQlN6WEYwQWM?oc=5",
+     "fonte": "Cryptopolitan",
+     "data": "2026-12-16"
     }
    ]
   },
@@ -3118,6 +3166,12 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVBwRnkwZmVIQVg2YkJuaUsxMWZsNnBaSDg4aElkQXpZVTdCMUtGcXl5UW1IMVFoVUYwV0tGYk1oWUZzV1V0M1hDM3dnSGtLcDhZQWNjWm12b0pKQi1Oazl5bU55WGNiMmNsamp1clY3MExxcmdfam9Rak1PZnkzbV9MMjZEbFgxZUlsQ2diVW80QWRfaERSLUR0N0Vqc3E3VmVwbDVGbjFPVnFmRnhMalI2MzU0Q21qczRFSE1JWXNBNmNRbUJtYUNXRzY?oc=5",
      "fonte": "Olhar Digital",
      "data": "2026-12-17"
+    },
+    {
+     "titulo": "Cameron Regional: fotos íntimas em extorsão por IA - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkVCbzZKS2VQSF9Cb3ZQanF6djZwSXV0dklxZVEtZjVpMFpEbGFJYmRXMUcxVEl0aFV0dnpSdXB5dlVQem5jSDhLY2h0THVRU2VrX1A3TjkwZGdkX292cWR6ZmRja3Y3Q1pjQTlNT0E1a09KZExWdE1nSFB0WkxfZzhZMUZTMkhPdkpN?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-17"
     }
    ]
   },
@@ -3213,6 +3267,18 @@
      "titulo": "US Justice Department confirms cyberattack amid AI hacking wave",
      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
      "fonte": "BleepingComputer",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWVYQk9ueFVYLVZadVJBSlJ6aWVFQzFvcU9IaHRXY0dxX3d5MEpZMTIwUXBEeWQ5TDdTX1liM2tCbjRIam9wV2NZUlh2ZzZfd3I1cFJnakpHaTZwZDJJNHM5T2plbENUNzRDU2w3UTd2ekU2WUgzc1RfSTVDUlhlMw?oc=5",
+     "fonte": "The Hacker News",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43YlhHVHJDemFHbzRNbVkzc25qOWNrMGlYNjlXeEhkcjByMVo3R0ZJd09fRTVuVl9VdjdtRVZaU3BteVQySkhycFRfNDZQNnFFb3BtU0EwZUJZdHlia1FHWkVFbTdnT3BCMEtzeG9pazJ3NUV6VDZkX3F1emjSAYIBQVVfeXFMUDFhLVlUenkwT0RIaEJjSVNjWUNoYnBmLV9HZW1sRVBGdXpYRjJHYWd4S25xNDRjc21BS01IQnNLMURpV1N6dkpvbjhpejNQVU5GZTY4bHNoMmVpZE9wbGxMOE1wTENRdWRvVlVhLVFvcV9iaFVfTktxNW1nYkswSGhNUQ?oc=5",
+     "fonte": "CyberSecurityNews",
      "data": "2026-12-17"
     }
    ]
@@ -4402,30 +4468,6 @@
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZGZBVzhMWmlEZS05VmNpU29nZk5GQUI3YTRLZkFKNDIxR1NHNnhxM180VTBfYmNLR0c2SzdWNV9QR1pHTjBYXzU1TVJZLTFLSVNCcHdpdENwZmFpS1BEU1ZDRThzYkgydzBoTkhQYXp4RzJTNUlOMWRkLXktdzZrWGV6THRNTXZoS0ttQjAwblVkVUJ1cE5nV3hCZVdCakNaVnhPUmdKSmpzMndhTTNlZVFGUzZFUHZfTmdobWgxS3BoZnBIdDJTdGU1WGs0dFhKby1wQjF4OEtMd3IxQkViWmhObC1hVmI0WFBVSVBISGU1TFpqNmwycXAtcw?oc=5",
      "fonte": "Xataka Brasil",
      "data": "2026-11-13"
-    }
-   ]
-  },
-  {
-   "id": 281,
-   "caso": 276,
-   "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.2,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-16",
-   "ultima": "2026-12-16",
-   "fontes": [
-    {
-     "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
-     "fonte": "SpaceMoney",
-     "data": "2026-12-16"
     }
    ]
   },
