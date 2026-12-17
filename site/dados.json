@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T13:32:44+00:00",
+ "gerado_em": "2026-12-17T15:33:53+00:00",
  "totais": {
   "incidentes": 278,
   "casos": 230,
-  "noticias": 2238,
+  "noticias": 2249,
   "repercussoes": 91
  },
  "incidentes": [
@@ -3057,13 +3057,19 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-12",
-   "ultima": "2026-12-12",
+   "ultima": "2026-12-13",
    "fontes": [
     {
      "titulo": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models - Tom's Hardware",
      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOTUw1clJNaHVoSE1heVdWRGpIMTI3dTdVbkpXYmtRTFk4Q0I4T2owOGNFd29MRFFPUnJSclloY0NmcXE4U1RhRTd4clRHaGVDZVlIRDFJM1pJd01tZm53LVd5TFZFLUl1LVY2ZGVXbU1xQ3RiODRtdHdwN01QY0FLNWJBMF9YVmhuRTVqc005cDZubGJjd2RHMGZLbFdVUnl1SXA3a3N0a1BiU0gyXzJCVmRhQXo0SkphbWxpMXFZd1FPS3RpWFllYjhYRG15RWZCX0o2X3gzUUhJelhONWxaazdEdWc0Q01HbVlRa0QwNEo5NlUzRlJOcTFLZ1pOeVpvWWZ5dEVyZUdUTWlDSmhhUkdGUXZKSzFJdkYxcTl2bWdSSzB3eHU2a3pVYWZDRkZiNlEtalowc1FVRTk5YldpN3N2ZjFGbmNMc2RRYkJZVEdoUnQySUJTVkxwMWZWekowT1pPR2hBdWZvVi1OSWNTNWhqektXMC1FbkZNdWUzM1JJaWZ4TkgwQXJNSmlOZ0ZCX09N?oc=5",
      "fonte": "Tom's Hardware",
      "data": "2026-12-12"
+    },
+    {
+     "titulo": "Agente de IA extrai 12 chaves privadas HDCP de firmwares de 303 monitores e descriptografa Netflix em 4K - news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWFBKaEpXd0FBT3NQVE83cktmN3NGeGlnN3ZOQ2xHQVQwaU9hUF9nNTJmOXJtT0RkbGpRVGxYelp3Mkkxcm43R3Bjcm1sUS1FTGxMejVoMVVlZVAtVmdTRTNPMHZPSzh6NVpudXR0MFVjYThZQk0wdFQwTHpCVENzbjkwSHlsOHlRNW5iRXhyUm1WYWFiYkFkLWZWX20taV9DdzJkYnEycUFQZ2kwczY5YU43ajFuc29OWlVGby03dEo4NHJ2YV9GaV9DNTRJZVFCdVd1UUFB?oc=5",
+     "fonte": "news.lavx.hu",
+     "data": "2026-12-13"
     }
    ]
   },
@@ -3279,6 +3285,12 @@
      "titulo": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw - CyberSecurityNews",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43YlhHVHJDemFHbzRNbVkzc25qOWNrMGlYNjlXeEhkcjByMVo3R0ZJd09fRTVuVl9VdjdtRVZaU3BteVQySkhycFRfNDZQNnFFb3BtU0EwZUJZdHlia1FHWkVFbTdnT3BCMEtzeG9pazJ3NUV6VDZkX3F1emjSAYIBQVVfeXFMUDFhLVlUenkwT0RIaEJjSVNjWUNoYnBmLV9HZW1sRVBGdXpYRjJHYWd4S25xNDRjc21BS01IQnNLMURpV1N6dkpvbjhpejNQVU5GZTY4bHNoMmVpZE9wbGxMOE1wTENRdWRvVlVhLVFvcV9iaFVfTktxNW1nYkswSGhNUQ?oc=5",
      "fonte": "CyberSecurityNews",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "AI-Powered Hackers Breach U.S. Justice Department Through Critical Microsoft IIS Vulnerability - GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZlZteEotaGlJenNQeDB2djI2c1VwaDVrQjdJVm5fVHcweUR2VjBQN3pUVzluQ3NFWWp0QWU3WGlUVnUzMElJNktTN1hudFJhbEVIVTFDR2lnRzlIYWhZbEt3YkI0dl9JMEMzaEd0cS1SOTk5ekJ5dDVnWdIBgAFBVV95cUxPOVBjaXd5dnFGRFpmbXJudG16VTF5R29XRERFLXN6dDRabURGcnpYS2taaTR1czhqWWFEeWRuUDBPUWNlbUx4T3JfMEMzYUcya0g0enJGRU5Vckpjcm56aUV4Wk10ZnhJMGlRaFNtemRNc1FXYlY0Zl9tS3VKajI1Xw?oc=5",
+     "fonte": "GBHackers News",
      "data": "2026-12-17"
     }
    ]
@@ -5037,6 +5049,18 @@
      "titulo": "DoorDash stung by AI data breach - News.com.au",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ285RThFSjNGMk1EY0hUbHlucWFYRWRFZVVDM21pcjU4UlVzVzdmQThhS3lDWll3dzdyNmhTTjgwLWpmLVkzeHhTUDFiY0pHaVdhaDhVYlRuN1hYVl9OLTQtWTdKVXVtdWhxRl9SaXhWLUQwbWVRdWtkQk9RazVuTllYcGpTV2FvVGJpQWY0UmxsMXdOSEhFeWpGb0VGM2Y3YjJZeDJxSlNHcE9wc0trTmRvWThvZ0ZNTkRCWkZhaExxa0pDTVRYUkRBN3lPMnRIcXBoNXpMa2pOYmk5U3lWcDVvdGMwYzFWOGdrRVIwR0tBMExjb1VKeUR6cDZwY192c1VrN1ZISHFQZjZnQ2fSAZMCQVVfeXFMT0FxTkVCS1lhYmFlX0dVQ3dLcUd1ZlQ5RlNkdlJoUHUzZ2RrcVY2ZzBVQVA3RVFiYzVnWXRVcXVIWGxtVDlWQ0FBZFVOVG52cTROYjNFcjVpc2RSbjFhT3VSMFFJbmxfZVNZTzdCRTlKaGpqSHhpMS1HUWpjSGpma0VnR3F1M3N3MEFkSHM3NjRwZmJhNnE3WWNzMUxEM0hVWWp5Tm1IVW94aVVCbHo4UFZoVmZxQUdEcllCTjRYcEdkM1RZQXhnRVhhWkFQbDhPMUtRdDY5TndMU05RemJMUWFlUWpFWXotS2RmT3ZPVGQtM1AyTnMwSWFfUWJUUFRrTUNSNzhJWnJqTURHc19OZnhkWGc?oc=5",
      "fonte": "News.com.au",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says hackers used AI to access customer data - Nation’s Restaurant News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQW1BNVFsZkxsWl9laTVFb2xHWF85Z0FIanlPVXV4TWotQ293a3luWVJmS1hsSWJad3dhalY2ck15WVdfeE5NMjNjbVVvTWtKZVpteWFhczFvQi13THdMelZqcW5nbDhnbUIxYlJsb0hYUTVEbEFyVDFEdW13aDZGUms0R3pCcGtGVHM0U3FnNnR2dzhSYlpsbA?oc=5",
+     "fonte": "Nation’s Restaurant News",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "DoorDash says AI tools used to steal user data - The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1remlfNTJOWXVNR1dzTHBlQ0pzNG9mOEg2ckQyNWF0QmdyQ0xfNjRaUFRua2J0M1pZdU5ud2tDeEl6dGpsV1Y5UV9fTTVYQUxZRThZUkR5N1JpZVpua3FMTUVQYmRWTHB5aFE?oc=5",
+     "fonte": "The Record from Recorded Future News",
      "data": "2026-12-04"
     },
     {
