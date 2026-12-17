@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T00:23:22+00:00",
+ "gerado_em": "2026-12-17T06:19:49+00:00",
  "totais": {
-  "incidentes": 277,
-  "casos": 229,
-  "noticias": 2208,
+  "incidentes": 278,
+  "casos": 230,
+  "noticias": 2224,
   "repercussoes": 91
  },
  "incidentes": [
@@ -212,9 +212,15 @@
    "pais": "che",
    "pais_nome": "Suíça",
    "numerico": "756",
-   "primeira": "2026-11-27",
+   "primeira": "2026-11-24",
    "ultima": "2026-11-27",
    "fontes": [
+    {
+     "titulo": "Cyberattacks involving AI agents: First confirmed cases in Switzerland - Bundesamt für Cybersicherheit BACS",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ULVhvZTNrMGxaOHE0SlA1RGdSeDR3LWxJZV9NSDIxaVk2clo0ZGwzejVQR0FQSTdsUzc2SHNmRlVFV05OYmFRUWxIRk10YmIwNTVDd3Rfa2thZVE?oc=5",
+     "fonte": "Bundesamt für Cybersicherheit BACS",
+     "data": "2026-11-24"
+    },
     {
      "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
@@ -3014,30 +3020,6 @@
    ]
   },
   {
-   "id": 277,
-   "caso": 270,
-   "titulo": "Hackers usam IA para extorquir hospital e expõem pacientes nus - UOL",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.7,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-16",
-   "ultima": "2026-12-16",
-   "fontes": [
-    {
-     "titulo": "Hackers usam IA para extorquir hospital e expõem pacientes nus - UOL",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3pyVWoycmJOQWJaaUZtUlF4QUNreDJmNGxhQWFUQVd1QjNUdjE1TGJJX25KZi1aekxfMXdRaWdpbmdSdTRxSTQ1OFZ2RjItLWEtTVVoSlVjZ1NDbzE0b2NrR2RFeXRvY0tjcmhIa0h6U1p3UExBX2lxdEV2dXpEeXFpdTBhb1BpWHBRLUp0UUlMYkFxNmFJcGtsMDNROFRCYTZhZkVGaWFHLUhsOEhDaFYtZGZvMHE2bnlBTnRRUTc?oc=5",
-     "fonte": "UOL",
-     "data": "2026-12-16"
-    }
-   ]
-  },
-  {
    "id": 279,
    "caso": 273,
    "titulo": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
@@ -3110,6 +3092,36 @@
    ]
   },
   {
+   "id": 277,
+   "caso": 270,
+   "titulo": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate - Olhar Digital",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-17",
+   "fontes": [
+    {
+     "titulo": "Hackers usam IA para extorquir hospital e expõem pacientes nus - UOL",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3pyVWoycmJOQWJaaUZtUlF4QUNreDJmNGxhQWFUQVd1QjNUdjE1TGJJX25KZi1aekxfMXdRaWdpbmdSdTRxSTQ1OFZ2RjItLWEtTVVoSlVjZ1NDbzE0b2NrR2RFeXRvY0tjcmhIa0h6U1p3UExBX2lxdEV2dXpEeXFpdTBhb1BpWHBRLUp0UUlMYkFxNmFJcGtsMDNROFRCYTZhZkVGaWFHLUhsOEhDaFYtZGZvMHE2bnlBTnRRUTc?oc=5",
+     "fonte": "UOL",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers usam IA para encontrar fotos íntimas em ataque a hospital e exigir resgate - Olhar Digital",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWVBwRnkwZmVIQVg2YkJuaUsxMWZsNnBaSDg4aElkQXpZVTdCMUtGcXl5UW1IMVFoVUYwV0tGYk1oWUZzV1V0M1hDM3dnSGtLcDhZQWNjWm12b0pKQi1Oazl5bU55WGNiMmNsamp1clY3MExxcmdfam9Rak1PZnkzbV9MMjZEbFgxZUlsQ2diVW80QWRfaERSLUR0N0Vqc3E3VmVwbDVGbjFPVnFmRnhMalI2MzU0Q21qczRFSE1JWXNBNmNRbUJtYUNXRzY?oc=5",
+     "fonte": "Olhar Digital",
+     "data": "2026-12-17"
+    }
+   ]
+  },
+  {
    "id": 191,
    "caso": 180,
    "titulo": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
@@ -3148,6 +3160,60 @@
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHVlbnZXcWNOQjN3MVdEOG5Hd216M2VVbHkzRXpNRU5NZ0dYRFo4LUNleWV2UWJKRzg2bTNKVDhuMmxSbTgxeEthcUNKc1VGUUJDanZTclF3bmhPeWZ4RHlPaHBrcnhxWFVpejVwSkM1eHBQZHNkbThhaVliU0N1dGxQRWt0NHVqMmcyc1NhZGJBa2hFWDFDdEFsWEhMbTR4bllZOUgzdmhBNHFqU1dxMC05WGZmTVBZOW1ieUR2Z2VfOHBTa01EcHNnYXhFWGpfMWZuNGJ5dVpsVEhGRlNRYnlxXzRLanpZbEdJX01n?oc=5",
      "fonte": "Tom's Guide",
      "data": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "caso": 274,
+   "titulo": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.6,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-17",
+   "fontes": [
+    {
+     "titulo": "Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+     "fonte": "Forbes",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers using AI hit the US Justice Department’s emergency alert system - Techish Kenya",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWh0Z1hUellybF80VEc1Y0hxQkNzWkNSUGVwUlY1YWlXZXMxMEFnaVZ1TVRTSXBFSkNhSDRHLVR0NUJvdTdCR3dWWDdQMV95RjN0Slo4dVFXbk1aUFdXNFVLX3JqRWh2bDMwVzJJS1pyMTAtUE1ZUjR2djRjMmpXZg?oc=5",
+     "fonte": "Techish Kenya",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers reportedly hit Justice Department in AI-powered IIS attack wave - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFRCejR5Xy16c1k4OWx6YU8tV3lFOE9ZdlhVWHU5dUpQOGRsWks3dG12LS1QbW9DSktORjJLQTM5akJmWjAzWjIxeWpnNmxWLUtlRjAxZTNoWWZlaFZrdGkxUWhLQTVSY19ROVhSRWp0djByaVNYSVlCYW9HY2JCT21CM081TFJNTWU2d0Q1eWIxd1NEdmZhSnB0dWtZdW1wM0NxeER1LW9WR0ZZSXY1cWJjRXQ?oc=5",
+     "fonte": "MLQ.ai",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers used AI to breach DOJ emergency alert system through Microsoft flaw, researchers say - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnZ2UGZEcFVjazhhZXJPbDVyY3JmeVZLUWFLbGhtWmlZd2xhTlBVNmdyejFkTHdwYUFreFFOc0daUWRnTHN1ZnZQWVpyd0lEWVlrbmpjQkMzenp6UGNjLVpLSlNLaFRlcHkxWXkydlQ0MUhFZFhMN1NqY0RrOUlibGg1ampLdmpSbGZheElaNUxfbGgxYjRUYXJSWjdWNkZiU0Ew?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw - Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0xxemduclY4SkFrUzVBSXhzT25Ici1kTHEzWVFsSTJNb3ByNWo5RVN6bWxYQ0FEX21fNzdvWWJ2NGVrcnZDWU1DZGNLa2JrSW5mVFJ6VE02WXVRRUhKVGsxUWRvSVFfeE11ci1uSkJYRXY3My1OeXYtdlJ2bmVqZUFfS1B4N1FTMkd3Z3J5VDVqVG5CM0Q3bzJvbV80bzBwX0hsRzNxdGt6MWYxbjdoRFhyMUJUUVM3VVpQVG9WYXJzZUhmX3ZFeGN6YnLSAdIBQVVfeXFMTXVuQkVuX3lvT0ZITTgteW14RmxYWUtEcS1qRjMwUmM4cWp5X0c2Z3UxQTkzYzJPZnlGMThsbzNZTEtkUDdJclk2OFBPMll1RDloTlZ5QzdpRXAta05BV3NaV1lUNkNNMmZoQy1vZHRTTUg2c1hRS3M1RUJONmdVb1ZQaVRDYTZYeXg0UjFoamM3Rk9ONEQ1bjM3SS1haGlZdkVyUDQzMm5RWmsxLW83X3REdHlVWi13N3dkVlFHTmkwVURESVBHdmlPVmQ5ZDNPeHdB?oc=5",
+     "fonte": "Security Affairs",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "US Justice Department confirms cyberattack amid AI hacking wave",
+     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-17"
     }
    ]
   },
@@ -4084,48 +4150,6 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOFg3djJXemo1NGdfdFhjVHI1NzF5OHlMQ19uSlJwbTFZM2hTZ1VaQk9XbzQweWlqcERYVndyV2JnX1lqak56OEtKOUVsdnA0MHhaY3JhaWNoYnZZbTU0QzdQVzNnRG1Yd3dIUE5WQUtxdEd0NTJaaXZzUF9DSHNPSGhuZjBnbjMwMnpRTHJpRnI2ZkQ5VlpsYThHRHM3WkNhQl9IVHJ3Q2JGbkVyTXVTeVJDMlpaVklTRmZqVmJVckotblBrQnE5cndjRHptSTVzVzd4aUZTSWV3T0RTdk1kTk5VZlN5dUxsSXoxVGpuRkM1anJjbmRYOWoyaGVPSzFJYUY0Qg?oc=5",
      "fonte": "Jean Brito Notícias",
      "data": "2026-12-07"
-    }
-   ]
-  },
-  {
-   "id": 280,
-   "caso": 274,
-   "titulo": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw - Security Affairs",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.3,
-   "divergencia": true,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-16",
-   "ultima": "2026-12-16",
-   "fontes": [
-    {
-     "titulo": "Hackers using AI hit the US Justice Department’s emergency alert system - Techish Kenya",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWh0Z1hUellybF80VEc1Y0hxQkNzWkNSUGVwUlY1YWlXZXMxMEFnaVZ1TVRTSXBFSkNhSDRHLVR0NUJvdTdCR3dWWDdQMV95RjN0Slo4dVFXbk1aUFdXNFVLX3JqRWh2bDMwVzJJS1pyMTAtUE1ZUjR2djRjMmpXZg?oc=5",
-     "fonte": "Techish Kenya",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "Hackers reportedly hit Justice Department in AI-powered IIS attack wave - MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFRCejR5Xy16c1k4OWx6YU8tV3lFOE9ZdlhVWHU5dUpQOGRsWks3dG12LS1QbW9DSktORjJLQTM5akJmWjAzWjIxeWpnNmxWLUtlRjAxZTNoWWZlaFZrdGkxUWhLQTVSY19ROVhSRWp0djByaVNYSVlCYW9HY2JCT21CM081TFJNTWU2d0Q1eWIxd1NEdmZhSnB0dWtZdW1wM0NxeER1LW9WR0ZZSXY1cWJjRXQ?oc=5",
-     "fonte": "MLQ.ai",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "Hackers used AI to breach DOJ emergency alert system through Microsoft flaw, researchers say - CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnZ2UGZEcFVjazhhZXJPbDVyY3JmeVZLUWFLbGhtWmlZd2xhTlBVNmdyejFkTHdwYUFreFFOc0daUWRnTHN1ZnZQWVpyd0lEWVlrbmpjQkMzenp6UGNjLVpLSlNLaFRlcHkxWXkydlQ0MUhFZFhMN1NqY0RrOUlibGg1ampLdmpSbGZheElaNUxfbGgxYjRUYXJSWjdWNkZiU0Ew?oc=5",
-     "fonte": "CEO Economy",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw - Security Affairs",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0xxemduclY4SkFrUzVBSXhzT25Ici1kTHEzWVFsSTJNb3ByNWo5RVN6bWxYQ0FEX21fNzdvWWJ2NGVrcnZDWU1DZGNLa2JrSW5mVFJ6VE02WXVRRUhKVGsxUWRvSVFfeE11ci1uSkJYRXY3My1OeXYtdlJ2bmVqZUFfS1B4N1FTMkd3Z3J5VDVqVG5CM0Q3bzJvbV80bzBwX0hsRzNxdGt6MWYxbjdoRFhyMUJUUVM3VVpQVG9WYXJzZUhmX3ZFeGN6YnLSAdIBQVVfeXFMTXVuQkVuX3lvT0ZITTgteW14RmxYWUtEcS1qRjMwUmM4cWp5X0c2Z3UxQTkzYzJPZnlGMThsbzNZTEtkUDdJclk2OFBPMll1RDloTlZ5QzdpRXAta05BV3NaV1lUNkNNMmZoQy1vZHRTTUg2c1hRS3M1RUJONmdVb1ZQaVRDYTZYeXg0UjFoamM3Rk9ONEQ1bjM3SS1haGlZdkVyUDQzMm5RWmsxLW83X3REdHlVWi13N3dkVlFHTmkwVURESVBHdmlPVmQ5ZDNPeHdB?oc=5",
-     "fonte": "Security Affairs",
-     "data": "2026-12-16"
     }
    ]
   },
@@ -6178,6 +6202,30 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2h1WmVFeFBSVW9HOVRfRW0zSGpqTVZkaW5XTm5FUnlzS0tFd0ZfY0JkZ2txaTI2YW1lR1dFN1R6WlFaZkVhcUJsMzFEb3FNSERfR1lpNXJFZTJDb0pfTFVOcEFNcVByV2k5MXA2RWh4dURVMDJEbV96MnVIa0RzYlNQc3pDVHNUa28tYUxyczNMMGZSUnI0ejNabDJoTWFCbE1ZR1Rn?oc=5",
      "fonte": "AI Weekly",
      "data": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": 282,
+   "caso": 277,
+   "titulo": "Invasão da Browser Use Cloud expõe sessões ativas - remio",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-03",
+   "ultima": "2026-12-03",
+   "fontes": [
+    {
+     "titulo": "Invasão da Browser Use Cloud expõe sessões ativas - remio",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemhNSlZuOHhIVHdTWWlfLWxPUU1RTnJGZVh1TzBkY0k0QVk4UW9UdHF4U3hNeWFwNFBxQnM2WDF5UERtWG05SDZHVnhPTlBNNU9QMkRrTmtwOHJHeTdJYndiSE8tZExfTjd6TVluYno3eUhpZ0tvY1RRakNXV18wQ3BpRDA?oc=5",
+     "fonte": "remio",
+     "data": "2026-12-03"
     }
    ]
   },
