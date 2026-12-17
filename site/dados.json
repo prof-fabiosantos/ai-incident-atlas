@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-16T18:09:08+00:00",
+ "gerado_em": "2026-12-17T00:23:22+00:00",
  "totais": {
-  "incidentes": 273,
-  "casos": 225,
-  "noticias": 2187,
+  "incidentes": 277,
+  "casos": 229,
+  "noticias": 2208,
   "repercussoes": 91
  },
  "incidentes": [
@@ -738,6 +738,12 @@
      "data": "2026-12-06"
     },
     {
+     "titulo": "China-Linked Hackers Breach FBI Network Using AI Tool Artex, Days After Trump Says 'It's Life' | World News - News18",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDlEUWF0STBXNUJqU2ZRNFlGbWlxcTBIMGhKckdtZEhPMEp2cHk5OERiaTJYcVlxRHFxTHFXZUlySlNISFBtMWZ4ZXRHaGx1TzdabGp5WUNIRWR1NTZzVl80Vm5lU0Z1TjI2dFlhb2kwaXJGY1FWMHJaQ2gyempuNzZMeVVGT2d3WmV5a05jWWNIM2U3cl9GVlM5YzYyUHVlaHE2MG5ZU05IeXlsa1hySTFWVEs5anZmeXVnQUN1ZExwRWctc3ZSdGhFUm5GY1VFbW9JZkUzcw?oc=5",
+     "fonte": "News18",
+     "data": "2026-12-06"
+    },
+    {
      "titulo": "China-linked hackers breach networks used by US' FBI and CIA using AI tool - Inshorts",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEU0TzMzZWc4dlR6TWZjZFM5bVpCYnE3Ty1kQzR5cF93RExERlREbXRyUlN4ZUNvRHFWVHNnZXRHWTNfOFgweVFxN3lXZDgwRUVlMXROTWxacF9YUXhIaXd6TVg4T05DY044N0tNVHpWbUZWMEJ1VXItMXhQaXp4MzlCMFdwZEh0OXlDUHVpbEZWRDVLQUtSZ2NXWmFlaE5VOXVKazlaOFdTWFlEY2RTTUVqRUQ3cTNq?oc=5",
      "fonte": "Inshorts",
@@ -1383,6 +1389,12 @@
      "titulo": "Agente de IA ataca organismos públicos portugueses com “truques velhos” e consegue dados de 170.328 utilizadores - SIC Notícias",
      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSmxIemxJTFcyV2hvUjNtYXFEZUkzb3pmMmJPNTRrSldDdzhaQmZmNTFucV8zZkN5WUNLb3lhNHhwOGNqZTRaUFJMcFRxbzMyTlpPcVl2a1lKT2w0SkRvaVBSZDc3eGt5QXBCa0UxWVp3VV83TnI3Sk9WOGYxcWtnWGlqN1ViQ0gzY01WMGUxZmRzdGExNXVhcVgyS3NiTWpOcERpWm1QTDNLU0R2WkZDNUJGcTZsWUVfcElyTV9HUkRyV2paSU1ZNTRMc0o3a0paa2hHT1dDMGF1TmhSQVhmdWJpckZlcjlyZ0haWFRmMGN6YzZfSnNETkVZU0EwOGthZFFpYjZDT0FuUG5PcEJhc1VRQ0Q5dw?oc=5",
      "fonte": "SIC Notícias",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Agente de IA explora falhas antigas e invade sistemas de quatro organismos públicos portugueses - Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTS16MW55dlNiTnpEWlVtZmY3amd1T0ZsOTRPakRGLWI0VUtaLVZiUmhGR1U5WE1KdF9aSWxKc25YNXhySW1IcTN4UGJPY3VDZHV0TE40dHdrQmRyT3RYSEdTVXFpNEJxNmxsODhlSGpZMnh6dUhhR1ZfOVlUYXFaMGFfWWQ1Ry1yaEo0a3dXdURBOEttMGgzWmhIQXVOcVdvX3Z3RmVvcjZQN3RkLWdoc0lYNk5aQzNQZmdzV3BkR1V3cmM?oc=5",
+     "fonte": "Euronews.com",
      "data": "2026-12-16"
     }
    ]
@@ -2877,7 +2889,7 @@
    "pais_nome": "Vários países",
    "numerico": null,
    "primeira": "2026-10-30",
-   "ultima": "2026-11-02",
+   "ultima": "2026-11-17",
    "fontes": [
     {
      "titulo": "Chinese Hackers Use AI-Powered ARTEX to Target Over 200 Organizations Worldwide",
@@ -2890,6 +2902,12 @@
      "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs",
      "fonte": "BleepingComputer",
      "data": "2026-11-02"
+    },
+    {
+     "titulo": "FBI alerta para ataques com ARTEX, IA hacker que já invadiu 200 organizações em 14 países - BitNotícias",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWU1QRlpzVzNwa2lQa0J4ZTcxTzVQUzZjMWJzdGN0M05zMjFVbGJIRkhzLWVhamRhVldIUDdPdnVLTHFKSFVTMFhMUFIycnhWOXZ5cXFfVXJrbFVQdFJyNFpuN29BbFZPNGx6ZFJ2b1JnMlQ4Skhrd1BCZlZvVnl4Tjh0YWNmeG8?oc=5",
+     "fonte": "BitNotícias",
+     "data": "2026-11-17"
     }
    ]
   },
@@ -3016,6 +3034,30 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd3pyVWoycmJOQWJaaUZtUlF4QUNreDJmNGxhQWFUQVd1QjNUdjE1TGJJX25KZi1aekxfMXdRaWdpbmdSdTRxSTQ1OFZ2RjItLWEtTVVoSlVjZ1NDbzE0b2NrR2RFeXRvY0tjcmhIa0h6U1p3UExBX2lxdEV2dXpEeXFpdTBhb1BpWHBRLUp0UUlMYkFxNmFJcGtsMDNROFRCYTZhZkVGaWFHLUhsOEhDaFYtZGZvMHE2bnlBTnRRUTc?oc=5",
      "fonte": "UOL",
      "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "caso": 273,
+   "titulo": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "varias",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-14",
+   "ultima": "2026-12-14",
+   "fontes": [
+    {
+     "titulo": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -4046,6 +4088,48 @@
    ]
   },
   {
+   "id": 280,
+   "caso": 274,
+   "titulo": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw - Security Affairs",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Hackers using AI hit the US Justice Department’s emergency alert system - Techish Kenya",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWh0Z1hUellybF80VEc1Y0hxQkNzWkNSUGVwUlY1YWlXZXMxMEFnaVZ1TVRTSXBFSkNhSDRHLVR0NUJvdTdCR3dWWDdQMV95RjN0Slo4dVFXbk1aUFdXNFVLX3JqRWh2bDMwVzJJS1pyMTAtUE1ZUjR2djRjMmpXZg?oc=5",
+     "fonte": "Techish Kenya",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers reportedly hit Justice Department in AI-powered IIS attack wave - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFRCejR5Xy16c1k4OWx6YU8tV3lFOE9ZdlhVWHU5dUpQOGRsWks3dG12LS1QbW9DSktORjJLQTM5akJmWjAzWjIxeWpnNmxWLUtlRjAxZTNoWWZlaFZrdGkxUWhLQTVSY19ROVhSRWp0djByaVNYSVlCYW9HY2JCT21CM081TFJNTWU2d0Q1eWIxd1NEdmZhSnB0dWtZdW1wM0NxeER1LW9WR0ZZSXY1cWJjRXQ?oc=5",
+     "fonte": "MLQ.ai",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers used AI to breach DOJ emergency alert system through Microsoft flaw, researchers say - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnZ2UGZEcFVjazhhZXJPbDVyY3JmeVZLUWFLbGhtWmlZd2xhTlBVNmdyejFkTHdwYUFreFFOc0daUWRnTHN1ZnZQWVpyd0lEWVlrbmpjQkMzenp6UGNjLVpLSlNLaFRlcHkxWXkydlQ0MUhFZFhMN1NqY0RrOUlibGg1ampLdmpSbGZheElaNUxfbGgxYjRUYXJSWjdWNkZiU0Ew?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw - Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb0xxemduclY4SkFrUzVBSXhzT25Ici1kTHEzWVFsSTJNb3ByNWo5RVN6bWxYQ0FEX21fNzdvWWJ2NGVrcnZDWU1DZGNLa2JrSW5mVFJ6VE02WXVRRUhKVGsxUWRvSVFfeE11ci1uSkJYRXY3My1OeXYtdlJ2bmVqZUFfS1B4N1FTMkd3Z3J5VDVqVG5CM0Q3bzJvbV80bzBwX0hsRzNxdGt6MWYxbjdoRFhyMUJUUVM3VVpQVG9WYXJzZUhmX3ZFeGN6YnLSAdIBQVVfeXFMTXVuQkVuX3lvT0ZITTgteW14RmxYWUtEcS1qRjMwUmM4cWp5X0c2Z3UxQTkzYzJPZnlGMThsbzNZTEtkUDdJclk2OFBPMll1RDloTlZ5QzdpRXAta05BV3NaV1lUNkNNMmZoQy1vZHRTTUg2c1hRS3M1RUJONmdVb1ZQaVRDYTZYeXg0UjFoamM3Rk9ONEQ1bjM3SS1haGlZdkVyUDQzMm5RWmsxLW83X3REdHlVWi13N3dkVlFHTmkwVURESVBHdmlPVmQ5ZDNPeHdB?oc=5",
+     "fonte": "Security Affairs",
+     "data": "2026-12-16"
+    }
+   ]
+  },
+  {
    "id": 74,
    "caso": 59,
    "titulo": "Shinhan Bank Data Breach Points to AI Agents Hacking Korean Banks - Startup Fortune",
@@ -4294,6 +4378,30 @@
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZGZBVzhMWmlEZS05VmNpU29nZk5GQUI3YTRLZkFKNDIxR1NHNnhxM180VTBfYmNLR0c2SzdWNV9QR1pHTjBYXzU1TVJZLTFLSVNCcHdpdENwZmFpS1BEU1ZDRThzYkgydzBoTkhQYXp4RzJTNUlOMWRkLXktdzZrWGV6THRNTXZoS0ttQjAwblVkVUJ1cE5nV3hCZVdCakNaVnhPUmdKSmpzMndhTTNlZVFGUzZFUHZfTmdobWgxS3BoZnBIdDJTdGU1WGs0dFhKby1wQjF4OEtMd3IxQkViWmhObC1hVmI0WFBVSVBISGU1TFpqNmwycXAtcw?oc=5",
      "fonte": "Xataka Brasil",
      "data": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "caso": 276,
+   "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-16"
     }
    ]
   },
@@ -5367,7 +5475,7 @@
    "pais_nome": "Canadá",
    "numerico": "124",
    "primeira": "2026-11-20",
-   "ultima": "2026-11-23",
+   "ultima": "2026-11-24",
    "fontes": [
     {
      "titulo": "Bell Canada confirms data breach involving agentic threat actor - SC Media",
@@ -5386,6 +5494,12 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVc1MEk4NXpZRTJlYkhQVjlXX1ZrMjJhc3NZUEdFZHFEVUdIWnR6SkNENm1iNUh2UmhlMnd2N29lNkRDdlREMjVENnB4SXg0cktwdVdINkhxT0ZuRFdiNlAyb2dfZGE4eUNFckxVZDlWQS1GYVg5OTJnMDF4NVZyR2NTNmJMR2Nfa2hfekFR?oc=5",
      "fonte": "CBC",
      "data": "2026-11-23"
+    },
+    {
+     "titulo": "Bell Canada Cyberattack: Customer Data, AI Claims and What to Do - Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1MGJlZ2lucEppdHpQR1UwSXlNOUxYOEE1SW03VFJwWWVhSGRWSDdEVFliQXp3eDl1S1lyOHhSNWtBQzBqNkpPZk5QRFRTd3Y3N1h4VzJpd01lcmNCVnR3UUZMMEpoS2tUT2syR1ZCaS11VEhPYnQtbmFn?oc=5",
+     "fonte": "Hacked.com",
+     "data": "2026-11-24"
     }
    ]
   },
@@ -6111,6 +6225,12 @@
      "titulo": "Never seen anything that fast: Ex-NSA hacker says swarm of AI agents breached company systems in 14 minutes - India Today",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcnlheHhLTFpYXzd6c0N0MTZOOGt3NVZlblk1YzhYdjNUQ2JSWmRxdGFXSk56T0QtRVY2Q3JyWG1oQW0xWkRJMzVfVUVzdGRRSE5FQ0Mxamwtd1gxWHYtM0FLSko5RUZ1RG5ZeXQ5MkxIYktGR1R1ZVJSV012UWhfZ0VKelZyWjE4OXYyc3NXYThDQTBLcHVJMXAtSl9ENVBZOUpfYVdIekJ4WlhDNThuRGZOVlV2N1lBelhoYl9zdVJjU05pY0t1Um9oYlZOeHhuY2hNUWhQQUNDaUx6dlFnUmYyRmNQcDJrV2ZKV1VVamdlRWxfakxzS0JMZUNuQkNicnhJ0gGIAkFVX3lxTE9xZnZuZk5VQlFPdVRjNWtERkFuQlNoZHhNeGJVTENORldyQTB6dFJIamswa3h1UVhZeld5NjMwYXpDbzhGZ1F5clpjcnFrWjdROWlqS2FITElDUG9EcHBmUGlWU0VLaFNadFFtRlQyRTJSeTRhaU01ei10Wl9CejVsQlN2UXVHeXFSMFAwdDUzRE9OY0IyTDB2ZHpkYXppRWxiQWZDcUNLbnYtWEx0RUhhV1JicHpONEJaYXd1QzhNQkhDaU1LbFhyWGRWY0pqMGZPNDVYVVAtVU9xUlpPbHYtUXZMZ2c0Vkh2c0Z2Tk94MVgxWmhBUWtiSlRCaXZ6SVJsWFd1QmRPUw?oc=5",
      "fonte": "India Today",
+     "data": "2026-11-20"
+    },
+    {
+     "titulo": "Ex-NSA hacker says an AI “agent swarm” bypassed two-factor authentication, stole data, and encrypted a company's system in 14 minutes - primetimer.com",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa3VUaDRBcDFHY0EybFVIaUtqU0tQSm9oMFNNRGZ3X0Q4RWdPdk1DOEI0OVBjMS1RYkZLRzcybVZ3by1SWmNIalo4cy0tTEVhYjRpQlBOUnF5Zmg3RHpKZDlGbEVrb3gteFZZNjluMHRfdnlud2h2N2RLQ1hWWkw1QWxlMVJkRWY2aWZfam1MMDZBM3QzTzlBUGZxNkJocWdDMHVRV2tGUFlOeDZFWVpuazZWT2RjWVBlNTEzN1lkcFA5R3Q4Nm5peFdzNmM1RUQxNWl1NlpmZHN1RUZUMU5yaER3MjM2aVNqUjlZSGRPMU8ydw?oc=5",
+     "fonte": "primetimer.com",
      "data": "2026-11-20"
     },
     {
@@ -8206,6 +8326,30 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzNNb0tLZUZydUx0UTVfb08wa1cwQUJneUJFNFE4QjNDRzdZRXFfa19ld0RzVlE1N3o2WUZQNEZYdmZ6WDE5T2dqNDdlemsyQ1pVWTlnNl9oV2lNdkkzbFRyb0liSU5FUmN0T18xbUM0aEJJNHJOSkhFMU50aUhGQ2FaWWRwZw?oc=5",
      "fonte": "SpaceMoney",
      "data": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": 278,
+   "caso": 271,
+   "titulo": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.7,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-12",
+   "ultima": "2026-12-12",
+   "fontes": [
+    {
+     "titulo": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-12"
     }
    ]
   },
