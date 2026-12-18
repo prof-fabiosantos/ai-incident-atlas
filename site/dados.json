@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-17T22:55:14+00:00",
+ "gerado_em": "2026-12-18T02:32:29+00:00",
  "totais": {
   "incidentes": 281,
   "casos": 232,
-  "noticias": 2264,
+  "noticias": 2267,
   "repercussoes": 91
  },
  "incidentes": [
@@ -1066,18 +1066,18 @@
   {
    "id": 187,
    "caso": 175,
-   "titulo": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA - The Independent",
+   "titulo": "Justice Department confirms AI-assisted hack; reports link wider breach to FBI, CIA and Cyber Command - CEO Economy",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.2,
    "divergencia": true,
-   "confirmacao": "imprensa",
+   "confirmacao": "oficial",
    "empresa": "nao_informado",
    "defasagem": "nao_informado",
    "pais": "usa",
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-11-25",
-   "ultima": "2026-12-05",
+   "ultima": "2026-12-17",
    "fontes": [
     {
      "titulo": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report - The Times of India",
@@ -1138,6 +1138,12 @@
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWNULWFQNUdybi1PQjFQR3hDTUQ5c0oxZVUxSnBabk14ZHV5SEFtZVAzWkl4ZUpWcHdtRG53UXp5WnI5VjVkNVdFSzA4aXZ0dkdkQ1o0b2RHcWJkWGR1dE1Zbm5hOW5EV0VkMXI5eVE0LXJPS3FoRmJKNEZnT1FUME5SelBmUGlDa3djZmZ3bmc0dEZGT3BRa3FOT3k?oc=5",
      "fonte": "Wide Open Country",
      "data": "2026-12-05"
+    },
+    {
+     "titulo": "Justice Department confirms AI-assisted hack; reports link wider breach to FBI, CIA and Cyber Command - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTk1nMHg0czYyQVdPeDhIMTdHbmg1eDdoR3NWRGd4TUNjcFU5eXE0aHcwM3FrRUJPa2VwbzMzLWRFaGRERzB1ejdualk0ZFBaTEJDQ0RsanYzeVNobzdPSnhGZkRwemM4Zy1idWV0ZjZabGZFbENRak5hM0l5VTVpa0o0c0FBYWVGWlR3WlhQNXZiTlp1dzVaM3Jjb3FFSFEwQXln?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-17"
     }
    ]
   },
