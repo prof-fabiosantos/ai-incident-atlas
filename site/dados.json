@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-18T02:32:29+00:00",
+ "gerado_em": "2026-12-18T09:52:48+00:00",
  "totais": {
-  "incidentes": 281,
-  "casos": 232,
-  "noticias": 2267,
+  "incidentes": 282,
+  "casos": 233,
+  "noticias": 2273,
   "repercussoes": 91
  },
  "incidentes": [
@@ -747,6 +747,12 @@
      "titulo": "China-Linked Hackers Breach FBI Network Using AI Tool Artex, Days After Trump Says 'It's Life' | World News - News18",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDlEUWF0STBXNUJqU2ZRNFlGbWlxcTBIMGhKckdtZEhPMEp2cHk5OERiaTJYcVlxRHFxTHFXZUlySlNISFBtMWZ4ZXRHaGx1TzdabGp5WUNIRWR1NTZzVl80Vm5lU0Z1TjI2dFlhb2kwaXJGY1FWMHJaQ2gyempuNzZMeVVGT2d3WmV5a05jWWNIM2U3cl9GVlM5YzYyUHVlaHE2MG5ZU05IeXlsa1hySTFWVEs5anZmeXVnQUN1ZExwRWctc3ZSdGhFUm5GY1VFbW9JZkUzcw?oc=5",
      "fonte": "News18",
+     "data": "2026-12-06"
+    },
+    {
+     "titulo": "China-linked hackers suspected of using AI tool Artex to breach CIA and FBI networks, officials say - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDBveTQzYm5ESXFXLVVlVWs2TlVJa0szY1JlMkdkWkRydXpqbm9VNE9sVzFSVndSMVY1SUFLSUYzQmhfS3l5OXZDXzhRd2dScHNvck9nblp4RWEwNWdDWHJDSmFEclRlR1hMM2M1WllDWGM5WG1WU0hSV1NLY2NLOXBVTG5DUzRKSVFITVloX3NvM2lMeUd0YlJEMWMtVXBaREE?oc=5",
+     "fonte": "Yahoo Finance",
      "data": "2026-12-06"
     },
     {
@@ -5124,6 +5130,12 @@
      "data": "2026-12-04"
     },
     {
+     "titulo": "DoorDash says hackers used AI tools to access users’ contact information - LiveNOW from FOX",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFBRbFVxOGk0RVNqU2ZyZklNb29reEFHNUI2VFFnT0xIVkdmY09BQTFWY1dvSHQ2NzBDT3NjM2d4NzhUQjUwRGRqVXg0TmNWQWQxNUg1YnNPZW84Umgxd1g2eHR5OTZPNjlPYnRWS3dxaUpONHpXak82ZnJyWWRFYVZrbGxxSnVNTU96cUF2NVcwdmNXQ0lsckpfWQ?oc=5",
+     "fonte": "LiveNOW from FOX",
+     "data": "2026-12-04"
+    },
+    {
      "titulo": "DoorDash says hackers used AI tools to access customers’ home addresses and contact details: Here’s what - The Times of India",
      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQc3lPNWdqbUVycmgzR1ltblQxUXNkcEw4b3Ixcmx0R3BWLTlmaHJ3QzV0UzliNjUzMkh0enNCZjRnQTFISk1ROTdrM1ZKXy1sbDY4MEE0Y3ZPRHdOVWhQS3ZMOG00Mk41SWVBQkZSajljczRzQjliS0FyakR0ZkMwSnkzRGNNdUFYbGpPMTFEcHVFbzJocHl1WDVzUGhwck8ybzJ1NnZfY2R3NjhOMTZVbHdpQ2o2anBjWWI0SXR5UndzaHhlSDFpaGpFWFExQlFTOWJzMmhXMW1DWDRxTVFTRzFNeWNKZkJsNnlHN0lLZjZsV3VKallwTG1lZkhWTVplOTQzYzllUTdTSHZfZW9mQWF6eUZLY3ZIbjczU2xwZk5YazFRcTlwallWN2d6LUQ3VkYySlZlWFnSAb4CQVVfeXFMT216cUozVWZuOWl3akVQMldqRGJqY01hbWNmdTNtWDBRX2NYdmdIOUxzOV9mRHVuSHNObjFQTElZZ0k3Q2cxT0RidGpOdWdEeVpoUGpNUkVreC1BcENJX1FPZDFSQVN4Nlp3elQyTElTN3dCRHJUTml4U3lyamVCUHpRX0ZpMmVZdzhURC1ISEhvR2FtYVcwYnFYeFBiUG5xSC0xVTdUWW5ibFlzbnBSa1NHYVdaWU5sS0JWSHJuOFBWcUtHbEVfNm5tLW9ENEN6bmpESDNtUHhVS2QtaDllc19zbVVlaFdxNU5RUUluZTlmX09NdUYwcFVYTnhoQmQ0cE10V1JoVHQzQzZUUXBCZFVuWTBQZTA2SmtmUE9TYlliemc5OTBKQWtBeDJWM1U3UnlaNWhlaEN3UzdOb3dn?oc=5",
      "fonte": "The Times of India",
@@ -8158,6 +8170,30 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZEtseFI5dlRkTnBjS25hS21KQlNwZklvUXpGM0lUbGZGTU04WGpHbVk1YURkaXJNUDRSaGhXRG52N1JFblB5dFR4UFpTRi1NMVpGdzVBXzhMVWlOSjRxYW9sYm9sNmpabkhfY2dGdkVyMXZjWGp2TjZjZ0hXWFhpRTQwRjliZVVCX0VtSzAzUjZZMHI0VjQwSl9JYTJsZEJZcklHeXJTdEYxMk15ZEg0QjhXSnZjVV9vaEJwZFBpRnRNTlByUC1NWTJLY2k?oc=5",
      "fonte": "Security Boulevard",
      "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": 286,
+   "caso": 281,
+   "titulo": "Ataque hacker a Estapar demorou quase 2 meses para ser comunicado à ANPD - UOL",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "bra",
+   "pais_nome": "Brasil",
+   "numerico": "076",
+   "primeira": "2026-12-05",
+   "ultima": "2026-12-05",
+   "fontes": [
+    {
+     "titulo": "Ataque hacker a Estapar demorou quase 2 meses para ser comunicado à ANPD - UOL",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczBvbnFVeVZBdkREc1VHY0hzTlBGejdWOFlSbTU1cjFPV0Q5MDF3SzhESDJWSzJUejhNa1VpWVQ1WGFrTlhISWZjNGR4Vzc1bm5HV1BIQnFkMjNQSmIzaEoyNWs3WEs0eGtmdWpJb1VpdlBDWXh4WWVKWER2NnduWDI1WnB0SFVNLTVUVzZ3VjRaSk53eXdmeEVR?oc=5",
+     "fonte": "UOL",
+     "data": "2026-12-05"
     }
    ]
   },
