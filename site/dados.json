@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-18T16:23:41+00:00",
+ "gerado_em": "2026-12-18T21:15:15+00:00",
  "totais": {
   "incidentes": 282,
   "casos": 233,
-  "noticias": 2287,
+  "noticias": 2292,
   "repercussoes": 91
  },
  "incidentes": [
@@ -1034,48 +1034,6 @@
    ]
   },
   {
-   "id": 281,
-   "caso": 276,
-   "titulo": "Hackers com IA atacam sistema de alertas do DOJ enquanto falha NemesIIS se espalha pelo mundo - Cryptopolitan",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.2,
-   "divergencia": true,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-16",
-   "ultima": "2026-12-17",
-   "fontes": [
-    {
-     "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
-     "fonte": "SpaceMoney",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "Hackers usaram IA para invadir sistema de alerta de emergência do Departamento de Justiça dos EUA por falha da Microsoft, dizem pesquisadores - CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRNR3pJX0xEdWlPMUFkVFlhbGtfeEhUZ2g4Yjk5YnBoNjU2aV9DNlNEZTZvQVdEeWdxcUFKV05jR3JFc0RYRWg3alVqeUFiVE1SelpOY0JRbXo0R0ZhRnRoSkVrWmQtZldIcU40cDBzRVVWUGw4TUFIcEgzME9BMWpEMUl3RFQ4QWlNZmdhaHVZdW1Kdm9iallFYlNfdUJOWGtZSFJQSQ?oc=5",
-     "fonte": "CEO Economy",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "Hackers com IA atacam sistema de alertas do DOJ enquanto falha NemesIIS se espalha pelo mundo - Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIUFREQkxTLUFXbVJhUHZvcF9CNjFMYXRMS1g2X2hvS0tsQmYwRFZ5bFZhdFR6blRNWnRjWW5TMVR3N29BZXpLekR4Z1F2V3luRlo4alhUWXQ3eW1KT0lYTTJNMER0MXhQS3RjcjZmWmlMaXdxbndMQlN6WEYwQWM?oc=5",
-     "fonte": "Cryptopolitan",
-     "data": "2026-12-16"
-    },
-    {
-     "titulo": "Hackers usam IA para invadir sistema de alertas do Departamento de Justiça dos EUA - Cyber Security Brazil",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1NTMnZzbTdTUHpKV204NW5Ic3gzckNIREhHZXBlUklGTUx5alJHZ01Pa2JpdnY3d1AtNUtMek0zYjQzNlpJbTIwRjYzOUZhcDl5eDA2T2pVbUJNLW1RWHEtWFFZZTVKUEdMZk5fekpIYnUtVUVZTGRMMktsZm5RY0VORUhRNmoxTjlJUEFXZ1RrZnc?oc=5",
-     "fonte": "Cyber Security Brazil",
-     "data": "2026-12-17"
-    }
-   ]
-  },
-  {
    "id": 187,
    "caso": 175,
    "titulo": "Justice Department confirms AI-assisted hack; reports link wider breach to FBI, CIA and Cyber Command - CEO Economy",
@@ -1204,6 +1162,54 @@
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tM1dOMlpBMGJ3aVk2N2J3R2lSa3doZ1pKT1VvajdWQVlfM09fa09CbjZxQ0RGb0g0bmtzZ29lTmxnbTlDUlR0MkdsOUhTeXdKZFRrQmdWZWU3WHo2T1NJdkVwMG9MQUd5N05R?oc=5",
      "fonte": "shattered.io",
      "data": "2026-10-14"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "caso": 276,
+   "titulo": "Ataque hacker com IA invade sistema de alerta da Justiça dos EUA - Portal iG",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.1,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-18",
+   "fontes": [
+    {
+     "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers usaram IA para invadir sistema de alerta de emergência do Departamento de Justiça dos EUA por falha da Microsoft, dizem pesquisadores - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRNR3pJX0xEdWlPMUFkVFlhbGtfeEhUZ2g4Yjk5YnBoNjU2aV9DNlNEZTZvQVdEeWdxcUFKV05jR3JFc0RYRWg3alVqeUFiVE1SelpOY0JRbXo0R0ZhRnRoSkVrWmQtZldIcU40cDBzRVVWUGw4TUFIcEgzME9BMWpEMUl3RFQ4QWlNZmdhaHVZdW1Kdm9iallFYlNfdUJOWGtZSFJQSQ?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers com IA atacam sistema de alertas do DOJ enquanto falha NemesIIS se espalha pelo mundo - Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIUFREQkxTLUFXbVJhUHZvcF9CNjFMYXRMS1g2X2hvS0tsQmYwRFZ5bFZhdFR6blRNWnRjWW5TMVR3N29BZXpLekR4Z1F2V3luRlo4alhUWXQ3eW1KT0lYTTJNMER0MXhQS3RjcjZmWmlMaXdxbndMQlN6WEYwQWM?oc=5",
+     "fonte": "Cryptopolitan",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "Hackers usam IA para invadir sistema de alertas do Departamento de Justiça dos EUA - Cyber Security Brazil",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1NTMnZzbTdTUHpKV204NW5Ic3gzckNIREhHZXBlUklGTUx5alJHZ01Pa2JpdnY3d1AtNUtMek0zYjQzNlpJbTIwRjYzOUZhcDl5eDA2T2pVbUJNLW1RWHEtWFFZZTVKUEdMZk5fekpIYnUtVUVZTGRMMktsZm5RY0VORUhRNmoxTjlJUEFXZ1RrZnc?oc=5",
+     "fonte": "Cyber Security Brazil",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "Ataque hacker com IA invade sistema de alerta da Justiça dos EUA - Portal iG",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHg0NV94eHMzQUR3b0VXVk5NLS00cW5YNVlvUWhhN3pCNWxBd2x4OFk3cWgzcFItMjVIekRFajlmYVRfS1ZRZ2hUN2VHWVlVZWg5SEFwdnBkcF92WGNNcmFoaVVaY2tKcGtsSFFlWTFTTmpwa3FYVi14c0taMXBpX2hMdmk4d3J3Yjk4V3c1SGFtd2RNdVg3amNtc9IBoAFBVV95cUxOUTQ1VXBQbE1rQlVtUXgwZHppSm1tMHhMNXkydHNvVkRYQUZId1Y2UHhjTVVSTWtLOVM5Z1lDRmZFNi16dFFRTW5YMkpqTXo5NEhYTXI4MkJWZ254c2k0N0c0WHVUcGRqMnRzRENfMDE2b0UwbUtyN1poaFlTaXVNWW9TeGRVSk9hc0oxbEtXVzlTdy1Sb2JCUnRjSXBvbWVS?oc=5",
+     "fonte": "Portal iG",
+     "data": "2026-12-18"
     }
    ]
   },
@@ -3303,6 +3309,12 @@
      "titulo": "US Justice Department confirms cyberattack amid AI hacking wave",
      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
      "fonte": "BleepingComputer",
+     "data": "2026-12-17"
+    },
+    {
+     "titulo": "Hackers used AI to attack the U.S. Department of Justice’s emergency alert system - UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUJwRFBLMXIwVlJ6czY2UUUzeHo2b0hwYU9qWlBISS1RLVYza3A1cXgtVm9NQmQxVGpYR3RtcmdkZWE3NVEyZm1tYTBSVjRIV25oZmRvbllvMEZwQThwM0d3d3F2bnZqNl93Q3ZWWUVHbFVZN040NEVrMjVWX2l0aVBlMHZqei1acnpOeVJXei15UlU0NUFUVF9lQkNhUjF5dUFzcUFKQU45MTFz?oc=5",
+     "fonte": "UA.NEWS",
      "data": "2026-12-17"
     },
     {
