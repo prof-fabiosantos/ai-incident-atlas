@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-18T09:52:48+00:00",
+ "gerado_em": "2026-12-18T16:23:41+00:00",
  "totais": {
   "incidentes": 282,
   "casos": 233,
-  "noticias": 2273,
+  "noticias": 2287,
   "repercussoes": 91
  },
  "incidentes": [
@@ -778,6 +778,12 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnRsNVhwQU95MERKbVQ4NDNoMzB0ck44aUFNczF4RjRkbmtYUzdsYWR5dUxud1FYWWMzQnY1UlFYWjdBQ0RCZzNhZDQtdGl5U3ZZLVRValYzcFNlVjRiOXlocjlwbmpXSmktLVBkS0ZNbG5NWXVOUEY3OW95T0t5VktfV0I?oc=5",
      "fonte": "조선일보",
      "data": "2026-12-07"
+    },
+    {
+     "titulo": "Department of Energy among 80 government sites hit by AI enabled cyberattack - KOMU 8",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQzEwOU1lWEpZSkRjMWFnV2wxQmJweklLUmhxOTZuc1JXTUEtcWt3cUZJSzRaTkpuZ05ldE5yOHVielEtY2JsQ1pmaE9kRExPQ0Z5ejByNGp4aU51YzVsUlNkejFOYTZuN2E4aHdEWl9UaW1Bd1lTWDlVUnhpQlVUX0JIRkxRWW5tY2J4N3hHRnNrVGh5U2RQTWhDa0hoRGt0RlZNbnhtOERpTWNaVHM5Qy1KanpacERtRVI1a2FxeFpwM3RBRGdYZ29CUG0zbE5NSkR4SHFvNVJBWm1xVkZKS05GZXNMSTdhRjllclBidzVrbVRlYkNj0gH8AUFVX3lxTE4wekJkNHl1UGtZTDhON0h1X3lQaklIWFNqRFdWdlN2YVVSa0pGVVNUam1OX1k4bVFUc2tHRTdyNTZ1OVFnNDZ3S0lrQlNmUVp3T2RobDV4aHVzTjdoWjY0Z25RTmZGVGM1YkpZUFdzcWtmaUxVU1BWa09WWmxqcXI1TTBKRHo4cmRGMkUwbWpVQ05LYXRjcExYVVhxdEtGWjZieWFuUnp1dDNvb0tNWVp2bjFEZmNlRlZyZWh6dnVWUDg2cHdqeXc1UUhJZnRyRGFsZ2pUMXp1bjlYYnJGNXVGWjEtS084VTlPWHJLdnMxckN5Nmo2RHEtQXhhNQ?oc=5",
+     "fonte": "KOMU 8",
+     "data": "2026-12-11"
     },
     {
      "titulo": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say - CNN",
@@ -3261,7 +3267,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-16",
-   "ultima": "2026-12-17",
+   "ultima": "2026-12-18",
    "fontes": [
     {
      "titulo": "Justice Department Hit In Massive AI-Powered Cyberattack Wave - Forbes",
@@ -3330,10 +3336,22 @@
      "data": "2026-12-17"
     },
     {
+     "titulo": "AI-Powered Hackers Breach US Justice Department Emergency Alerts System via Microsoft Flaw - The Daily Hodl",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVhnb0tkTEtyRllDY1pSdmZtaWg5QUtBNVBwOUFPMXdVV1otbklraW9KaEF1MVAxVEdkSFdNcVliTTZBQmxaUzZ6VVlvN3U0aXJUdkt0blNaS2Z5bWUxNkh6VWdPaHpUZzMzajZXZHM5cDcwRGg5em5PVUNxX1RDU2Q4XzBKRUk5NDgwX3EzWnpzOE5lc0pubDY3aE1SMFUydTY3ek5VQUJsajA2Z25CZ1E1OGJUcjJZeWtKbE9OaDV6QdIBxwFBVV95cUxQLWZ2NkRlRDdkLTVBNXFXX1YwejBLMXM0VHExVTlIRzhFSE1SUEJhXzVKVUJoVXNVdk5xazRld2ZOYUNYWDVxLWpFMUNTNldJRzBuM1V2bTdGVXNlQkxHVjJQOXY1bnFkTWN6cVh2T0x1UE9FQ1EtUjNiQ2RtR0pvQmJFZEFNY09GWV9rbWphZ3dDZkxTdDlmSlhLRUxmTmo0NHBvVXd2VTRVYmFDMTVPdm1kWmx6OXZmRTJsU3BzUWNwWkcwZnow?oc=5",
+     "fonte": "The Daily Hodl",
+     "data": "2026-12-17"
+    },
+    {
      "titulo": "AI-Powered Hackers Breach US Justice Department Via Critical Microsoft NemesIIS Vulnerability - LinkedIn",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2NLYWZod29VLW8xalpvZGNXUWdCd1hBSVpmZEh3YUdsZkJSU3RJZzZSYkRhZkFMME0zWkxlcF8xVENicVVDdzVPS09pMWZGODljbVNPMDA5b29idGhEWjZ3ZEd1Y3l6Xzl3Ui01Q0ZQUnZrLTNTMzVqV0syS0lFQUtkOWI5cU9sdzhsNw?oc=5",
      "fonte": "LinkedIn",
      "data": "2026-12-17"
+    },
+    {
+     "titulo": "DOJ Emergency Alert System Hit in AI Hacking Wave - Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXVMNmRTYm15UVRPd244OHpmbXI1S1BzZU5uUnR0OU1ZWExuU2F1UWtZS1Q0aElzM3hpeHZHanE3Y3VsRUNCSGMwTkNfT1dtNU41MWlha283b0IzNFNRbTRUeGJ3Rld1WktnV1FDZlFueXRhaGtOcHRpSGlVTWdQUUlkeUpSa2MwZmktZVZoTHVmWGEybU50dkE0RUhkZHNuNlBN?oc=5",
+     "fonte": "Hoodline",
+     "data": "2026-12-18"
     }
    ]
   },
