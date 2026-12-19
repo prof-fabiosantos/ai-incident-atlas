@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-19T06:32:00+00:00",
+ "gerado_em": "2026-12-19T13:25:20+00:00",
  "totais": {
   "incidentes": 283,
   "casos": 234,
-  "noticias": 2305,
+  "noticias": 2310,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4178,30 +4178,6 @@
    ]
   },
   {
-   "id": 198,
-   "caso": 182,
-   "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.3,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "can",
-   "pais_nome": "Canadá",
-   "numerico": "124",
-   "primeira": "2026-12-02",
-   "ultima": "2026-12-02",
-   "fontes": [
-    {
-     "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3JGVnlvcGYtYzVya1FBdVdQdWI1T3A0anJGY2dXT3BqbTVQNEtwV2lldUZUYUZRTy1EazFiV254RU9XMXJseHZnR0t6UzdWV3lMUGwyQUxueFkzb2VGMmZfSXVHZ0k1QkpvWXFrZWg1a1BkRVhqcXl0RXVpN3dEWDQ1b2JncXlpZ1RabFhUWmFub1pUYXhWSF8zX01DamNhWkVpUFJaVGxnLWpGamc?oc=5",
-     "fonte": "The Niagara Independent",
-     "data": "2026-12-02"
-    }
-   ]
-  },
-  {
    "id": 193,
    "caso": 2,
    "titulo": "Inside OpenAI's Medicare breach: Who knew what, and when - Information Age | ACS",
@@ -4300,6 +4276,36 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOFg3djJXemo1NGdfdFhjVHI1NzF5OHlMQ19uSlJwbTFZM2hTZ1VaQk9XbzQweWlqcERYVndyV2JnX1lqak56OEtKOUVsdnA0MHhaY3JhaWNoYnZZbTU0QzdQVzNnRG1Yd3dIUE5WQUtxdEd0NTJaaXZzUF9DSHNPSGhuZjBnbjMwMnpRTHJpRnI2ZkQ5VlpsYThHRHM3WkNhQl9IVHJ3Q2JGbkVyTXVTeVJDMlpaVklTRmZqVmJVckotblBrQnE5cndjRHptSTVzVzd4aUZTSWV3T0RTdk1kTk5VZlN5dUxsSXoxVGpuRkM1anJjbmRYOWoyaGVPSzFJYUY0Qg?oc=5",
      "fonte": "Jean Brito Notícias",
      "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "caso": 182,
+   "titulo": "Canada says hackers stole 125,000 documents in AI-enabled attack - The Next Web",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "can",
+   "pais_nome": "Canadá",
+   "numerico": "124",
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-02",
+   "fontes": [
+    {
+     "titulo": "Canada says hackers stole 125,000 documents in AI-enabled attack - The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLTBHNTg4YkhScWVDY2JCN3N3NW9LSVpaYmxyWEJVYVNTQ3IyX2t4N1NyNGlBVUJtSmd5RV9GZTBvSG1IOGZZNFp0dEVnZUVwYnlVY2hxMEk3YnNHeEJsRjZ1eGREQUhoNXFJWVdpZGtzNFdJQ0xNcVhNLWI4czNKSDVYNA?oc=5",
+     "fonte": "The Next Web",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "Hackers using AI tools breach Global Affairs Canada system, expose 125,000 files - The Niagara Independent",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3JGVnlvcGYtYzVya1FBdVdQdWI1T3A0anJGY2dXT3BqbTVQNEtwV2lldUZUYUZRTy1EazFiV254RU9XMXJseHZnR0t6UzdWV3lMUGwyQUxueFkzb2VGMmZfSXVHZ0k1QkpvWXFrZWg1a1BkRVhqcXl0RXVpN3dEWDQ1b2JncXlpZ1RabFhUWmFub1pUYXhWSF8zX01DamNhWkVpUFJaVGxnLWpGamc?oc=5",
+     "fonte": "The Niagara Independent",
+     "data": "2026-12-02"
     }
    ]
   },
