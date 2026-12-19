@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-18T21:15:15+00:00",
+ "gerado_em": "2026-12-19T00:43:38+00:00",
  "totais": {
-  "incidentes": 282,
-  "casos": 233,
-  "noticias": 2292,
-  "repercussoes": 91
+  "incidentes": 283,
+  "casos": 234,
+  "noticias": 2302,
+  "repercussoes": 92
  },
  "incidentes": [
   {
@@ -9212,6 +9212,30 @@
    ]
   },
   {
+   "id": 287,
+   "caso": 283,
+   "titulo": "Suíça confirma os primeiros ciberataques com agentes de IA, todos bem-sucedidos - Pasquale Pillitteri",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.5,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-25",
+   "ultima": "2026-11-25",
+   "fontes": [
+    {
+     "titulo": "Suíça confirma os primeiros ciberataques com agentes de IA, todos bem-sucedidos - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0czQTdsZGRvQTRSTlQyZGN1MzhkdEFoWThIcm96VlBoMGpkVGJSSmk3XzI3dVNBbk9GUTk0UmxJaDk5d1ltNWZ2X19TNW9BTl9lLUZ4QktvWlhZVGZIU3JCSl85eTZndjVVRTRTNHcwYWF6U0V1M1BTd29nZTVBYnpWUmVnSEREN1J0VUpKLVpYZw?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-11-25"
+    }
+   ]
+  },
+  {
    "id": 64,
    "caso": 41,
    "titulo": "Agentes de IA tentam invadir site oficial do governo canadense - UOL",
@@ -10934,6 +10958,13 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aT0VVLXk0ZzVZd2VvRGdJbmZqTEhNUGFUbzg4X0pJOXZFZVA3QWpmQUJJdVpfcFpPc3hlUVlZdy1fNm1iZ3FKZGo2MXhWam1JYnotamVZZ0JEZmlvMVZPU3lBYUNCT1QzZW9vLUM2WQ?oc=5",
    "fonte": "TradingView",
    "data": "2026-11-03"
+  },
+  {
+   "caso": 130,
+   "titulo": "AI’s Role in Binance Hack Discussed at BBW - ForkLog",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3OEZiTEdmWGwzaHVyeHVEaDVkbG9sZTE3emZaQXRfSVZNX0RaSk53MV9HSmZOTEZvTGM2ak5WU2N2NUhxTDRndzA4N29EeXFxa0syTVJNekdjUWVqWHhFRlc5MHZ6djgwc21iaTJHYnNxTkk?oc=5",
+   "fonte": "ForkLog",
+   "data": "2026-11-28"
   },
   {
    "caso": 200,
