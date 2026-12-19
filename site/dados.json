@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-19T13:25:20+00:00",
+ "gerado_em": "2026-12-19T18:37:40+00:00",
  "totais": {
-  "incidentes": 283,
-  "casos": 234,
-  "noticias": 2310,
+  "incidentes": 284,
+  "casos": 235,
+  "noticias": 2313,
   "repercussoes": 92
  },
  "incidentes": [
@@ -711,6 +711,12 @@
      "titulo": "China-linked hackers suspected of using AI tool to breach US agencies: Report - Latest news from Azerbaijan",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUFwa0FDTzdtWXBfMHFSd1JWbllnaHV0TXFSLXl3bnA3ajR1SmlwMVlIS0hWelpIcnlpaVFrSjNReG9OeVE0UlBwUUVJcnZZbE14YzhlMnVvTWhfZXNyX01LMk1nNkJTbFJFR1padE5fQ1M4Qk5UbWRScERWZUgtaWJfMC04ZzJsMmdPal9zbUp2SWZYZ3BZNWtPZWJiUQ?oc=5",
      "fonte": "Latest news from Azerbaijan",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Chinese Hackers Suspected of Using AI Tools to Breach U.S. CIA and FBI Systems - TechRitual",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BeFE2djRDLUpEbktETk1DRXkzVXhIQktRUVg4eGNKUG9XQWgxcE1NSTNFRjJKT0JqV3hFUkRjamhTR1EwalZwdWJxX0JMZm4xTTVySmxFOFlHaHNMQ0cxeA?oc=5",
+     "fonte": "TechRitual",
      "data": "2026-12-05"
     },
     {
@@ -2392,6 +2398,30 @@
      "url": "https://thehackernews.com/2026/10/fake-web3-accelerator-uses-npm-packages.html",
      "fonte": "The Hacker News",
      "data": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "caso": 285,
+   "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "varias",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-19",
+   "ultima": "2026-12-19",
+   "fontes": [
+    {
+     "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-19"
     }
    ]
   },
