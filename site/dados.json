@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-19T18:37:40+00:00",
+ "gerado_em": "2026-12-19T22:21:51+00:00",
  "totais": {
   "incidentes": 284,
   "casos": 235,
-  "noticias": 2313,
+  "noticias": 2315,
   "repercussoes": 92
  },
  "incidentes": [
@@ -716,6 +716,12 @@
     {
      "titulo": "Chinese Hackers Suspected of Using AI Tools to Breach U.S. CIA and FBI Systems - TechRitual",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BeFE2djRDLUpEbktETk1DRXkzVXhIQktRUVg4eGNKUG9XQWgxcE1NSTNFRjJKT0JqV3hFUkRjamhTR1EwalZwdWJxX0JMZm4xTTVySmxFOFlHaHNMQ0cxeA?oc=5",
+     "fonte": "TechRitual",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Chinese Hackers Suspected of Using AI Tools to Breach US Central Intelligence Agency and Federal Bureau of Investigation Systems - TechRitual",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbXpXc0xid3VXMVlTc3dvUXJNOEZINERpY0s5VUpjX3RjWFRmUmNlWFpwdGhONU40X29XY3pkYjVtN1dOQXFhUmZVVVRyR0l3akRET3lNdG8yZEd0eG8zZDgxdUx0dw?oc=5",
      "fonte": "TechRitual",
      "data": "2026-12-05"
     },
