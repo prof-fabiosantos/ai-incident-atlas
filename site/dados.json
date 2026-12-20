@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T01:15:13+00:00",
+ "gerado_em": "2026-12-20T06:40:05+00:00",
  "totais": {
   "incidentes": 284,
   "casos": 235,
-  "noticias": 2315,
+  "noticias": 2317,
   "repercussoes": 92
  },
  "incidentes": [
@@ -927,6 +927,12 @@
      "titulo": "AI-powered hack hits NASA, Nevada nuclear test site and 80+ US agencies - 헤럴드경제",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VQk12MDg5OWpqQmIzaGxQSXpZeHJVb1NDdHEzRklYU1JpRnFKOGY4MTVFc2FRWXoxVmFXWWhtdVVVaHRxWmMxRUIyQjRxeG4tdzNvUTZB?oc=5",
      "fonte": "헤럴드경제",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-powered hackers hit NASA and dozens of US agencies, Reuters reports - The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DUVM3NGROR0E4SVdpbzNGMENlSUVNM3lTcXJId01JbWd2VDZ3eHZRYU9UWHIwRWR2WGUyUjRFaDc4dWhoa1RZNGhYaHUxX1ZZNkROZXJ2VTdUQmZ6U2gwYzVkX1VLSlFVOTNKMzZsdWRfeHY4Y2c?oc=5",
+     "fonte": "The Next Web",
      "data": "2026-12-14"
     },
     {
@@ -3327,6 +3333,12 @@
      "titulo": "Hackers reportedly hit Justice Department in AI-powered IIS attack wave - MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFRCejR5Xy16c1k4OWx6YU8tV3lFOE9ZdlhVWHU5dUpQOGRsWks3dG12LS1QbW9DSktORjJLQTM5akJmWjAzWjIxeWpnNmxWLUtlRjAxZTNoWWZlaFZrdGkxUWhLQTVSY19ROVhSRWp0djByaVNYSVlCYW9HY2JCT21CM081TFJNTWU2d0Q1eWIxd1NEdmZhSnB0dWtZdW1wM0NxeER1LW9WR0ZZSXY1cWJjRXQ?oc=5",
      "fonte": "MLQ.ai",
+     "data": "2026-12-16"
+    },
+    {
+     "titulo": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw - Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVktOTlpNNEVRMWxfS2JmUEtremxjcEJPdVdGdlRwZ05kU3dTZEh4V0o0QlVBMkhLMHBkcWF2WEczamhNSmFZMHhXNTZDa2VfWi01dTF4d3hpSUoyNW9tUFR5VWJFTENSTkx2OGNTcEtUaEFtUjlra0dmTk40YUI5UQ?oc=5",
+     "fonte": "Decrypt",
      "data": "2026-12-16"
     },
     {
