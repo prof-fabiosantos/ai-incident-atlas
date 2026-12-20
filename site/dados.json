@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T18:39:32+00:00",
+ "gerado_em": "2026-12-20T22:35:55+00:00",
  "totais": {
   "incidentes": 284,
   "casos": 235,
-  "noticias": 2323,
+  "noticias": 2326,
   "repercussoes": 92
  },
  "incidentes": [
@@ -220,6 +220,12 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ULVhvZTNrMGxaOHE0SlA1RGdSeDR3LWxJZV9NSDIxaVk2clo0ZGwzejVQR0FQSTdsUzc2SHNmRlVFV05OYmFRUWxIRk10YmIwNTVDd3Rfa2thZVE?oc=5",
      "fonte": "Bundesamt für Cybersicherheit BACS",
      "data": "2026-11-24"
+    },
+    {
+     "titulo": "Switzerland Confirms Five AI-Powered Cyberattacks, Four Successfully Breach Computer Systems - The 420.in",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGpUakxncDdnc3NrXzBsRkJIRWhPV0pWX184ajc0dGtYbE4zZmx2VldBa0IxS1pjenMwSXVqTFNPSnd2TUx6bFZ3UE9ZVXZZdVJ0dEVQMjRER0t2TjRuYk9kV19nRHcwUVlSOWhCOFlROTc2U3piV0FIcHVPakpsRC1pSDgxWld0YjlnZXNRcU5SbmFCVG83S2pYUXA5SEh3cFJNZVhqU2wzTm8wRC13?oc=5",
+     "fonte": "The 420.in",
+     "data": "2026-11-26"
     },
     {
      "titulo": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
