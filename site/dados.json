@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-21T13:36:09+00:00",
+ "gerado_em": "2026-12-21T19:16:40+00:00",
  "totais": {
-  "incidentes": 289,
-  "casos": 240,
-  "noticias": 2346,
+  "incidentes": 290,
+  "casos": 241,
+  "noticias": 2355,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4384,6 +4384,30 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iM19KN28xMTFhbV81dHR1RjROTjhXQkk2Si1SVU81X0xOak80MkwzTnA3Rll4SG5Ubk5JUGg1MklKOFhxdzU3NHd2LWM2ZEd2dTRxcTRjMFF6eUEyc2E4aVZfanZSSWNWMkxGOVBYdGp1RFFkelHSAXZBVV95cUxPYjNfSjdvMTExYW1fNXR0dUY0Tk44V0JJNkotUlVPNV9MTmpPNDJMM05wN0ZZeEhuVG5OSVBoNTJJSjhYcXc1NzR3di1jNmRHdnU0cXE0YzBRenlBMnNhOGlWX2p2UkljVjJMRjlQWHRqdURRZHpR?oc=5",
      "fonte": "IT Forum",
      "data": "2026-10-17"
+    }
+   ]
+  },
+  {
+   "id": 294,
+   "caso": 292,
+   "titulo": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-21",
+   "ultima": "2026-12-21",
+   "fontes": [
+    {
+     "titulo": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-21"
     }
    ]
   },
