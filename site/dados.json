@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-21T02:22:40+00:00",
+ "gerado_em": "2026-12-21T09:20:57+00:00",
  "totais": {
-  "incidentes": 284,
-  "casos": 235,
-  "noticias": 2329,
+  "incidentes": 285,
+  "casos": 236,
+  "noticias": 2333,
   "repercussoes": 92
  },
  "incidentes": [
@@ -5008,6 +5008,30 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTQ3OEdFeFYya3dRSUVBV20yeHRrbmNyb3p1ZThxOGlaUkFwekdhRVNDYkNsZ2o1TGdrWHh5LV9OWGlWNXAtNWJJOFJ1cVd6aWRJUUZ0a3pSSWdrZHAwelNLdlRkMjh3WWYyX3pUUV9ESndSRTMtQVRtVWl6NTkwN091dG5EaV9VdHFQYW5VcHFqUXZFRV8zbTlaNNIBoAFBVV95cUxPWDNwWGFWRHYxdC1Tc3JOY0k1bnU0R2JQd3lXdWtkd2o3UHpwb3A3Z2RvVVVHZk4tb0d6WWVpWDJqLXVCei10YWplWWhwNDRHZUh4UE9nV1ZIQjNna3FzZUNZY1A0TUViSFJsM3I3UldRSHpWTU55VUsyRXhIY3N5N0dGRHZ1TzhBUjI2dDA3UzB4NU1PZ1F5UFMyNnQySldY?oc=5",
      "fonte": "SecurityWeek",
      "data": "2026-10-02"
+    }
+   ]
+  },
+  {
+   "id": 289,
+   "caso": 287,
+   "titulo": "Gigante do varejo australiano Woolworths fica fora do ar após ataque hacker - bra1.com.br",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "aus",
+   "pais_nome": "Austrália",
+   "numerico": "036",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Gigante do varejo australiano Woolworths fica fora do ar após ataque hacker - bra1.com.br",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc3RVYThydWN2MlR0dmROR1cyYVNXR2lZOWdyallKMjVLN1c5ZlA5RDRNWmY0dXRldFMybHcxczFmbnpfSDdOSmptam9xSmV2dG9pZGpIZ2IxWVRsZG9ST1Nkcm9uWHhCdENuX1N1NDRBWDRGVW9ScF9nQUpXcFJRWHptNTlaWVRodWNnUnhTZHN5LTJtdER3VWxvQUJMU3NoVXZpM09kd3dqUzVXMlFNYk00Y0EyNksyUGF4OQ?oc=5",
+     "fonte": "bra1.com.br",
+     "data": "2026-12-16"
     }
    ]
   },
