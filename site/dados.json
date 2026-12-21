@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-21T09:20:57+00:00",
+ "gerado_em": "2026-12-21T13:36:09+00:00",
  "totais": {
-  "incidentes": 285,
-  "casos": 236,
-  "noticias": 2333,
+  "incidentes": 289,
+  "casos": 240,
+  "noticias": 2346,
   "repercussoes": 92
  },
  "incidentes": [
@@ -633,6 +633,12 @@
      "titulo": "US officials say China-linked hackers likely used AI to breach CIA and FBI systems - RuntimeWire",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZGZlQS0zTzFqUzQxTjZzRGNmLURHYWZzaG9tV25QR3kweXF2eE5MOHExZFNmMGlpVnFkRzBIZmxEenBFb1ROWi16cGlKX1ZsUkdOT2pXeXBMQV80S1NrNmpfU2V3cE4zd0JwVzgtMzRxTlA4b1QzVGZaQU9yZnRiNGtGRTNSOGR5WmYzUWd6b1N2VmtiYUlGTUE0QWNtWEJkVzBKc3pDV3F1NlU?oc=5",
      "fonte": "RuntimeWire",
+     "data": "2026-12-04"
+    },
+    {
+     "titulo": "China-linked hackers used AI to breach US agencies: Report - Deccan Herald",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlhvell4RGx6NnZZRHFxNExoOWU2WnRzdW1SSjBZb3NjQktpbmJDaE54SVIwSnJralNiNnJ0YlBDUDR1N1B2aW1TVThfelV5cS1jdUdwZHh2ZVBrV2d3UFBFMkEwNjhuTlNmazgwdW1JbkNlNWpTS050eWlDQjlkaGloZ3BRYlltMHdYZDZMWlNaeUM5YURNSFZwNGVxcXpKWC1wNlNn?oc=5",
+     "fonte": "Deccan Herald",
      "data": "2026-12-04"
     },
     {
@@ -2420,6 +2426,30 @@
    ]
   },
   {
+   "id": 293,
+   "caso": 291,
+   "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-21",
+   "ultima": "2026-12-21",
+   "fontes": [
+    {
+     "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-21"
+    }
+   ]
+  },
+  {
    "id": 288,
    "caso": 285,
    "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -2518,6 +2548,30 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-abuse-google-ads-bing-redirects-to-push-claude-clickfix-attacks",
      "fonte": "BleepingComputer",
      "data": "2026-10-09"
+    }
+   ]
+  },
+  {
+   "id": 291,
+   "caso": 289,
+   "titulo": "Allstate tira sistemas do ar após ataque cibernético que atribui à IA, em onda que atinge seguradoras dos EUA - CEO Economy",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-16",
+   "ultima": "2026-12-16",
+   "fontes": [
+    {
+     "titulo": "Allstate tira sistemas do ar após ataque cibernético que atribui à IA, em onda que atinge seguradoras dos EUA - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3hzMEpkZUpCS2tHaHdWSkJZYzZfcHV5c2VUOUFMOW1PN1IyNUpNZ3F1d3FEZjU5WGRvQmY3MjBPejdla3RCb1FpTjNSYlUtbXRnUU5nQ1JnZW5SV3ZSOHJWWVo0N0NiSE5LRHFLazlvZmEyTWhoUHpWdVBZekdxTTJGb2Z2YmZzU0tJMVFsMG9xWW9JZWdUcjFNcHZ0UXYxWmE3eGpBUQ?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-16"
     }
    ]
   },
@@ -4168,6 +4222,30 @@
      "url": "https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html",
      "fonte": "The Hacker News",
      "data": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "caso": 290,
+   "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "google",
+   "defasagem": "mesma_semana",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-21",
+   "ultima": "2026-12-21",
+   "fontes": [
+    {
+     "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-21"
     }
    ]
   },
@@ -6016,6 +6094,30 @@
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjFQcHBHNjlqQjdOLXREaXN1azBlLTViSFkyOUREMlF5RjJDYnFTSkJ3WGctMkx1WDB3SEI5c3Fxc1ZJS2J1OUdUenp0ZjkwOFZhYkRnNml0U0czYVRHRTMwZFhLWUZIMXo2M1hMVkZwZk9DcnhsbUlUNjBwWHpqWjVKengyMmRwVnhmVjhtUUFDUGlwRnRQNkFNWU5fQQ?oc=5",
      "fonte": "OrcaRouter",
      "data": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": 290,
+   "caso": 288,
+   "titulo": "DoorDash confirma vazamento de dados após invasão com 'ferramentas automatizadas de IA' - iMasters",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-05",
+   "ultima": "2026-12-05",
+   "fontes": [
+    {
+     "titulo": "DoorDash confirma vazamento de dados após invasão com 'ferramentas automatizadas de IA' - iMasters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQW9oN0dDVWJrUVNfUEJLLVFFcW9MWG1Cc3lxTmdmOWZJS1o2VzQ2WjR4OEpmZ19oQnJzVTBCYy0tQ01FdS13My1La1VraEFVRnhBRWhKSGl6S1hjNEtlMTdudDZBVDdjeFBJVmwwRTV2WUY5UGFEY0FQZE5laHZ6WTh3RWdGck4tanEwdkVnc1hib0p5VzZWUlBiNnhOTnhMSTQ5Z0FPU3Fxc2VpWUc4VQ?oc=5",
+     "fonte": "iMasters",
+     "data": "2026-12-05"
     }
    ]
   },
