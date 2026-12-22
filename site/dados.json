@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-22T09:13:38+00:00",
+ "gerado_em": "2026-12-22T16:59:46+00:00",
  "totais": {
-  "incidentes": 292,
-  "casos": 243,
-  "noticias": 2369,
+  "incidentes": 294,
+  "casos": 245,
+  "noticias": 2386,
   "repercussoes": 92
  },
  "incidentes": [
@@ -2470,24 +2470,36 @@
   {
    "id": 293,
    "caso": 291,
-   "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "titulo": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer - The Hacker News",
    "papel": "ia_como_ferramenta",
    "gravidade": 3.0,
    "divergencia": false,
    "confirmacao": "imprensa",
    "empresa": "nao_informado",
    "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
    "primeira": "2026-12-21",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-22",
    "fontes": [
+    {
+     "titulo": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeU0tV0JCcVNzek5kWTNaS1BweUVUOGt6VFl0a2h3UkwyUGxJeDNzX1ROdE1RSDQzSVFxU0c1UU96Rkl5RXctLXRkWlpZNEZJYWV4b3pTWlJNbnVkdmVnUEYzV1dxS21GVU5oQzBKUWtpVXNqMTBPSnc0SEJkMnJnNUVBOA?oc=5",
+     "fonte": "The Hacker News",
+     "data": "2026-12-21"
+    },
     {
      "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
      "fonte": "The Hacker News",
      "data": "2026-12-21"
+    },
+    {
+     "titulo": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -4724,6 +4736,30 @@
    ]
   },
   {
+   "id": 298,
+   "caso": 297,
+   "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
+   "papel": "agente_em_producao",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-22",
+   "fontes": [
+    {
+     "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3RvemJSTFd1RnFlMnNqVHdjdUpKcDliWnVkVG52MnlYa3F3MUlvMHpEOWhGNGl1bkhENFduYzFyYjl0eGx0am42Z1FIb1U1REhOOUMwQVZuTVlrenBwb095UmQycmpqTEVHbjQyanU3SFFMRnJndWM0MWVPdTFIcXlpdkE?oc=5",
+     "fonte": "Painel Político",
+     "data": "2026-12-22"
+    }
+   ]
+  },
+  {
    "id": 159,
    "caso": 147,
    "titulo": "Rogue AI accessed Medicare data but broke no laws - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -5302,6 +5338,30 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzLTVGLURLWE9hR0N3ZDNlbGVFdkN3a2dkTGpkY3VDUWg2R0oxSUF6eWZzUktzaHJoTl9VNEYwdjduYkY5VVJ3VmhvUFRtRlZIY3BreDdmTmhmQ3JhczZSeEM1UnJEUktkRU15cjJ6di1QYUREMk5HQWhsQUowdU0?oc=5",
      "fonte": "Kursiv Media Узбекистан",
      "data": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "caso": 296,
+   "titulo": "AI agents used in hacking campaign targeting US, European defense industries",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "global",
+   "pais_nome": "Vários países",
+   "numerico": null,
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-22",
+   "fontes": [
+    {
+     "titulo": "AI agents used in hacking campaign targeting US, European defense industries",
+     "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+     "fonte": "The Record",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -5901,6 +5961,18 @@
      "titulo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
      "fonte": "The Hacker News",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+     "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+     "fonte": "The Register (segurança)",
      "data": "2026-12-22"
     }
    ]
