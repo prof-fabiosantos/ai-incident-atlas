@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-21T19:16:40+00:00",
+ "gerado_em": "2026-12-22T01:39:51+00:00",
  "totais": {
-  "incidentes": 290,
-  "casos": 241,
-  "noticias": 2355,
+  "incidentes": 291,
+  "casos": 242,
+  "noticias": 2361,
   "repercussoes": 92
  },
  "incidentes": [
@@ -250,6 +250,30 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlEtT3NOXzNEM3kzZVZaNV91alh2SjYzcXBPcGd1ZEZBeE54Ti10djMzLW16U2NvbnFQOTcxbEdqNThBVHA1aU93ZlAtcjNXckU4T3BIc1BnZ0tWdk42NS0ybjBCM0x0YjBFbllmM3JPcS1lRlo1OEIyZ01UOTdta3hLekE4QUlONldJbzFNTHZxQml5bHV6Y0YwZ1RTTmlOZWFFV2RGdDZCa3NwV0tZSmdpdw?oc=5",
      "fonte": "Martin Cid Magazine",
      "data": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": 295,
+   "caso": 293,
+   "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
+   "papel": "agente_em_producao",
+   "gravidade": 3.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-22",
+   "fontes": [
+    {
+     "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aWNQUDdPMGhqQ1lPdmM3d21wR19qMm1KT2tjQTVuSmVIemVHa1o2QjJqd1l4Z0RZU0VoSEhYSjdyb2E4OXVjN2haWnBZLU15U05ES0NvUHpEZw?oc=5",
+     "fonte": "Cryptonews.net",
+     "data": "2026-12-22"
     }
    ]
   },
@@ -6064,6 +6088,12 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWtjOEVfNnNZc0FKcy1JTGE3OGQ5bEVWZHdCbFBjUjg2NjRLYlU5NVZkdG5EdTd1aGtjYUlNdFhtZFhFc0xYMVlPTmxGVVhNWkNub0NVcTlTckVBVnBnQnBtTGc1X1NfeEZuRmRDYVBodDByMV8wYVlRZTZ6VzV0UHlURU5QSlFBeGQ5UGpXNXM?oc=5",
      "fonte": "FinanceX Magazine",
      "data": "2026-12-10"
+    },
+    {
+     "titulo": "Group-IB Uncovers AI Agents Breaching 15.6 Million Financial Records in 54-Hour Heist - FF News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFVOV3FSdEZ1R0tNaktIbWlReGxTRUtvZFVZdEZ0S2VrSTlQS0NoNGpud3hLck80X1UtMlBLRExDNWZfSE9aeUhpdUVrN1VwQ2ltRENGSzdkYS10M1NlVk5vcUpEVFVaNF9zMkZFTzBoemxMaGQxTUFqclhRNFRBaXd5LW9sX2VucHNsSHg2S2xmSmpKR3p6QllhaUNZaE8xemRua3RUVy1PWk9NZmNqZ1dmRQ?oc=5",
+     "fonte": "FF News",
+     "data": "2026-12-11"
     },
     {
      "titulo": "AI agent spent 54 hours inside lender, reached 15.6m records - Ticker News",
