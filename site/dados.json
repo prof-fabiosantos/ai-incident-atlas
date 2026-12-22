@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-22T01:39:51+00:00",
+ "gerado_em": "2026-12-22T09:13:38+00:00",
  "totais": {
-  "incidentes": 291,
-  "casos": 242,
-  "noticias": 2361,
+  "incidentes": 292,
+  "casos": 243,
+  "noticias": 2369,
   "repercussoes": 92
  },
  "incidentes": [
@@ -270,6 +270,12 @@
    "ultima": "2026-12-22",
    "fontes": [
     {
+     "titulo": "Kansas declares AI-hack disaster; claimant SSNs since 2018 at risk - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDNYMW1MbnlKamhId09WNFVkeTVuM0o3bGplMldBRE1vTHFEbGxveDdRQkJxRmQ4dmU4U1A4YzMySHZzLUp2eU9sdDU3bzBxZ1NVZTVCdjZTN2RaQkZ3bnFsZE5neFNGYjRuaTZSUHluQXozQ3Q2OUVoLTFud1RxTzY4Rl9UOGVnWnhMZlFjdw?oc=5",
+     "fonte": "MLQ.ai",
+     "data": "2026-12-22"
+    },
+    {
      "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aWNQUDdPMGhqQ1lPdmM3d21wR19qMm1KT2tjQTVuSmVIemVHa1o2QjJqd1l4Z0RZU0VoSEhYSjdyb2E4OXVjN2haWnBZLU15U05ES0NvUHpEZw?oc=5",
      "fonte": "Cryptonews.net",
@@ -393,6 +399,12 @@
      "titulo": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft - Decrypt",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUZTWFZFNnZQU0s5Ml9fNzh1SmJVMG5COEU0Vmlzb1RyTXA3N1JwbUdkODEzMEpuWnphcUlNMW15N1hjcGl0MHI4RktXa3MwLWJJQmY0YnJTZUpFa3hmREY3c0FiZTllb3VpV1QwbzZmU1RJZXNmUjBUT1Rydk9WLTEwM3J6c2FjYlVFag?oc=5",
      "fonte": "Decrypt",
+     "data": "2026-12-01"
+    },
+    {
+     "titulo": "Canada warns public websites could go offline after detecting AI-enabled cyberattack - Help Net Security",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTUVRZ2Z5S2IxUElHQXBvOGV6NElsNUFRclpZMkNHbFdISlkyaFBGSmVWQVFPSEF2VlNRZFRwbWlpTWpBcTRkcjZRenhYTVViU0xwcS12VHo0VURmNkItazlTaFRsSTNZZ2NrYTc1T2lJeV9rZ3p1M3owOUUyRV9TeWdrVlFQUQ?oc=5",
+     "fonte": "Help Net Security",
      "data": "2026-12-01"
     },
     {
@@ -939,6 +951,12 @@
      "titulo": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA - G1",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZmlGcFlxRjVWZ3NhZnBhNEYzTVd4cm50dmJuQW4zMkVaOHFBTEotc1gtc3FmVkIyNWdTNi1PWVdDcWRoUUhETFZ0c1hXS1loMlNJaE1YWmNWdkxGY295T1hDUWtyMm5hTEE3Z3JVdk9EQ0JxdTFhRW9OSVpDVWN6TTQ0NEUxdEF2ZEZ0NjMwVGVCX2VpM094NTVfUXhmV0c2RXVRTDZCTTM4ak1XeU4zU0ZOQTk0UdIBxAFBVV95cUxObkJsRVJ4d3gxM2VSNXlpeVhsMm51eXA3eTBaMF9fMEhxbnp1bzV0TENqWTVHdl9fbUZZTXVQVWhjemQ4VExRb3ZVZ1FVTDJMUlMxSGYzR2V6QVhJcjdIQ0hmMU0tMEhZbDFPVmtqbFlzT0xOeVdLazJPRnNsZVFDQU0xcXpFSVFIb0ZtQUI1UXFBSzRKOE5FMGw2UDN1Nk1icDdKXzhhdk1ja0t0dFBraFBMLXBHUWh2eVZXamFxeC01R1F1?oc=5",
      "fonte": "G1",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI-powered cyberattacks breach NASA and nearly 80 U.S. agencies - Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9yQnE4bWxsVlhMZU1qNXJoR0JvbzhoV1pKdURzbklIY3RoTHlodlJiN0pyQ0piNEVlSm8weV9DT185T01EQ0EtV2NmR0FWaTRuYkJGdGRqek9YODV6WnZQdmYyMUFfT25ULVFYc0JVOWFmYmdGMV9QNUhYYVNXbDYzWm9uRS1vdjFIU3FR?oc=5",
+     "fonte": "Ticker News",
      "data": "2026-12-14"
     },
     {
@@ -5860,6 +5878,30 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFVoUm1BYWE3QUVLT203MFZGZWNzaTJwcldpbUpDZGdRRFVVZXlmU2dGVmdDWVM0cEllaXFlNkVPNm5FdXNhc0hLNm40cFRaYjJKbl9xbU56N0JkNHdWTXI0RXBfcHFCbUlXRjF6SXF4TU0wcFBkM2ZCVmNYNTdWSnB0STk?oc=5",
      "fonte": "Business Insider",
      "data": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "caso": 294,
+   "titulo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "mesma_semana",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-22",
+   "fontes": [
+    {
+     "titulo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-22"
     }
    ]
   },
