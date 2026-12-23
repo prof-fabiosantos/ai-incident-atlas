@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-23T02:38:38+00:00",
+ "gerado_em": "2026-12-23T10:30:38+00:00",
  "totais": {
-  "incidentes": 295,
-  "casos": 245,
-  "noticias": 2397,
+  "incidentes": 296,
+  "casos": 246,
+  "noticias": 2406,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1262,9 +1262,15 @@
    "pais": "usa",
    "pais_nome": "Estados Unidos",
    "numerico": "840",
-   "primeira": "2026-12-16",
+   "primeira": "2026-12-15",
    "ultima": "2026-12-18",
    "fontes": [
+    {
+     "titulo": "Ciberataques com recurso a inteligência artificial atingem agências governamentais nos EUA através de falha da Microsoft - CNN Portugal",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMlFBSFpnTWxYSzQ1YndvaFE2aUZSNE5CcF9xWmdXRDFjYTNxcFZXUmpvWXFtNWk4RDFqYXpFRjZuYkt3cV9OYWFKRURUU1hpdk5qRjY4aFVVWm5GRzJKXzgyWUFRQmxYaTZCOHRUdGNnbmtQaWFEazJ0OHNaZWJadEVneDBudmRzVWR4R0YtNF9VYS1FaWJWTTlZTmxMeDA1SnB5UDlCN2g0WmRSaTVOUXo2RDE4TUxXYXZXSkp2cFotSXB0a2twWUdtdkI4bUU1MDF2S1VlNmRrUWNiVTVFTFFxUm5kYXBVTHB2NDdOY3FCSVh3Sm9rbnBON2Q5VTZkaXI0alVTMHhpQ1E4WEZ3bVAwcTVzNUQwUEFMNm9JWXBrZTBNVVVFOUNCTlBiSERxZDFZQzd5ckJjem1RSmdRRWVLYw?oc=5",
+     "fonte": "CNN Portugal",
+     "data": "2026-12-15"
+    },
     {
      "titulo": "Hackers com IA atingem Departamento de Justiça dos EUA - SpaceMoney",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUkhmRDhrclktRGc2b0JrSVNHQWx0NFVnM1JXcVpObndrdlh0eGg1TFpFVHRvZEdIOHljQjhQQjduMDV0TWo3c0d6NzVSV3pPeDlpZDFEekJoMy1NcWFtRkFWaUZVX05oTDI4RFMtRWlkbHhVTHdXbk1Za2o2NklJemIzSGZYUDB4T2RGNFpn?oc=5",
@@ -1810,6 +1816,30 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXlGREl6YXQzX2thTjRZZm5TZkctNmRhWnhjUlZ4ekYyejBLY0xvbFM1YVZlTVRaX1dTNkh6eU04eFc3R2pmeDJvR3lOdUJpblBub2RKUlpMOHBYbXpvZU9CaXoyeHpHLUNVSnBGZm1fcGlHMFZzZDM1Y1NGUm1ydXdDZnlwOXFlbDF4OFd2Q2h0SDc4S0ZZb2hmbHdDcVE?oc=5",
      "fonte": "Startup Fortune",
      "data": "2026-10-16"
+    }
+   ]
+  },
+  {
+   "id": 300,
+   "caso": 298,
+   "titulo": "AI-Powered Hackers Compromise ROM and Game Mod Download Sites to Distribute Malware - GBHackers News",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-23",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "AI-Powered Hackers Compromise ROM and Game Mod Download Sites to Distribute Malware - GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZG13R1NlQ0xVOFFpREllcVRpYVZiSndaOWlvOEpHbDZLVHJlNGpiRElRYkVDeWFzZTF2QnVwOGs5UlNaWU5nbUlrWkhYZ2VfcFEyX9IBWkFVX3lxTE82M09ESGxIQ21WN0ZxbWNVdkl1ZHg3QUo5cDNZcko2aGRyd0E0QnZ2SFdxRVhOdlAybUc3VERPNmI2OU9EWkZOajRsQzJkTUxiNHdrTjFmMVJXZw?oc=5",
+     "fonte": "GBHackers News",
+     "data": "2026-12-23"
     }
    ]
   },
@@ -4610,30 +4640,6 @@
    ]
   },
   {
-   "id": 183,
-   "caso": 171,
-   "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.3,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-11-23",
-   "ultima": "2026-11-23",
-   "fontes": [
-    {
-     "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeExtcnFZbFNYSXlwOXUwQ0pkY1BrTHZCVUltWHJVRVBsLTZrQm5RMzhXdjdhdDVIUF9NWmVLSWV0NHRuU0I1SGp6ckRiNzV5WlR6bW1NaFIyc18zdUZKb0ZvWWdXeDBSeEpiVnQ1LXNlY0lXalg3a1hZNENvejlXRmQ5TG9wTVJYbkg2aGdSQkFid0kyZHBoa3RLNmdTSHFDTjVON3hWdE45ODRWcHBDdms4QXZGSVFhWXlBbWpkcG4xcGtZQkRRR1Rpb0tMSW1ZS1FvaUVTOS0xdw?oc=5",
-     "fonte": "UOL",
-     "data": "2026-11-23"
-    }
-   ]
-  },
-  {
    "id": 115,
    "caso": 100,
    "titulo": "PHP2Shell Exploitation Hits Government Entity Amid Global Scanning and Signs of AI-Assisted Hacking",
@@ -4900,6 +4906,36 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTg1TEhqaGVOYTZVWVJnV0dCNFFPRUV2VldHblQxVG84QUpqb0hjRTFCMEF5QXAwMVNBRUJrR3JOaUFLbS1vYU1yb3JjY3pnTWRQUkRnOWhFR0lQSG54enhDWXhlOHlZRGhwTnVSWWg1TzAyQkdLTHBvTlFvbXphYkx4ZUUzUndGYzZGdU1JaG1kZTlaUEdvcDJ4cWpMTGx4MkpvcmUzXzN5Sjh5enl5aERB?oc=5",
      "fonte": "Gazeta do Povo",
      "data": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "caso": 171,
+   "titulo": "Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-11-23",
+   "ultima": "2026-11-23",
+   "fontes": [
+    {
+     "titulo": "Helton Simões Gomes: Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeExtcnFZbFNYSXlwOXUwQ0pkY1BrTHZCVUltWHJVRVBsLTZrQm5RMzhXdjdhdDVIUF9NWmVLSWV0NHRuU0I1SGp6ckRiNzV5WlR6bW1NaFIyc18zdUZKb0ZvWWdXeDBSeEpiVnQ1LXNlY0lXalg3a1hZNENvejlXRmQ5TG9wTVJYbkg2aGdSQkFid0kyZHBoa3RLNmdTSHFDTjVON3hWdE45ODRWcHBDdms4QXZGSVFhWXlBbWpkcG4xcGtZQkRRR1Rpb0tMSW1ZS1FvaUVTOS0xdw?oc=5",
+     "fonte": "UOL",
+     "data": "2026-11-23"
+    },
+    {
+     "titulo": "Epidemia de ataques: hacker chinês engana IA dos EUA para agir no Brasil - UOL",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNklmVkI1Y2Z2dzFFOWtQMVhPOVlaV3lCRHZjQlpIdXJMUEdLWHFrUkd6dlQ1d1BvcDdCcVBoWUVLcjJMMlNKMmtQeUYtRU1IWjZXb183aXplOWl4cmFwQ2VWZmtnakJDVk83Y2Ria2oxTTMySm9KZjJOUzYxS1hyalNRLVhRbGNpMnVkb09UbWxxWWdmU2ZxbzgwTnlEajNVcDh6anlFVXdQOG9aWEh4Q3Zqb1h0TmhZMnJVdE9XZVdWQlZJMTZxVDVR?oc=5",
+     "fonte": "UOL",
+     "data": "2026-11-23"
     }
    ]
   },
