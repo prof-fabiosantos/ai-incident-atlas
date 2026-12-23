@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-23T17:59:40+00:00",
+ "gerado_em": "2026-12-23T23:17:17+00:00",
  "totais": {
-  "incidentes": 298,
-  "casos": 247,
-  "noticias": 2416,
+  "incidentes": 299,
+  "casos": 248,
+  "noticias": 2421,
   "repercussoes": 92
  },
  "incidentes": [
@@ -148,6 +148,42 @@
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0FYNTFfTi0zMFQ3WVVnSDJzVlBDejY0QUJOR3R3Zmg3OEZSMC0tWFpaa1R1ckRLR2JLbnRodkotLXNNdjcxWF9SLUtHM2FRSUlPZExPb0w2T1NTMV9EUWhfMmJlUEY4alFmZWZCeHdJZ3VzajZOQ1ItUGpnSzBxYy1FWmU?oc=5",
      "fonte": "OrcaRouter",
      "data": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": 298,
+   "caso": 297,
+   "titulo": "Kansas decreta estado de emergência após ciberataque com uso de IA invadir sistema de seguro-desemprego - CEO Economy",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.9,
+   "divergencia": true,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3RvemJSTFd1RnFlMnNqVHdjdUpKcDliWnVkVG52MnlYa3F3MUlvMHpEOWhGNGl1bkhENFduYzFyYjl0eGx0am42Z1FIb1U1REhOOUMwQVZuTVlrenBwb095UmQycmpqTEVHbjQyanU3SFFMRnJndWM0MWVPdTFIcXlpdkE?oc=5",
+     "fonte": "Painel Político",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Kansas decreta estado de emergência após ciberataque com uso de IA invadir sistema de seguro-desemprego - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDZhcGhQb0x2eHpzaGpUSm83WnZJcklwQnR6OVlSb0g5bTEzNTNRR0l5ZUZ2U2hEaHJHRkpwNWlrTXpYRjZQRGc4bjRrM194NXllbUdSMUp2ejF2OE9RQlJJRlh5cHRzMzA3bnRFTGNZeHRKeXZLMnZDa19EWkREYmRoSEtOX0JLN3EyVWZUa2k2d1R2N01tSkJZZVhsTmUtRHZMVUFGcw?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Kansas decreta emergência após invasão com IA a dados - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFdKR3l0TnBfem11b3Z6OWpxeFR3Yi1iSWV6TmpiTE5xcHlqWlFocnU3ci04ZmRwVXJHbDlzMHlZb2pIYU9lcUh0UW1ZOU9PNEo3TW1zNkVvTEhXZ3Byb0RvM3BsNFl5NHFidmk3UmVORGQ1WUYwbm43UkdCcUtxZktCd0o0blZGb3daOQ?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-23"
     }
    ]
   },
@@ -2583,7 +2619,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-21",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "fontes": [
     {
      "titulo": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer - The Hacker News",
@@ -2602,6 +2638,12 @@
      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
      "fonte": "BleepingComputer",
      "data": "2026-12-22"
+    },
+    {
+     "titulo": "LeaderboardCoup: 10.000 habilidades falsas de IA no skills.sh contêm malware para roubar dados do usuário. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHVST1VLWlAtbGlCN3dLWE93Z0VHNmJQNXZEd3dOVVpfd1NQXzNlVzRjMGxiaXVBaWoyZ1dfOWJBMW5fdFZrUXYzT2FIdGJybEY3M29HaWU1R3YyUkl3eWVycktybHNSbXhzNktHNFVzZnN2anVhcnQ0LU91NmZtOFpaVFBOWmZjUW10SlV5ejhtc2dMQnVNWnNwUkl1QWg0SThvY3ZsSzJVX2hTM2Jlc3J4ZDN1YWhhSHJyaXN3?oc=5",
+     "fonte": "Vietnam.vn",
+     "data": "2026-12-23"
     }
    ]
   },
@@ -4814,36 +4856,6 @@
    ]
   },
   {
-   "id": 298,
-   "caso": 297,
-   "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
-   "papel": "agente_em_producao",
-   "gravidade": 2.2,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-22",
-   "ultima": "2026-12-23",
-   "fontes": [
-    {
-     "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3RvemJSTFd1RnFlMnNqVHdjdUpKcDliWnVkVG52MnlYa3F3MUlvMHpEOWhGNGl1bkhENFduYzFyYjl0eGx0am42Z1FIb1U1REhOOUMwQVZuTVlrenBwb095UmQycmpqTEVHbjQyanU3SFFMRnJndWM0MWVPdTFIcXlpdkE?oc=5",
-     "fonte": "Painel Político",
-     "data": "2026-12-22"
-    },
-    {
-     "titulo": "Kansas decreta emergência após invasão com IA a dados - SpaceMoney",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFdKR3l0TnBfem11b3Z6OWpxeFR3Yi1iSWV6TmpiTE5xcHlqWlFocnU3ci04ZmRwVXJHbDlzMHlZb2pIYU9lcUh0UW1ZOU9PNEo3TW1zNkVvTEhXZ3Byb0RvM3BsNFl5NHFidmk3UmVORGQ1WUYwbm43UkdCcUtxZktCd0o0blZGb3daOQ?oc=5",
-     "fonte": "SpaceMoney",
-     "data": "2026-12-23"
-    }
-   ]
-  },
-  {
    "id": 159,
    "caso": 147,
    "titulo": "Rogue AI accessed Medicare data but broke no laws - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -5380,6 +5392,30 @@
      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZEZTRS02WHRHbGN5MTJ4QnVobjhXdVVEa01UV2s4cVJYTGtmeGo3cjJzUC1uZmVBSXFYa1NmdUhhUlZlQ0Jvd0dnbVo1MmVhSjdfNnRDMU9MN1UyV2M1Um43MmRJa0xJVHFGTEdvWEZrTEFXLXFCVmdEcFp3alAzRlJnTnZIRzgyMVgzOUVzWUhvT25KUE93UVd3aUFXM0t2NDJMUHNDdXI4ai1jODVEQTlMeDBTUTYxVDlxdjFYQm1sdDR1VVo1Sy1wa2NXVFVJeGZGZ25YMnZQSGllNDNCTkVOX083X1Y1UWxKRjBveTFqU2ZWeFIwMEZnRERJNU9SX3B6cjF0a3Y2UjdYZ2dkcmY5RVF5c3BnVVgwQkkyZDA2SEtVSFlsMEVMRzFvU25jdHZF?oc=5",
      "fonte": "Tom's Hardware",
      "data": "2026-10-23"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "caso": 300,
+   "titulo": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-23",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+     "fonte": "Dark Reading",
+     "data": "2026-12-23"
     }
    ]
   },
