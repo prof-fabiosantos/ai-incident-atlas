@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-22T22:13:24+00:00",
+ "gerado_em": "2026-12-23T02:38:38+00:00",
  "totais": {
-  "incidentes": 294,
+  "incidentes": 295,
   "casos": 245,
-  "noticias": 2393,
+  "noticias": 2397,
   "repercussoes": 92
  },
  "incidentes": [
@@ -152,6 +152,42 @@
    ]
   },
   {
+   "id": 295,
+   "caso": 293,
+   "titulo": "Kansas declares emergency after AI-driven cyberattack breaches unemployment system - CEO Economy",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "Kansas declares AI-hack disaster; claimant SSNs since 2018 at risk - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDNYMW1MbnlKamhId09WNFVkeTVuM0o3bGplMldBRE1vTHFEbGxveDdRQkJxRmQ4dmU4U1A4YzMySHZzLUp2eU9sdDU3bzBxZ1NVZTVCdjZTN2RaQkZ3bnFsZE5neFNGYjRuaTZSUHluQXozQ3Q2OUVoLTFud1RxTzY4Rl9UOGVnWnhMZlFjdw?oc=5",
+     "fonte": "MLQ.ai",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aWNQUDdPMGhqQ1lPdmM3d21wR19qMm1KT2tjQTVuSmVIemVHa1o2QjJqd1l4Z0RZU0VoSEhYSjdyb2E4OXVjN2haWnBZLU15U05ES0NvUHpEZw?oc=5",
+     "fonte": "Cryptonews.net",
+     "data": "2026-12-22"
+    },
+    {
+     "titulo": "Kansas declares emergency after AI-driven cyberattack breaches unemployment system - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1Zxa1dFSjJmcFMyQ0dWWDVQTzJfVEhfUDNNclhpRFZ4X2dfM2RKMDg3LTNnTnBGV3E5TjRINHg3RTlGbXNFdDNyenJqVTRQY1J1eWN2dFliVEl4b0czX2ZmanMwUHpocHZqZTVoaG5aTXltZWZKRVY1TUZMSlpDWWY2Q3FfTVRMWnRfakdxbllLaVRnaHM1dExiak1vNXNqQW5z?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-23"
+    }
+   ]
+  },
+  {
    "id": 156,
    "caso": 144,
    "titulo": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
@@ -250,36 +286,6 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlEtT3NOXzNEM3kzZVZaNV91alh2SjYzcXBPcGd1ZEZBeE54Ti10djMzLW16U2NvbnFQOTcxbEdqNThBVHA1aU93ZlAtcjNXckU4T3BIc1BnZ0tWdk42NS0ybjBCM0x0YjBFbllmM3JPcS1lRlo1OEIyZ01UOTdta3hLekE4QUlONldJbzFNTHZxQml5bHV6Y0YwZ1RTTmlOZWFFV2RGdDZCa3NwV0tZSmdpdw?oc=5",
      "fonte": "Martin Cid Magazine",
      "data": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": 295,
-   "caso": 293,
-   "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
-   "papel": "agente_em_producao",
-   "gravidade": 3.7,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-22",
-   "ultima": "2026-12-22",
-   "fontes": [
-    {
-     "titulo": "Kansas declares AI-hack disaster; claimant SSNs since 2018 at risk - MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRDNYMW1MbnlKamhId09WNFVkeTVuM0o3bGplMldBRE1vTHFEbGxveDdRQkJxRmQ4dmU4U1A4YzMySHZzLUp2eU9sdDU3bzBxZ1NVZTVCdjZTN2RaQkZ3bnFsZE5neFNGYjRuaTZSUHluQXozQ3Q2OUVoLTFud1RxTzY4Rl9UOGVnWnhMZlFjdw?oc=5",
-     "fonte": "MLQ.ai",
-     "data": "2026-12-22"
-    },
-    {
-     "titulo": "Kansas declares disaster after AI agent breaches unemployment system - Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12aWNQUDdPMGhqQ1lPdmM3d21wR19qMm1KT2tjQTVuSmVIemVHa1o2QjJqd1l4Z0RZU0VoSEhYSjdyb2E4OXVjN2haWnBZLU15U05ES0NvUHpEZw?oc=5",
-     "fonte": "Cryptonews.net",
-     "data": "2026-12-22"
     }
    ]
   },
@@ -771,6 +777,12 @@
      "titulo": "Chinese Hackers Suspected of Using AI Tools to Breach US Central Intelligence Agency and Federal Bureau of Investigation Systems - TechRitual",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbXpXc0xid3VXMVlTc3dvUXJNOEZINERpY0s5VUpjX3RjWFRmUmNlWFpwdGhONU40X29XY3pkYjVtN1dOQXFhUmZVVVRyR0l3akRET3lNdG8yZEd0eG8zZDgxdUx0dw?oc=5",
      "fonte": "TechRitual",
+     "data": "2026-12-05"
+    },
+    {
+     "titulo": "Hackers Ligados À China Usaram IA para Invadir Agências dos EUA, Segundo NYT - Forbes Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOUpSc0NmRXA2bXJKb1IxT3lxODF0RWo4Unp3bDVBeTRxVElOejhqa3A4dGJHUG04ZEJ4dV9oTWszOHFIR0JmM3lQeDMwSzB4NVBxLWI2Y3A1cm03TVNHcUM2X0dlZGNtcmNTcENvemVQeFp6NXhsMmVJcGJUalpOWHpfdWFsT2ZUOEt6eWVyQzNTRzhwVDJ0YTk5R0JaMjVDMVBMdzJ1cnBrb3FaTmZ4RkRyMHN6VGlIR1E?oc=5",
+     "fonte": "Forbes Brasil",
      "data": "2026-12-05"
     },
     {
@@ -4864,6 +4876,30 @@
      "url": "https://www.darkreading.com/endpoint-security/aokigahara-stealer-developer-keyrings-ai-assistants",
      "fonte": "Dark Reading",
      "data": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": 299,
+   "caso": 199,
+   "titulo": "Austrália pede resposta internacional após onda de ataques hackers com IA - Gazeta do Povo",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-10",
+   "ultima": "2026-12-10",
+   "fontes": [
+    {
+     "titulo": "Austrália pede resposta internacional após onda de ataques hackers com IA - Gazeta do Povo",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMTg1TEhqaGVOYTZVWVJnV0dCNFFPRUV2VldHblQxVG84QUpqb0hjRTFCMEF5QXAwMVNBRUJrR3JOaUFLbS1vYU1yb3JjY3pnTWRQUkRnOWhFR0lQSG54enhDWXhlOHlZRGhwTnVSWWg1TzAyQkdLTHBvTlFvbXphYkx4ZUUzUndGYzZGdU1JaG1kZTlaUEdvcDJ4cWpMTGx4MkpvcmUzXzN5Sjh5enl5aERB?oc=5",
+     "fonte": "Gazeta do Povo",
+     "data": "2026-12-10"
     }
    ]
   },
