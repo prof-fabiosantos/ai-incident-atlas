@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-23T10:30:38+00:00",
+ "gerado_em": "2026-12-23T17:59:40+00:00",
  "totais": {
-  "incidentes": 296,
-  "casos": 246,
-  "noticias": 2406,
+  "incidentes": 298,
+  "casos": 247,
+  "noticias": 2416,
   "repercussoes": 92
  },
  "incidentes": [
@@ -232,6 +232,30 @@
      "url": "https://thehackernews.com/2026/10/cyberxero-uses-claude-code-in-campaign.html",
      "fonte": "The Hacker News",
      "data": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "caso": 299,
+   "titulo": "Kansas declara ‘estado de emergência’ após ataque cibernético impulsionado por IA - Estadão",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-23",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "Kansas declara ‘estado de emergência’ após ataque cibernético impulsionado por IA - Estadão",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMEItNDAxVG9wUExGdkhmazlhakl2X0Z4OXlLUjBwYW80RGRFRGpvNDZUaUl2ZVl3d1licmdkN01tOWc2VDFCdkVoMEJfLVdNTHU4aE9BRkpkY2NRRFRDZ0VXd2tzUnhBRnAyNUtpUHNETGN4b0F1VGwxelJWMzVHSVpNQW8xdmd3aEdMT3M3Z0E5QzNhTHV5SFZZU3h5bmx5bFE4dkR5ZzM4aTdtVnJTQlpJVElkZkFoS2lTVmhLd1NHRkxKTzhnRWxOMNIB0AFBVV95cUxQMUFsVW1wVmVPeHozLXVsSTJiSkFIMlpOc0hWNkJEVDhnNkd4ZlRKdVVuSmdTQ0VqSmI1b0VNaU9oZTNYMWtWdUpZSkhXTnNFSmg4VFpYN2h3SlBuYjFuaUJGNlFQZ244LUswOURITzdHM1A3VFB0M05HWEpuWGl6ZDVOVm9ucEFPUnljS3p4X2lKb0IzM0hTdzdKbnVVQVdvSERkUWJNSk5oSUl2bzBxNWlsRC1Hckc0eDFPUDRJckliLXpiWmNnZDVwWk94bmo4?oc=5",
+     "fonte": "Estadão",
+     "data": "2026-12-23"
     }
    ]
   },
@@ -1816,6 +1840,42 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXlGREl6YXQzX2thTjRZZm5TZkctNmRhWnhjUlZ4ekYyejBLY0xvbFM1YVZlTVRaX1dTNkh6eU04eFc3R2pmeDJvR3lOdUJpblBub2RKUlpMOHBYbXpvZU9CaXoyeHpHLUNVSnBGZm1fcGlHMFZzZDM1Y1NGUm1ydXdDZnlwOXFlbDF4OFd2Q2h0SDc4S0ZZb2hmbHdDcVE?oc=5",
      "fonte": "Startup Fortune",
      "data": "2026-10-16"
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "caso": 298,
+   "titulo": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-23",
+   "ultima": "2026-12-23",
+   "fontes": [
+    {
+     "titulo": "Hackers Replace Game Downloads With Windows Malware in AI-Powered Cyberattack - Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4taXJlX0NocW50eTh5TEVOaUE2NV9zREo0VWR6cWR4emhfY2M0dkFhZHpWdDF2VUlpa1I2RjE0TVg2Nm43dnU2NmY4dDR4MFlSbEZpLTlrcmVyOUQwNW8xZHMzeDTSAWRBVV95cUxOLWlyZV9DaHFudHk4eUxFTmlBNjVfc0RKNFVkenFkeHpoX2NjNHZBYWR6VnQxdlVJaWtSNkYxNE1YNjZuN3Z1NjZmOHQ0eDBZUmxGaS05a3JlcjlEMDVvMWRzM3g0?oc=5",
+     "fonte": "Cyber Press",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0RHBFOFN3YjZCUE13WDloYjVYVjBGSVdHbzJyRlM0dUl0dTF1ZW5ncGZMc0ZyMDItcENQZnF2U282Z1l1UWpQRzQxVzJZMFNDX3AyOE94STZ2dTlQZHRr0gFkQVVfeXFMTk1LVWR6bE10MjZsemlEMXdMV2I0N3dkVXlhTWM0UmRPYy1WZjBLU0ZaTkk3U0dTNTVpblp1SUhPRlprNEl5Sllyd2ZBUXZiYk14N3pzNnFyVkw3QWVDTGtnNDBwMw?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-23"
+    },
+    {
+     "titulo": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+     "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-23"
     }
    ]
   },
@@ -4767,13 +4827,19 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-22",
-   "ultima": "2026-12-22",
+   "ultima": "2026-12-23",
    "fontes": [
     {
      "titulo": "Emergência no Kansas: agente de IA obteve dados do seguro-desemprego - Painel Político",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3RvemJSTFd1RnFlMnNqVHdjdUpKcDliWnVkVG52MnlYa3F3MUlvMHpEOWhGNGl1bkhENFduYzFyYjl0eGx0am42Z1FIb1U1REhOOUMwQVZuTVlrenBwb095UmQycmpqTEVHbjQyanU3SFFMRnJndWM0MWVPdTFIcXlpdkE?oc=5",
      "fonte": "Painel Político",
      "data": "2026-12-22"
+    },
+    {
+     "titulo": "Kansas decreta emergência após invasão com IA a dados - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFdKR3l0TnBfem11b3Z6OWpxeFR3Yi1iSWV6TmpiTE5xcHlqWlFocnU3ci04ZmRwVXJHbDlzMHlZb2pIYU9lcUh0UW1ZOU9PNEo3TW1zNkVvTEhXZ3Byb0RvM3BsNFl5NHFidmk3UmVORGQ1WUYwbm43UkdCcUtxZktCd0o0blZGb3daOQ?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-23"
     }
    ]
   },
