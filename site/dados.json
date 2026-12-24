@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T11:44:44+00:00",
+ "gerado_em": "2026-12-24T18:59:18+00:00",
  "totais": {
-  "incidentes": 300,
-  "casos": 249,
-  "noticias": 2429,
+  "incidentes": 302,
+  "casos": 251,
+  "noticias": 2443,
   "repercussoes": 92
  },
  "incidentes": [
@@ -3298,6 +3298,30 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWU1QRlpzVzNwa2lQa0J4ZTcxTzVQUzZjMWJzdGN0M05zMjFVbGJIRkhzLWVhamRhVldIUDdPdnVLTHFKSFVTMFhMUFIycnhWOXZ5cXFfVXJrbFVQdFJyNFpuN29BbFZPNGx6ZFJ2b1JnMlQ4Skhrd1BCZlZvVnl4Tjh0YWNmeG8?oc=5",
      "fonte": "BitNotícias",
      "data": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "caso": 303,
+   "titulo": "Malware feito com IA atinge famoso site de ROMs e Steam Workshop neste fim de ano; entenda o risco - Seletronic",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "Malware feito com IA atinge famoso site de ROMs e Steam Workshop neste fim de ano; entenda o risco - Seletronic",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0tKUDNHUkNHbm42V2N2OVhkQXpuNUNjenFUMG9jN3NHaXdLeUpibXg4b3E4ZnNCVDVIb3hVM3o4Wm94SklCenRWbWNIQWFzNW0xR0tyYW5RVC1WdUFQTVNXdjNiT01lVWprck5pSkJrQmlUUEpmLWJZeUZ1cVdOajhnNi1acXY4R1R0OERR?oc=5",
+     "fonte": "Seletronic",
+     "data": "2026-12-24"
     }
    ]
   },
@@ -10288,6 +10312,30 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUx1NXhHcWJHWHdQU0VGYkRNUUl6WGFqdjVZR05HQ2lYN2NFeF9PMkUwZU9rRlU1UFJJY0hVbGFBZnZveG9Za21vVXJTRjR4Vl9BQU5EWEE0RzJXeTRBR2FRcHB2NGNVRU9YeURweExvX3hlaUE1dWdFdkRIdkl0bW5GVzE3YkFB?oc=5",
      "fonte": "JD Supra",
      "data": "2026-10-08"
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "caso": 302,
+   "titulo": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-24"
     }
    ]
   },
