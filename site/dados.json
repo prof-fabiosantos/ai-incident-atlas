@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T03:30:21+00:00",
+ "gerado_em": "2026-12-24T11:44:44+00:00",
  "totais": {
-  "incidentes": 299,
-  "casos": 248,
-  "noticias": 2422,
+  "incidentes": 300,
+  "casos": 249,
+  "noticias": 2429,
   "repercussoes": 92
  },
  "incidentes": [
@@ -9070,6 +9070,30 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDhIZnlWd1BnYzJZdTk0WWp3ZTdoaTVnTjBrN1VsVE5ONVd2RUE3bTBwTU1XQTlWMlBnUVhDOWZZbVNUMFdwbFo2SnVUaGk4R3I3bVl0eC00Mi1GRHN3VEhNQkl0OEFSNFBRUXM0TGR5UllDOVJKT3pNN2NkaG00UXo1REJEajExUGxiUVQyb2lqalZGNUNtV3NTR2NMTUMyU0dr?oc=5",
      "fonte": "Público",
      "data": "2026-09-15"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "caso": 301,
+   "titulo": "Cybercriminals find new ways to weaponize AI in Android malware - Help Net Security",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "Cybercriminals find new ways to weaponize AI in Android malware - Help Net Security",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXMwS0ZkdFZBYXVOU0UteXZ5NVRwa0RLQTNGcXNCbFdJWmdMeUtyOXUyYWxIc044bEpqaFJkdkNfa3M2S0JnMy1FQWt2Sko5NklBWGNPaG1NY3FyR2hJWVhmaHR2TTdBaXZkWWNMVkNTNEYzakNqYm9MQjZHTkJ1RE5Mc2ttUEhneVNVRXhR?oc=5",
+     "fonte": "Help Net Security",
+     "data": "2026-12-24"
     }
    ]
   },
