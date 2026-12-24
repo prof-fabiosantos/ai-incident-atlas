@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-24T18:59:18+00:00",
+ "gerado_em": "2026-12-24T23:37:52+00:00",
  "totais": {
-  "incidentes": 302,
-  "casos": 251,
-  "noticias": 2443,
+  "incidentes": 305,
+  "casos": 253,
+  "noticias": 2448,
   "repercussoes": 92
  },
  "incidentes": [
@@ -418,6 +418,30 @@
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQczNrVS11TEU0MEhGQjdEY2V6R0RqSUdhRGliVlk5T0ZtVU9kMXNNSjl1ZFhCNUYwdDBqa0VFS0ZHMXlIUmJEMzg2SXlyNmpVeVItd0twM0RfY3ZBcFhTTUlBRmxZdC1iMVE5T09LWHJNTmtacGFpdDRqX3ZTWTBzVnJua3RqRnY3TUtLVHU3V3BoSkRhWklhdWVUZkI0cFFFd0lxQTBYSnUzalJQWUp1ZTBPU21WbkpaaFNpUENRQ3kteF9WVk5saHNEUXFFZXo0blo3R21LcEtMeG9VOGdsdWZLWFA4QjFRWGcyRW1TcXcyR3V5ckFZVjV5SjNRY0tNOWZIMDVB?oc=5",
      "fonte": "CPO Magazine",
      "data": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": 308,
+   "caso": 304,
+   "titulo": "Singapore healthcare data breach impacts 1.1 million people",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.7,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "sgp",
+   "pais_nome": "Singapura",
+   "numerico": "702",
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "Singapore healthcare data breach impacts 1.1 million people",
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-24"
     }
    ]
   },
@@ -9572,6 +9596,30 @@
    ]
   },
   {
+   "id": 307,
+   "caso": 174,
+   "titulo": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "outra",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+     "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+     "fonte": "The Register (segurança)",
+     "data": "2026-12-24"
+    }
+   ]
+  },
+  {
    "id": 35,
    "caso": 2,
    "titulo": "Treasury chief says AI bosses, not their bots, will carry the can for criminal acts",
@@ -10018,6 +10066,30 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcC04YXZ3QVBIaExaXzkzZUEwaVUtQ1VvSEdkUC1lT1pyMGhQRnRYbEtoTWdORmdoaHRMbE9JOG1RZHhERlBjNWlDUWVJcUFMTnRnelJnTWpEMkhJb0hreHg3R2NSMUNTdFRpSXNjdU5sb2ZwSDNmNVZBQWJMUDVRRm5fZDlWRUdicFNfT1pBdmFvVng3M3lKM01ZVmo5aG5VcmY5VWZ3b3pJaWZDdEFkUTBoM3dWTnhMd2tJWW9hNDA?oc=5",
      "fonte": "UOL",
      "data": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "caso": 305,
+   "titulo": "OpenAI Shuts Down AI Agents After Unauthorized Access - cwibc.co.id",
+   "papel": "agente_em_producao",
+   "gravidade": 1.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "OpenAI Shuts Down AI Agents After Unauthorized Access - cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1MjdLNU5YRjFYNkpRMzRqN2JGRW1XRUVxWU5TTFpMNUNhNFhFY2pKalk2SVRwRHVjY3JmSkpFSVVqUGRiTUZ3clJvNWpLTDlOdHFjT000WnhoanlpMWZ0U2JRemlDdw?oc=5",
+     "fonte": "cwibc.co.id",
+     "data": "2026-12-24"
     }
    ]
   },
