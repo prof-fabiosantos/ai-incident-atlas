@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T06:32:36+00:00",
+ "gerado_em": "2026-12-25T14:56:12+00:00",
  "totais": {
-  "incidentes": 305,
-  "casos": 253,
-  "noticias": 2452,
+  "incidentes": 308,
+  "casos": 255,
+  "noticias": 2469,
   "repercussoes": 92
  },
  "incidentes": [
@@ -3482,6 +3482,30 @@
    ]
   },
   {
+   "id": 310,
+   "caso": 306,
+   "titulo": "Caixa desliga sistemas após ataque hacker atingir mais áreas - TV Sim Brasil",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "bra",
+   "pais_nome": "Brasil",
+   "numerico": "076",
+   "primeira": "2026-12-10",
+   "ultima": "2026-12-10",
+   "fontes": [
+    {
+     "titulo": "Caixa desliga sistemas após ataque hacker atingir mais áreas - TV Sim Brasil",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkRyV1piekdjbXF3aVR1WmxRcmJQNXZtbXdOcGxaQV9ZRUV3WkRVRTU4X2NfejVVZTFIQnNKX1R1MEJYYUNKRURGa09uOGVqMldpdHR2Yk9GSmR5Mk9GdVYtaVpheHZnbFk2RlhuYzhxbjhxUnZuMDlxSFVMTE5jQlJjWWdBRmtfdnI1OGRhNUdtSzBRamlQOTVCbllyaTZFSzB2RjNnaFBKQWM5N2xITQ?oc=5",
+     "fonte": "TV Sim Brasil",
+     "data": "2026-12-10"
+    }
+   ]
+  },
+  {
    "id": 195,
    "caso": 175,
    "titulo": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike to Target Federal Agencies - CyberSecurityNews",
@@ -4678,6 +4702,90 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOFg3djJXemo1NGdfdFhjVHI1NzF5OHlMQ19uSlJwbTFZM2hTZ1VaQk9XbzQweWlqcERYVndyV2JnX1lqak56OEtKOUVsdnA0MHhaY3JhaWNoYnZZbTU0QzdQVzNnRG1Yd3dIUE5WQUtxdEd0NTJaaXZzUF9DSHNPSGhuZjBnbjMwMnpRTHJpRnI2ZkQ5VlpsYThHRHM3WkNhQl9IVHJ3Q2JGbkVyTXVTeVJDMlpaVklTRmZqVmJVckotblBrQnE5cndjRHptSTVzVzd4aUZTSWV3T0RTdk1kTk5VZlN5dUxsSXoxVGpuRkM1anJjbmRYOWoyaGVPSzFJYUY0Qg?oc=5",
      "fonte": "Jean Brito Notícias",
      "data": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "caso": 307,
+   "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes - G1",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "kor",
+   "pais_nome": "Coreia do Sul",
+   "numerico": "410",
+   "primeira": "2026-12-25",
+   "ultima": "2026-12-25",
+   "fontes": [
+    {
+     "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes - G1",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR1FBZVFRc19iVm5jRk9ybFVnNWo0UXRnQmNpU1ltN2cxNFU2MGpmQjBIWURZWWdrNlpET01hZzkyU2xTWXVKOWF1cUVRRGNNNVhjYklRSmlHUUhDVy11VjNHYkhwT01HU0FkMU5qbUFpcTA4M3ItRlFfdjB2S2FCZHkwbzZCbjQzUWZfUGptZEVpSkEwMW9jUVRsNFB3TWpnUVp2MWZ2ZmxQblFFbnRvd3JOc2RXUjllM1RoQ1BhZFFBZzBjQ09hdDBSZmZOV3MxdENrTEp5V2VCSURkOV9XLXN3MmRYbnVK0gH3AUFVX3lxTE16R2thZ1pPSHVGX0xMdzlrOWRDaEdpX1pMZEdhUkd3VnZWSlF3WF9ITG1HRlBWUXlkQUdsMzlEOGE5c1BJaWUtR09vdWRCU2tYRU04eGZMa0pCVXFoTHUzeUQyVHEyR0Y5MHNSWWdrMldOUHRuUFlzRHA4UExIOTl1WjVJaWJ6Mi1FUnpHZjlNZEVDTHhWaC01cmIwQUd6VzJlRDBzaGhZQ1hEOTAtMTB1dXIxSGZDdnZLdzFBaXFmR1F5bDBJVzVPX2d0Q2U0UHgydEcyaEQ2MW5aaG1UOWwxaDdkUURYdUx3TmxmaHN1d3luZ2haNW8?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Ataque hacker com IA expõe dados de 860 mil viajantes na Coreia do Sul - CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWdOWXFTUnpTX09EMVRWVHRaSWdvRTFOOXVRNHdTUHh2REoydUxYY1ZzeHlHbW1LQnFmVnJtUVZZWlppTGdDQkd4WjgyZ2Z5ZnhSTzVuLWVqN2ZQU2RyLWxLSkMyZ0JyZkdyVTJaTW53NTk2T0pQSndxX3FaZDZWMDZocGdIbzZrRmhpczI4dm8tZlhZcllCWkpNX2Z5aDhzMGFNN0NoWS1VY0swUHdWYnZMV2dacmN4dnNtZkFsZUhpMDBm?oc=5",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul suspeita de ataque hacker com IA a dados de viajantes - TV Sim Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazlLNHp2NWtQUS15RGdjUjRvN3pybndMX0VBRGtEdnctR3RzajltNlRaNGJ3M0JyaTM2Z3U0UVZmZEhqbWk2c2FkZFFOV2tBNlJwNC0xemdXTUVGWW00X1hwd1FnXzZlZHJYVXUwcUxMT0M3Y0VyUXpicmZ6VTBQQkZDeDRab3p3c2l6TkMwZlJ1cDItOW5SSzlKZXdVckZDUmRsTDg1Wl9fM21GMzhQUkJZRDA3UzZVVklR?oc=5",
+     "fonte": "TV Sim Brasil",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul investiga ataque hacker com IA que expôs dados pessoais - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNek56YzdrTk9ka2szb3dYaElzUG9xTTh5Q1ZxWTlBal9vdkhQVmN3Q3JiRVBXMk9pWmduQXQ5cnJLVDZjeW5xbW5vVXpkSVVycGFXLTFVbnFRR0diOFFlS056X2RlUXk1V0FuTDR1aWJ3bEM4T2pVcnVoYy0zb0tWUWF2OVZVS2JvbHJNZEIxUUpOajg1cFZQS25vekVNeUVhU2JnbEZOTkZDZUM1TDhLV1lHcExjS1lBeS1CUg?oc=5",
+     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul suspeita de ataque hacker com inteligência artificial que expôs dados de 860 mil viajantes - Times Brasil | CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd2RYVHRLMkZ3Qi1HRTU4dVphVUF6S25ma0ZrR3VGYllLT3ZaNTVTS1pOY2M0TW1tQldROWVLM0twcnJkRml1NDY4TG9FYnJndjJMVkhQN2UxSG13VXIxeFltQjl5ME5idlB4ejBNN3lIQnR3T2Y5YUphbzBCT1RWR1RTOEVkbTZyejlz?oc=5",
+     "fonte": "Times Brasil | CNBC",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Mais um! Ataque hacker com IA expõe dados de 860 mil pessoas na Coreia do Sul - Olhar Digital",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkF6Y2ZFaTRJWFE5Mk01NEppRHFSNTM0WU1FTExoV21Wa3VYRUpfUnlOSS0zaWpUaUQ0ZzFRb2JlUTNJQk5BdEdUcnFvSHdlVllRSkNBSmI1dEJMZmJaQTdwV3NYdjBNUWZVQ1VlQ2NqTXVHVVJyZFRYcmVCUWRRVkV3WnJZX0ZyRW5OMndoVnU4QUNfb2xhbU5yZzN1MlRCMzRsU2loTUFMU1FaQUdhZGowaVZ6LUllejZ1blNaaGFZbUg1bUZEdGpR?oc=5",
+     "fonte": "Olhar Digital",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Ataque hacker pode ter exposto dados de 860 mil na Coreia do Sul - UOL Notícias",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNlp3U19JRjgtNXJQb01UZ0ExQW5ldUVzUjlrZGZlb1gwakpyQ0ZFV05iZVdzN2hmTEUyTVZPbjJSd2QtcDFGdXVweF92R3JNZGNpWUVuZ2hrb0ZaZFVrbmU0bjc1VnRwMEtwUkpaWG5BV2swdTZra2FfVGo4Qi0tM1Q0OEFka0VqTVNvNDZkQUxBUDVYZmJxckVmYVh5OFlmWUtwdG9aWHYyNkNLejZuT2VXa0l4b3liTGNoRVJMaE9LeXFvbXdVUjNQZFE2MEs2X09EZA?oc=5",
+     "fonte": "UOL Notícias",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul diz que ataque hacker com IA expôs dados de 860 mil viajantes - Jornal O Sul",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGEweUZiNkRCbGpIRDQ3UU1Hby1nNWRNZFhWbVROckdKYk1tZklCak1DRzh2a1ZqZ3FHNUt2ZUlqOTRzRzFjcjdjdEVXWFpZR0dGRUJfOUNXMFBRaVRrb3Z6LVJ5cXJDTTRNaWNrTEFkTEJUd3lDWG40MXc5Q1IxbWd0WWFncGNUU2ZiNHJsMXRXWUxodVA2N2VoUFRudzB2MFHSAacBQVVfeXFMTkRCZUdybGdkTlhaMmU4YUlDdUoycmdQN1pTMmtNdUtVNE8tU3NUQTBwd2g2di1wSmdKSk9PbUVWbWVScHMzREhIdEp1azZDQWVEVnVfelYwUG54TjlxZ0FqbzNJZkJaX2JGbHNYaUMyX0dsVFRrQmtJaVJWSjg5cXRVVmowbnA4U0xSUVJpMkJnX1ZKdmRXYUR1Y2E0SjIxakltVDVQU28?oc=5",
+     "fonte": "Jornal O Sul",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul investiga ataque hacker com IA que pode ter exposto dados de 860 mil pessoas - Rádio Metrópole",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMnFQaEdmbmZac1VfWnpLNk9wMGlQM1dLYlVRSXIwWUJZSFJQckY1M19pX1c4bTFNSkRMVGExcW5oa3hDWlRUbDFoY1FXV085UFhVMV9QWUluMHpXaHMzWXcxYmRmbmcwM0MxRm1CcDNBcGhNX2RYMjctakVYWmo5N1NUSVd3SzVrN29ZejE0Y2xYMTF0T1FoSjNBOFVxNXRiU09WWV9zQ2t2amhMV1hBalh4b3A5Mjh4Y2h3Y291NTg4YjhkNGJUZUlWUjY4ak1WLTF0TXhub3VoRmJxZm5z?oc=5",
+     "fonte": "Rádio Metrópole",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Ataque hacker expõe dados de 860 mil pessoas na Coreia do Sul - Poder360",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUotbjJaM21YRnNnSkRPVlFvVV9fbFhQS19KVnN1ZHdyM05BMlhKZ0xGRmpBWHhHRzRuNjBDWVJPcEk4X1h2amdtT0UtSkEyWVJIUGd0c2dHbElRT1hwNE1lUTZ0VnRTd0ltN0JrRkk2dWZteXRoZ2tQdXFDZW5qeS05SkhEQUZJUWpNTWl3R3pwRWd0VE12NEdwaU9RVjFkenlETGZ2c0szREM4bEc0?oc=5",
+     "fonte": "Poder360",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Ataque cibernético ameaça dados de 860 mil sul-coreanos - Jornal Correio do Brasil",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFp6cjFESGpjamM2cmtsZi1PSThJVG1FY2pRRXRfR0ZRUEJKTHNteFBFbnUtMGlpU3I4OGhLVDZQRjJHbWp2WGx2MTYxTXZjUS1CeGMxUHh3TFFQR0VrSXcxa3NOTkxuN1NnMmhxZnRMZUhiczdtaEJDb1BvczN3MWxMcXluLXF6aFBQUTlB?oc=5",
+     "fonte": "Jornal Correio do Brasil",
+     "data": "2026-12-25"
     }
    ]
   },
@@ -8000,6 +8108,30 @@
    ]
   },
   {
+   "id": 311,
+   "caso": 174,
+   "titulo": "Exposed servers reveal how AI agents are going after the US government - CyberScoop",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "Exposed servers reveal how AI agents are going after the US government - CyberScoop",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFVGTXlydXZoNXcxSTFNNU9ibXkwZ1dmTVlCaTN4R3g4U0FIUV9Nc0F1Q0dDQWMtQVNCd2wxdElTM2hVZ2JLRUVqQlBtUTYwNDVyX05yWldJdFVMX28wYXVDQ0V2YTNoNVBqWU9QVE5LZDZuRm1pNFZCdXFBSGNBSmp2NHdySXVrOVJVTVpaYjFTNWFvbGFNYVZn?oc=5",
+     "fonte": "CyberScoop",
+     "data": "2026-12-24"
+    }
+   ]
+  },
+  {
    "id": 50,
    "caso": 35,
    "titulo": "OpenAI says agents leaked 53 images from ChatGPT users in latest example of rogue activity - The Guardian",
@@ -8943,7 +9075,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-02",
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-22",
    "fontes": [
     {
      "titulo": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
@@ -8968,6 +9100,12 @@
      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
      "fonte": "The Register (segurança)",
      "data": "2026-12-02"
+    },
+    {
+     "titulo": "AI-Powered CyberStrikeAI Framework Helps Hackers Breach ISP Servers and Steal Subscriber Data - Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13Rnpvc3dSUW5rbnhxcTNGT1Vac2V0MFhFQzRqU05fOUl4RVdWaFZNaWUydzNIeUotM1d0ZEhhbHh5M2RNTEtwUlZMYzRFUk5WWk1rMDJ2QnFvVHlNTUlEOG9mM253Z9IBZkFVX3lxTE13Rnpvc3dSUW5rbnhxcTNGT1Vac2V0MFhFQzRqU05fOUl4RVdWaFZNaWUydzNIeUotM1d0ZEhhbHh5M2RNTEtwUlZMYzRFUk5WWk1rMDJ2QnFvVHlNTUlEOG9mM253Zw?oc=5",
+     "fonte": "Cyber Press",
+     "data": "2026-12-22"
     }
    ]
   },
