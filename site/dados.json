@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T14:56:12+00:00",
+ "gerado_em": "2026-12-25T20:42:07+00:00",
  "totais": {
-  "incidentes": 308,
-  "casos": 255,
-  "noticias": 2469,
+  "incidentes": 309,
+  "casos": 256,
+  "noticias": 2473,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4786,6 +4786,12 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFp6cjFESGpjamM2cmtsZi1PSThJVG1FY2pRRXRfR0ZRUEJKTHNteFBFbnUtMGlpU3I4OGhLVDZQRjJHbWp2WGx2MTYxTXZjUS1CeGMxUHh3TFFQR0VrSXcxa3NOTkxuN1NnMmhxZnRMZUhiczdtaEJDb1BvczN3MWxMcXluLXF6aFBQUTlB?oc=5",
      "fonte": "Jornal Correio do Brasil",
      "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul diz que ataque com IA expôs dados de 860 mil viajantes - Agência Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEVwV0owVDJTc2FrYkd5Si1pN2xvcnNlWTJyLTc5d0JXYkxrQXRaRUlLcms3Q0VmYXdRUmtlOFBZNF9OZHBGRGN1c0tIRzk1R2pzbElGM01XT2loWEZVVU93MGtGOTNnUkcxVXd1aElVc2pweVp3WlpsZWdtTElJV0RnTk04MXJqSjJvNG1VVWo5MlZjLXdsenFXdHg1bDN1clZPRTFjUjJLbGZwZjM5VjNNMUZhNVZoLXI4VmZZMWZPUmlqcU54d0hpdw?oc=5",
+     "fonte": "Agência Brasil",
+     "data": "2026-12-25"
     }
    ]
   },
@@ -5068,6 +5074,30 @@
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZGZBVzhMWmlEZS05VmNpU29nZk5GQUI3YTRLZkFKNDIxR1NHNnhxM180VTBfYmNLR0c2SzdWNV9QR1pHTjBYXzU1TVJZLTFLSVNCcHdpdENwZmFpS1BEU1ZDRThzYkgydzBoTkhQYXp4RzJTNUlOMWRkLXktdzZrWGV6THRNTXZoS0ttQjAwblVkVUJ1cE5nV3hCZVdCakNaVnhPUmdKSmpzMndhTTNlZVFGUzZFUHZfTmdobWgxS3BoZnBIdDJTdGU1WGs0dFhKby1wQjF4OEtMd3IxQkViWmhObC1hVmI0WFBVSVBISGU1TFpqNmwycXAtcw?oc=5",
      "fonte": "Xataka Brasil",
      "data": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": 313,
+   "caso": 308,
+   "titulo": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents - CyberSecurityNews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-24",
+   "ultima": "2026-12-24",
+   "fontes": [
+    {
+     "titulo": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ycHZIdEw1c2ZkYmdNYUNnUG9oVzMxOXl6OEduYU1iT3d5TFFUY1N2Y1BCOUIzLUNNMDNhR0V2TVdhQWpyeXJhMmxwN2xLNVFuQnZDR2dHSERBNzA0S0lRVVdqczhDZExFWTFrStIBckFVX3lxTE81OWd5VkdZQjJYQllfWDhHalNIbmNoQjVaQ080NkgyQ3ZfenpGVmxnVWJLa2lXTko1QVdMNHVmaDJqU0hJNDRrS2xfT3kwQVJ1czRHd1VzbFdlc2l3eUI2bzVsekN5YXpBU2h6b2JBNlJjQQ?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-24"
     }
    ]
   },
