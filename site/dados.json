@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T01:24:08+00:00",
+ "gerado_em": "2026-12-26T08:50:17+00:00",
  "totais": {
-  "incidentes": 311,
-  "casos": 258,
-  "noticias": 2477,
+  "incidentes": 312,
+  "casos": 259,
+  "noticias": 2481,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1282,6 +1282,30 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTk1nMHg0czYyQVdPeDhIMTdHbmg1eDdoR3NWRGd4TUNjcFU5eXE0aHcwM3FrRUJPa2VwbzMzLWRFaGRERzB1ejdualk0ZFBaTEJDQ0RsanYzeVNobzdPSnhGZkRwemM4Zy1idWV0ZjZabGZFbENRak5hM0l5VTVpa0o0c0FBYWVGWlR3WlhQNXZiTlp1dzVaM3Jjb3FFSFEwQXln?oc=5",
      "fonte": "CEO Economy",
      "data": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": 316,
+   "caso": 311,
+   "titulo": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server - CyberSecurityNews",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-22",
+   "ultima": "2026-12-22",
+   "fontes": [
+    {
+     "titulo": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kdWdaZFI0OE9UdkloVHJwVjhGLUszcGZ6MER6NVkwMHAtN0p4anhuUlZHYzU3N2t0OEZzSHQ0Z1h0QW5yVzUyNHZabFdBd2JoU2tCaWExa2xCVTFw0gFiQVVfeXFMTzVDdll5TWpwWnFkZTlyRzl2SkFnR3pSbW9ENkJxU1NOTl81VkVVa0ZqRzEzVFNHazh1VHM5RHRUMVJ3ZEJSdmtEX0QzM1pDX0tIczY1WkRKcW1sb2MzTDFaMXc?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-22"
     }
    ]
   },
