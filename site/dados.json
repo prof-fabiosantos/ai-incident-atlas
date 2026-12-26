@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-25T20:42:07+00:00",
+ "gerado_em": "2026-12-26T01:24:08+00:00",
  "totais": {
-  "incidentes": 309,
-  "casos": 256,
-  "noticias": 2473,
+  "incidentes": 311,
+  "casos": 258,
+  "noticias": 2477,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4711,7 +4711,7 @@
    "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes - G1",
    "papel": "ia_como_ferramenta",
    "gravidade": 2.3,
-   "divergencia": false,
+   "divergencia": true,
    "confirmacao": "oficial",
    "empresa": "nao_informado",
    "defasagem": "nao_informado",
@@ -4785,6 +4785,12 @@
      "titulo": "Ataque cibernético ameaça dados de 860 mil sul-coreanos - Jornal Correio do Brasil",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFp6cjFESGpjamM2cmtsZi1PSThJVG1FY2pRRXRfR0ZRUEJKTHNteFBFbnUtMGlpU3I4OGhLVDZQRjJHbWp2WGx2MTYxTXZjUS1CeGMxUHh3TFFQR0VrSXcxa3NOTkxuN1NnMmhxZnRMZUhiczdtaEJDb1BvczN3MWxMcXluLXF6aFBQUTlB?oc=5",
      "fonte": "Jornal Correio do Brasil",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul investiga ataque hacker com possível uso de IA - Virgula",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRnlYUU0wQXZacjN6NXNCZ3JtT0tYNjRrR3NFeEZyQnpsTTRVSmJWRFpyYVhYM2M2b25rNlprZkRjZFVMWEpuQ3I2SURTaUNWSFRSQ2xscndGbXBHbVFVb21iRUd5OHlhd1JBb2wyNi1hS19ZN3psTTg1S21NVXV1eDVER1FSQ1NEWVlqamxB?oc=5",
+     "fonte": "Virgula",
      "data": "2026-12-25"
     },
     {
@@ -4900,6 +4906,30 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Zl9rWV9IRFJDV2ZfMHNSRmxZUjY1RE5kelFkQ0MzRHRMVlR3M1lCNUxySkc1TzBqazNaNG1aQ1h3Rk9qOGQ2LWxLbjFnVlpyOGdlQS1JYw?oc=5",
      "fonte": "OECD AI Policy Observatory",
      "data": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "caso": 310,
+   "titulo": "HelloFresh says hackers used AI to access customer data across its brands - Yahoo! Finance Canada",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-25",
+   "ultima": "2026-12-25",
+   "fontes": [
+    {
+     "titulo": "HelloFresh says hackers used AI to access customer data across its brands - Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM?oc=5",
+     "fonte": "Yahoo! Finance Canada",
+     "data": "2026-12-25"
     }
    ]
   },
@@ -6928,6 +6958,30 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFppd2VCQ1p5YTZkWGY5SVZ1dmEzb081cGtCN2RzQkZQd1lCeVh5V3JwemhfTmdhR2JSRDA5THFRem9QMC1qS2xuNVpxdnhMREJybTZuenQ4YThkVDZBSEY5bjFvMmNFSm01clQ5Sm9VR1N6SV9jQVZJcWc2Y0MtTlpaM29kMHZoT3pyWFFra1AzMlhlMVo4ZQ?oc=5",
      "fonte": "Pasquale Pillitteri",
      "data": "2026-10-10"
+    }
+   ]
+  },
+  {
+   "id": 314,
+   "caso": 309,
+   "titulo": "James Cook University says student data accessed in Singapore cyberattack showing signs of AI agent use - The Online Citizen",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.0,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "sgp",
+   "pais_nome": "Singapura",
+   "numerico": "702",
+   "primeira": "2026-12-10",
+   "ultima": "2026-12-10",
+   "fontes": [
+    {
+     "titulo": "James Cook University says student data accessed in Singapore cyberattack showing signs of AI agent use - The Online Citizen",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnR5MWlRRXhZcHExcDdyYklXN0FJUEMxTU5UZEhEcnFrRkRnUC1rejAxVnl2Vnc0VUFZS011Rk5iQzBvZEduMzdjY04tS09TUklwNml6b0xnakcwLS1adkNhSmxjeGNHaTBsbWEteGVCS1RqWWwtdlZtRVc4OWhFbEh0QUVFQnhwWE85aElCRU9lZFZEd2dDSEZEb0ZCbExPMTJMT2kxR1JSQkMzV2FXR3BPQm9LN013cExqQ1NXVnUxaXY3dVZnakVZRHFEU0Zhem8yaHM5QS1ObmJETERSY0Rn?oc=5",
+     "fonte": "The Online Citizen",
+     "data": "2026-12-10"
     }
    ]
   },
