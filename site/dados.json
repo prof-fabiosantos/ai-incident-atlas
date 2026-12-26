@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T15:47:12+00:00",
+ "gerado_em": "2026-12-26T20:13:52+00:00",
  "totais": {
-  "incidentes": 312,
-  "casos": 259,
-  "noticias": 2487,
+  "incidentes": 314,
+  "casos": 261,
+  "noticias": 2490,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4610,6 +4610,30 @@
    ]
   },
   {
+   "id": 317,
+   "caso": 312,
+   "titulo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.3,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-26",
+   "ultima": "2026-12-26",
+   "fontes": [
+    {
+     "titulo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 193,
    "caso": 2,
    "titulo": "Inside OpenAI's Medicare breach: Who knew what, and when - Information Age | ACS",
@@ -4749,7 +4773,7 @@
    "pais_nome": "Coreia do Sul",
    "numerico": "410",
    "primeira": "2026-12-25",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-26",
    "fontes": [
     {
      "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes - G1",
@@ -4828,6 +4852,12 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeEVwV0owVDJTc2FrYkd5Si1pN2xvcnNlWTJyLTc5d0JXYkxrQXRaRUlLcms3Q0VmYXdRUmtlOFBZNF9OZHBGRGN1c0tIRzk1R2pzbElGM01XT2loWEZVVU93MGtGOTNnUkcxVXd1aElVc2pweVp3WlpsZWdtTElJV0RnTk04MXJqSjJvNG1VVWo5MlZjLXdsenFXdHg1bDN1clZPRTFjUjJLbGZwZjM5VjNNMUZhNVZoLXI4VmZZMWZPUmlqcU54d0hpdw?oc=5",
      "fonte": "Agência Brasil",
      "data": "2026-12-25"
+    },
+    {
+     "titulo": "Coreia do Sul diz que suposto ataque com IA expôs dados de 860 mil viajantes - UOL",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVERKWUhYLVRUNkNRQnN3czBMTzVfNjUtQ2RMWVNYUndBU29hclpPRF9wT25MMEZZYXBnbWVicjJEVWI2SjVhNHBhX3ZVNFd0YTB5am9DTTUtak51SUthVTV2TTRtV0Q5b1BRdGFFRHZjZ3kxWXZOLS1EY05Pa1UtWk1DeFBOc1QwYWEyc296ZkVkaFRIZWo5cVdXNy1FekdFUEZzRWo3eFR3bVVCeEtRdlFHYW02MHUxX0k5aHFnWmphU1JFNHRORFQxZTd4N3NSRVE?oc=5",
+     "fonte": "UOL",
+     "data": "2026-12-26"
     }
    ]
   },
@@ -10318,6 +10348,30 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcC04YXZ3QVBIaExaXzkzZUEwaVUtQ1VvSEdkUC1lT1pyMGhQRnRYbEtoTWdORmdoaHRMbE9JOG1RZHhERlBjNWlDUWVJcUFMTnRnelJnTWpEMkhJb0hreHg3R2NSMUNTdFRpSXNjdU5sb2ZwSDNmNVZBQWJMUDVRRm5fZDlWRUdicFNfT1pBdmFvVng3M3lKM01ZVmo5aG5VcmY5VWZ3b3pJaWZDdEFkUTBoM3dWTnhMd2tJWW9hNDA?oc=5",
      "fonte": "UOL",
      "data": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "caso": 313,
+   "titulo": "Hacker usa inteligência artificial para atacar instituições financeiras e gasta apenas US$ 30, revela Microsoft - Times Brasil | CNBC",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-26",
+   "ultima": "2026-12-26",
+   "fontes": [
+    {
+     "titulo": "Hacker usa inteligência artificial para atacar instituições financeiras e gasta apenas US$ 30, revela Microsoft - Times Brasil | CNBC",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTFh5X3VSbjQ1cmFTVndyUVpZVE9rVkNCaTR0WU9OWlBmSXE3Ul9kd2hBX0oyNHE3amp5dEJvZWRyRUJUVElTMjRxc0JfeV9OM1djY1dTT0xjWlhmaFluUjdwcTRwcFVBNXhTblk5NUpOOUw2ZXFSZXF6cUxTQTVkT1JkcWZRSWVfMFRGMVg0VVRMaXh3Z2p1ZGkxbUM2TmtiUEtDS00zVUZ2NTB1N3hB?oc=5",
+     "fonte": "Times Brasil | CNBC",
+     "data": "2026-12-26"
     }
    ]
   },
