@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-26T23:48:40+00:00",
+ "gerado_em": "2026-12-27T06:05:15+00:00",
  "totais": {
   "incidentes": 314,
   "casos": 261,
-  "noticias": 2490,
+  "noticias": 2492,
   "repercussoes": 92
  },
  "incidentes": [
@@ -4857,6 +4857,12 @@
      "titulo": "Coreia do Sul diz que suposto ataque com IA expôs dados de 860 mil viajantes - UOL",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVERKWUhYLVRUNkNRQnN3czBMTzVfNjUtQ2RMWVNYUndBU29hclpPRF9wT25MMEZZYXBnbWVicjJEVWI2SjVhNHBhX3ZVNFd0YTB5am9DTTUtak51SUthVTV2TTRtV0Q5b1BRdGFFRHZjZ3kxWXZOLS1EY05Pa1UtWk1DeFBOc1QwYWEyc296ZkVkaFRIZWo5cVdXNy1FekdFUEZzRWo3eFR3bVVCeEtRdlFHYW02MHUxX0k5aHFnWmphU1JFNHRORFQxZTd4N3NSRVE?oc=5",
      "fonte": "UOL",
+     "data": "2026-12-26"
+    },
+    {
+     "titulo": "Ataque hacker com IA expõe dados de viajantes na Coreia do Sul - O Republicano",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmxHdHJyQ3VIMkpTVjRDd0pNVEc4clJCSllHX0xoZGhXUV9JN3pxTS1mUVpHd0ZrVkEtNHhQWnNTNDh6d3lPbk81LW45aGdSbjhCU2Z5RENod3dsQ1J3a0V3N0pwWk5FUWdiclVPcXYwem1zMnFmaW1CRm0tRjdndTRERndkREdsOWppTHp3bm5NdFVqVFNyZ0dOSjRnYXJZQ0VVdHVsaW1jOEJSNHfSAbMBQVVfeXFMUEZtYzR6ZnI3ckhELWhleHRFaWlHcDBhb2Vnay15b1dOR1pTQkhkWEtjV1NaQVpodXA1T2xVb3FkYWwwcjlzdk54NlU0dE91cERZbWdabUNhcGxETW4tZ1ZCQ29saE5ad1VyNWpiNWw2WHlSRVhXTTdLbGprUXBkQjRkazI1VFpXS1ZPSkgzcFZTVUlINjRQRFpGNnRGaDRvMlhFWHQtREZJN2NreU5EOXlWbTA?oc=5",
+     "fonte": "O Republicano",
      "data": "2026-12-26"
     }
    ]
