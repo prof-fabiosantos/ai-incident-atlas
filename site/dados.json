@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-27T06:05:15+00:00",
+ "gerado_em": "2026-12-27T13:41:39+00:00",
  "totais": {
-  "incidentes": 314,
-  "casos": 261,
-  "noticias": 2492,
+  "incidentes": 316,
+  "casos": 263,
+  "noticias": 2497,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1684,6 +1684,42 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTS16MW55dlNiTnpEWlVtZmY3amd1T0ZsOTRPakRGLWI0VUtaLVZiUmhGR1U5WE1KdF9aSWxKc25YNXhySW1IcTN4UGJPY3VDZHV0TE40dHdrQmRyT3RYSEdTVXFpNEJxNmxsODhlSGpZMnh6dUhhR1ZfOVlUYXFaMGFfWWQ1Ry1yaEo0a3dXdURBOEttMGgzWmhIQXVOcVdvX3Z3RmVvcjZQN3RkLWdoc0lYNk5aQzNQZmdzV3BkR1V3cmM?oc=5",
      "fonte": "Euronews.com",
      "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "caso": 315,
+   "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "chn",
+   "pais_nome": "China",
+   "numerico": "156",
+   "primeira": "2026-12-27",
+   "ultima": "2026-12-27",
+   "fontes": [
+    {
+     "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
+     "fonte": "China Labour Bulletin",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China - Diário da Manhã",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
+     "fonte": "Diário da Manhã",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers com IA invadem contas de mais de 50 instituições de pagamento na China - PIRANOT",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJFTGZMNmJoaFZCNmtQd2tUMGtuQVNVb0NoUTRObzJVclhmVklsZHdXa2hNV2g2VURKWW5VT0JmSXp4Q08yaTRCaUJici1FV25aNGdNMHRrTThaMEhuRkREeUZkSmZHNDJvVVNlbk9IQk9OTFhIVE9ZODFJdk95MU5YMXNsTnBSUkFwMzZ3TFA3ZldmZFhfc0FLaUVXWUNXQjZaTURoMlZqX0pNWVEwV2MzNA?oc=5",
+     "fonte": "PIRANOT",
+     "data": "2026-12-27"
     }
    ]
   },
@@ -3454,6 +3490,30 @@
      "url": "https://www.theregister.com/security/2026/10/08/shai-hulud-worm-makes-jump-to-ai-infrastructure-with-tensorlake-compromise/5302054",
      "fonte": "The Register (segurança)",
      "data": "2026-10-08"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "caso": 314,
+   "titulo": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.7,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-27",
+   "ultima": "2026-12-27",
+   "fontes": [
+    {
+     "titulo": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RS1FVamRueFI4LTlMNWN0d3llNlhiSDkxVDJmczUxUm9IV1FDVHp5LXgyMHFFTm4zVl84M0QxeVE2NUlBcnh1UExsX3YtTDItQ25ELThVX0hQNGFrMi1V?oc=5",
+     "fonte": "The Jerusalem Post",
+     "data": "2026-12-27"
     }
    ]
   },
