@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-27T13:41:39+00:00",
+ "gerado_em": "2026-12-27T18:58:29+00:00",
  "totais": {
-  "incidentes": 316,
-  "casos": 263,
-  "noticias": 2497,
+  "incidentes": 317,
+  "casos": 264,
+  "noticias": 2503,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1496,6 +1496,60 @@
    ]
   },
   {
+   "id": 320,
+   "caso": 315,
+   "titulo": "Hackers Used AI to Attack over 50 Payment Companies in China — Millions of Yuan Were Stolen - Incrypted",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.1,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "chn",
+   "pais_nome": "China",
+   "numerico": "156",
+   "primeira": "2026-12-27",
+   "ultima": "2026-12-27",
+   "fontes": [
+    {
+     "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
+     "fonte": "China Labour Bulletin",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China - Diário da Manhã",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
+     "fonte": "Diário da Manhã",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers com IA invadem contas de mais de 50 instituições de pagamento na China - PIRANOT",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJFTGZMNmJoaFZCNmtQd2tUMGtuQVNVb0NoUTRObzJVclhmVklsZHdXa2hNV2g2VURKWW5VT0JmSXp4Q08yaTRCaUJici1FV25aNGdNMHRrTThaMEhuRkREeUZkSmZHNDJvVVNlbk9IQk9OTFhIVE9ZODFJdk95MU5YMXNsTnBSUkFwMzZ3TFA3ZldmZFhfc0FLaUVXWUNXQjZaTURoMlZqX0pNWVEwV2MzNA?oc=5",
+     "fonte": "PIRANOT",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "AI-powered hackers breach settlement accounts at more than 50 Chinese payment firms, central bank warns - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFlBWWZreHBpV0Y4WHR5dmRJdldQdndzZFpvZ2l3RHc1S1I1cmxEMjdKcEJOOE9ZTzkxc3c0V1pIM0lEaG5Xbnp1a2VILVVaOVVsVVRVYWFRUFJNekVtQWxMX1h6LUVzTnB0dGJkSnQxVThCSWxfVlJ4VTdxVFVUbjN1RWdrQ2dHbEdkelBJXzVuRlJmZC1HWEpVbmR6Q3UzMFE?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers Used AI to Attack over 50 Payment Companies in China — Millions of Yuan Were Stolen - Incrypted",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmp3dTJBM295aFg5Y05SdnJYaWYxYWtpMUxyU3JINng0Q3dnVVNmai1peVVQcmJzeEZZMTJLZ25QMklKMG1qeE1TNmNzWmxnMHNBS1NYcWw3NEFJZlcwdE1OQmhabnNnM0ZlRXdxNkFVdklReVJDdlhXcWw3V1MtaFZCdFYwN2JqMHpWa1JWTDc5TmxFNWJuSzRfcE5NOVdWMmZ6cmhNZTlQZHhYRklOREViQktBUQ?oc=5",
+     "fonte": "Incrypted",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Ataque hacker com inteligência artificial atinge mais de 50 empresas chinesas - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmlmVmplU1A3akg4aHphU1RCQ3Z0bF9QTS1CSlN2NEhjMHZfeS02MVBvUkhrU1RZZU1MSGxBVlE1VGllS3YzOHBCSGZsTTUwZVhOaFByNHRxWEplQi0xcUNZLU9Bc2ZYaHhDaTJYY3J5NW95UndDeW85ODcxTEFkc3JrQlhmSVczZWZUV2VPUDhDZw?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-27"
+    }
+   ]
+  },
+  {
    "id": 117,
    "caso": 60,
    "titulo": "Former pentester used ARTEX AI to steal 8.2 million data records",
@@ -1684,42 +1738,6 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTS16MW55dlNiTnpEWlVtZmY3amd1T0ZsOTRPakRGLWI0VUtaLVZiUmhGR1U5WE1KdF9aSWxKc25YNXhySW1IcTN4UGJPY3VDZHV0TE40dHdrQmRyT3RYSEdTVXFpNEJxNmxsODhlSGpZMnh6dUhhR1ZfOVlUYXFaMGFfWWQ1Ry1yaEo0a3dXdURBOEttMGgzWmhIQXVOcVdvX3Z3RmVvcjZQN3RkLWdoc0lYNk5aQzNQZmdzV3BkR1V3cmM?oc=5",
      "fonte": "Euronews.com",
      "data": "2026-12-16"
-    }
-   ]
-  },
-  {
-   "id": 320,
-   "caso": 315,
-   "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.0,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "chn",
-   "pais_nome": "China",
-   "numerico": "156",
-   "primeira": "2026-12-27",
-   "ultima": "2026-12-27",
-   "fontes": [
-    {
-     "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
-     "fonte": "China Labour Bulletin",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China - Diário da Manhã",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
-     "fonte": "Diário da Manhã",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Hackers com IA invadem contas de mais de 50 instituições de pagamento na China - PIRANOT",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJFTGZMNmJoaFZCNmtQd2tUMGtuQVNVb0NoUTRObzJVclhmVklsZHdXa2hNV2g2VURKWW5VT0JmSXp4Q08yaTRCaUJici1FV25aNGdNMHRrTThaMEhuRkREeUZkSmZHNDJvVVNlbk9IQk9OTFhIVE9ZODFJdk95MU5YMXNsTnBSUkFwMzZ3TFA3ZldmZFhfc0FLaUVXWUNXQjZaTURoMlZqX0pNWVEwV2MzNA?oc=5",
-     "fonte": "PIRANOT",
-     "data": "2026-12-27"
     }
    ]
   },
@@ -5036,30 +5054,6 @@
    ]
   },
   {
-   "id": 315,
-   "caso": 310,
-   "titulo": "HelloFresh says hackers used AI to access customer data across its brands - Yahoo! Finance Canada",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.2,
-   "divergencia": false,
-   "confirmacao": "oficial",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-25",
-   "ultima": "2026-12-25",
-   "fontes": [
-    {
-     "titulo": "HelloFresh says hackers used AI to access customer data across its brands - Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM?oc=5",
-     "fonte": "Yahoo! Finance Canada",
-     "data": "2026-12-25"
-    }
-   ]
-  },
-  {
    "id": 115,
    "caso": 100,
    "titulo": "PHP2Shell Exploitation Hits Government Entity Amid Global Scanning and Signs of AI-Assisted Hacking",
@@ -5302,6 +5296,30 @@
      "url": "https://www.darkreading.com/endpoint-security/aokigahara-stealer-developer-keyrings-ai-assistants",
      "fonte": "Dark Reading",
      "data": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "caso": 316,
+   "titulo": "Invasão hacker com IA desvia milhões de yuans na China, diz jornal - Poder360",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-27",
+   "ultima": "2026-12-27",
+   "fontes": [
+    {
+     "titulo": "Invasão hacker com IA desvia milhões de yuans na China, diz jornal - Poder360",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3NEVjNLbkZnV1FlVDZseWZuQjgxSGg3TVdKN3JMRnJqTWRzQWZsRjMtbWxJSlRPOWVJaXJDSHNzN1J1UE1SaWI1M1RNZERBRUxkZVpOVHh2TWd0UGZoX3hpaGZEMUpKNEM4YUNGa05ZRThZMk1TREwzUWE4ZnJvYlpGX3BiUjc3S0VrMno4eDR0bm9XZ196Mi0wNmVfSHNtSkc5YUVEWXhkUQ?oc=5",
+     "fonte": "Poder360",
+     "data": "2026-12-27"
     }
    ]
   },
@@ -5680,6 +5698,36 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTQ3OEdFeFYya3dRSUVBV20yeHRrbmNyb3p1ZThxOGlaUkFwekdhRVNDYkNsZ2o1TGdrWHh5LV9OWGlWNXAtNWJJOFJ1cVd6aWRJUUZ0a3pSSWdrZHAwelNLdlRkMjh3WWYyX3pUUV9ESndSRTMtQVRtVWl6NTkwN091dG5EaV9VdHFQYW5VcHFqUXZFRV8zbTlaNNIBoAFBVV95cUxPWDNwWGFWRHYxdC1Tc3JOY0k1bnU0R2JQd3lXdWtkd2o3UHpwb3A3Z2RvVVVHZk4tb0d6WWVpWDJqLXVCei10YWplWWhwNDRHZUh4UE9nV1ZIQjNna3FzZUNZY1A0TUViSFJsM3I3UldRSHpWTU55VUsyRXhIY3N5N0dGRHZ1TzhBUjI2dDA3UzB4NU1PZ1F5UFMyNnQySldY?oc=5",
      "fonte": "SecurityWeek",
      "data": "2026-10-02"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "caso": 310,
+   "titulo": "HelloFresh reports hackers used AI to access customer data across its brands - CityNews Toronto",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.1,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-25",
+   "ultima": "2026-12-25",
+   "fontes": [
+    {
+     "titulo": "HelloFresh reports hackers used AI to access customer data across its brands - CityNews Toronto",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUE5YYzlWRGZzT3V1WGJ1NENyaUpGM0pvZVJaaUlpRWE3NWU1SnNtY3M2bnNpSUV2WGNyMk5XdUV2b1dsNGdGRUlYWUpkTHZLYkM5Yld1bGcwMS1ONWRKa2lkb3RZS0hZMDdUdHlpQTF5VU1jbmJBSnQ3bWg2OElPSjB5T21VSlpsTVVmYUlXcEhTWXVSdjVqcFB1TVYwaEFpRHB1eVl5OEdWblNvZy12X1lEVlpaTFU?oc=5",
+     "fonte": "CityNews Toronto",
+     "data": "2026-12-25"
+    },
+    {
+     "titulo": "HelloFresh says hackers used AI to access customer data across its brands - Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFVtS09SNGY3eVdrbnh1Vy1oMUVZX1hja2d5UHFEZlp6N2QweEl0WG84cUJhN0ZuS1Zxcl9TUEp2SDJGRVhjLV9Sc29DZTZtZzNJbVo2ZFA0S2Utb0RRTV9iQ3h3ZWZNRGpoUnZPNWx4dzNBVUZ2cjJHZ3lOMXZRSF9RclptaGM?oc=5",
+     "fonte": "Yahoo! Finance Canada",
+     "data": "2026-12-25"
     }
    ]
   },
