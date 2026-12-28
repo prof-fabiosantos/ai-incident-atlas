@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-28T02:58:24+00:00",
+ "gerado_em": "2026-12-28T11:56:33+00:00",
  "totais": {
   "incidentes": 319,
   "casos": 265,
-  "noticias": 2507,
+  "noticias": 2516,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1496,66 +1496,6 @@
    ]
   },
   {
-   "id": 320,
-   "caso": 315,
-   "titulo": "Hackers Used AI to Attack over 50 Payment Companies in China — Millions of Yuan Were Stolen - Incrypted",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 3.1,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "chn",
-   "pais_nome": "China",
-   "numerico": "156",
-   "primeira": "2026-12-27",
-   "ultima": "2026-12-28",
-   "fontes": [
-    {
-     "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
-     "fonte": "China Labour Bulletin",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China - Diário da Manhã",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
-     "fonte": "Diário da Manhã",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Hackers com IA invadem contas de mais de 50 instituições de pagamento na China - PIRANOT",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJFTGZMNmJoaFZCNmtQd2tUMGtuQVNVb0NoUTRObzJVclhmVklsZHdXa2hNV2g2VURKWW5VT0JmSXp4Q08yaTRCaUJici1FV25aNGdNMHRrTThaMEhuRkREeUZkSmZHNDJvVVNlbk9IQk9OTFhIVE9ZODFJdk95MU5YMXNsTnBSUkFwMzZ3TFA3ZldmZFhfc0FLaUVXWUNXQjZaTURoMlZqX0pNWVEwV2MzNA?oc=5",
-     "fonte": "PIRANOT",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "AI-powered hackers breach settlement accounts at more than 50 Chinese payment firms, central bank warns - CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFlBWWZreHBpV0Y4WHR5dmRJdldQdndzZFpvZ2l3RHc1S1I1cmxEMjdKcEJOOE9ZTzkxc3c0V1pIM0lEaG5Xbnp1a2VILVVaOVVsVVRVYWFRUFJNekVtQWxMX1h6LUVzTnB0dGJkSnQxVThCSWxfVlJ4VTdxVFVUbjN1RWdrQ2dHbEdkelBJXzVuRlJmZC1HWEpVbmR6Q3UzMFE?oc=5",
-     "fonte": "CEO Economy",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Hackers Used AI to Attack over 50 Payment Companies in China — Millions of Yuan Were Stolen - Incrypted",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmp3dTJBM295aFg5Y05SdnJYaWYxYWtpMUxyU3JINng0Q3dnVVNmai1peVVQcmJzeEZZMTJLZ25QMklKMG1qeE1TNmNzWmxnMHNBS1NYcWw3NEFJZlcwdE1OQmhabnNnM0ZlRXdxNkFVdklReVJDdlhXcWw3V1MtaFZCdFYwN2JqMHpWa1JWTDc5TmxFNWJuSzRfcE5NOVdWMmZ6cmhNZTlQZHhYRklOREViQktBUQ?oc=5",
-     "fonte": "Incrypted",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "Ataque hacker com inteligência artificial atinge mais de 50 empresas chinesas - Pasquale Pillitteri",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmlmVmplU1A3akg4aHphU1RCQ3Z0bF9QTS1CSlN2NEhjMHZfeS02MVBvUkhrU1RZZU1MSGxBVlE1VGllS3YzOHBCSGZsTTUwZVhOaFByNHRxWEplQi0xcUNZLU9Bc2ZYaHhDaTJYY3J5NW95UndDeW85ODcxTEFkc3JrQlhmSVczZWZUV2VPUDhDZw?oc=5",
-     "fonte": "Pasquale Pillitteri",
-     "data": "2026-12-27"
-    },
-    {
-     "titulo": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-     "fonte": "Reuters",
-     "data": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": 117,
    "caso": 60,
    "titulo": "Former pentester used ARTEX AI to steal 8.2 million data records",
@@ -1744,6 +1684,78 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTS16MW55dlNiTnpEWlVtZmY3amd1T0ZsOTRPakRGLWI0VUtaLVZiUmhGR1U5WE1KdF9aSWxKc25YNXhySW1IcTN4UGJPY3VDZHV0TE40dHdrQmRyT3RYSEdTVXFpNEJxNmxsODhlSGpZMnh6dUhhR1ZfOVlUYXFaMGFfWWQ1Ry1yaEo0a3dXdURBOEttMGgzWmhIQXVOcVdvX3Z3RmVvcjZQN3RkLWdoc0lYNk5aQzNQZmdzV3BkR1V3cmM?oc=5",
      "fonte": "Euronews.com",
      "data": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "caso": 315,
+   "titulo": "Hackers used AI to breach accounts at over 50 Chinese payment firms, Caixin says - PRESS Insider",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "chn",
+   "pais_nome": "China",
+   "numerico": "156",
+   "primeira": "2026-12-27",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
+     "fonte": "China Labour Bulletin",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers usam inteligência artificial para atacar mais de 50 empresas de pagamento na China - Diário da Manhã",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLWxUZ3pNS1BsMGdtOGRtT1VDa1BldUhWa0wzaFZ4NU5GLWlUMHdVWVA3R1VNdWM4UHdWc0lZbElnMnFEOE1ZNW41NEpNVVM4RHlsWnFsUVZrcVk5UnVTaVdlcjZWVFJBUy02UXZpYVI3RENaS2lhYkRHMDdsSUpIMHV2TFZRQWxvLVE?oc=5",
+     "fonte": "Diário da Manhã",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers com IA invadem contas de mais de 50 instituições de pagamento na China - PIRANOT",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZXJFTGZMNmJoaFZCNmtQd2tUMGtuQVNVb0NoUTRObzJVclhmVklsZHdXa2hNV2g2VURKWW5VT0JmSXp4Q08yaTRCaUJici1FV25aNGdNMHRrTThaMEhuRkREeUZkSmZHNDJvVVNlbk9IQk9OTFhIVE9ZODFJdk95MU5YMXNsTnBSUkFwMzZ3TFA3ZldmZFhfc0FLaUVXWUNXQjZaTURoMlZqX0pNWVEwV2MzNA?oc=5",
+     "fonte": "PIRANOT",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "AI-powered hackers breach settlement accounts at more than 50 Chinese payment firms, central bank warns - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFlBWWZreHBpV0Y4WHR5dmRJdldQdndzZFpvZ2l3RHc1S1I1cmxEMjdKcEJOOE9ZTzkxc3c0V1pIM0lEaG5Xbnp1a2VILVVaOVVsVVRVYWFRUFJNekVtQWxMX1h6LUVzTnB0dGJkSnQxVThCSWxfVlJ4VTdxVFVUbjN1RWdrQ2dHbEdkelBJXzVuRlJmZC1HWEpVbmR6Q3UzMFE?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers Used AI to Attack over 50 Payment Companies in China — Millions of Yuan Were Stolen - Incrypted",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQmp3dTJBM295aFg5Y05SdnJYaWYxYWtpMUxyU3JINng0Q3dnVVNmai1peVVQcmJzeEZZMTJLZ25QMklKMG1qeE1TNmNzWmxnMHNBS1NYcWw3NEFJZlcwdE1OQmhabnNnM0ZlRXdxNkFVdklReVJDdlhXcWw3V1MtaFZCdFYwN2JqMHpWa1JWTDc5TmxFNWJuSzRfcE5NOVdWMmZ6cmhNZTlQZHhYRklOREViQktBUQ?oc=5",
+     "fonte": "Incrypted",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Ataque hacker com inteligência artificial atinge mais de 50 empresas chinesas - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmlmVmplU1A3akg4aHphU1RCQ3Z0bF9QTS1CSlN2NEhjMHZfeS02MVBvUkhrU1RZZU1MSGxBVlE1VGllS3YzOHBCSGZsTTUwZVhOaFByNHRxWEplQi0xcUNZLU9Bc2ZYaHhDaTJYY3J5NW95UndDeW85ODcxTEFkc3JrQlhmSVczZWZUV2VPUDhDZw?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "Hackers usam IA e invadem 50 pagadoras na China - SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhPLXVnX1dGVUVCaVR3STVodC15SFN3ajd6VWtJNXVPem1BYWpfNVR4X3lSR2luRTVYNDRPcmxvVXhkamEtM3Q3bmMwR2pPZG5vTDEzWDdFVlpCb0Z4bFFMdmg1TF9yY2ZvT01uU1loSTRLajRCaS16SDFVRHRLdkFTU016VFJsVThuRmt3N3pVRjQ?oc=5",
+     "fonte": "SpaceMoney",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+     "fonte": "Reuters",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "Hackers used AI to breach accounts at over 50 Chinese payment firms, Caixin says - PRESS Insider",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWU80V2ljdXlBUXpTZ0ZhRjljRncwR0RuMVJIUHhMOXZtc0Q5YThNd1NWXzJ1Yy1FSVFuY2UwcFByR0dmOXNyTW92a1E2SzRwUF9HY25qLXIxelZ0Rkx6ZE80M0xOdS1XMUtvM0RWUVFqUzNvQjlVSXBGRVk0MmpZRkRn?oc=5",
+     "fonte": "PRESS Insider",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -6304,6 +6316,36 @@
      "url": "https://therecord.media/openai-disrupts-russian-iranian-operations-chatgpt",
      "fonte": "The Record",
      "data": "2026-10-09"
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "caso": 317,
+   "titulo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.0,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "outra",
+   "defasagem": "meses_antes",
+   "pais": "fra",
+   "pais_nome": "França",
+   "numerico": "250",
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "Mistral Vibe Breach: Nov 3-4 Sandboxes Accessed - explainx.ai",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xzNDVCN0tuaFJVTU80eEJuLVlneFVwLVBrZkVudTdkZ2wtQzAwSTFLcklqNFdqTlZKS3pRb0ZCQkE3NW1VdUxGNzJjelpWSzd3d3A3ZXZRbEdobDlkWVd3TFRfM0ZVTUlJS3d6bm05UDg5RmpyeHBNX1VSUDdVNzcxT2lXNTBVQ3NYVTBiRDAtWWZfTVVTd2VzQVRBeHVfYmdv?oc=5",
+     "fonte": "explainx.ai",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -11326,30 +11368,6 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZ3RkQVdyZF9tdnkzMURULWFxQ09MeEtyNEkwVl9oVnU5UUI2YkpZdE9aS3Qzd1VMQXhsLWFBUzRIZHVoazU1bTdTaDRJNjVueDlzWjdFWk0zOXRmQjlfdXB4dTE5U3d3b19nUGoxTHFsdTJiVWFUNlRlVFZRMVNYUU9tX3JSWmp2X0oxS2o1QzZpWVA2T1hldEpGWkxuNVhCM0sza2FpQUxMZWhUTVJVTjF4dDBETm5XUjl3dVg3M0czMmxjZjZMVHluM3U0RW9FcFJVdzhnaU9EcDR4cHdjTVA5S04?oc=5",
      "fonte": "www.correiodamanha.com.br",
      "data": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": 323,
-   "caso": 317,
-   "titulo": "Mistral Vibe Breach: Nov 3-4 Sandboxes Accessed - explainx.ai",
-   "papel": "agente_em_teste",
-   "gravidade": 0.5,
-   "divergencia": false,
-   "confirmacao": "nao_confirmado",
-   "empresa": "outra",
-   "defasagem": "meses_antes",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-28",
-   "ultima": "2026-12-28",
-   "fontes": [
-    {
-     "titulo": "Mistral Vibe Breach: Nov 3-4 Sandboxes Accessed - explainx.ai",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2xzNDVCN0tuaFJVTU80eEJuLVlneFVwLVBrZkVudTdkZ2wtQzAwSTFLcklqNFdqTlZKS3pRb0ZCQkE3NW1VdUxGNzJjelpWSzd3d3A3ZXZRbEdobDlkWVd3TFRfM0ZVTUlJS3d6bm05UDg5RmpyeHBNX1VSUDdVNzcxT2lXNTBVQ3NYVTBiRDAtWWZfTVVTd2VzQVRBeHVfYmdv?oc=5",
-     "fonte": "explainx.ai",
-     "data": "2026-12-28"
     }
    ]
   },
