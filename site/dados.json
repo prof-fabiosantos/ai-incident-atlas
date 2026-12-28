@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-28T11:56:33+00:00",
+ "gerado_em": "2026-12-28T22:46:18+00:00",
  "totais": {
-  "incidentes": 319,
-  "casos": 265,
-  "noticias": 2516,
+  "incidentes": 323,
+  "casos": 269,
+  "noticias": 2538,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1202,6 +1202,30 @@
    ]
   },
   {
+   "id": 324,
+   "caso": 318,
+   "titulo": "Korea Customs Breach: 860K Travelers, AI-Linked Hack - explainx.ai",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.2,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "kor",
+   "pais_nome": "Coreia do Sul",
+   "numerico": "410",
+   "primeira": "2026-12-26",
+   "ultima": "2026-12-26",
+   "fontes": [
+    {
+     "titulo": "Korea Customs Breach: 860K Travelers, AI-Linked Hack - explainx.ai",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkZueFh1SnVvanpvQ29WQVVnQUJtQ2RzUmhUWHJQRjQtM2ZKLXVvRFZIQk15ZTJhQUExRkxkLVFyeXM5OVVXUndGc3VmVmpzUzZOYTIxX0M1YmNvRTFJNXhpbUJyRWRPM3FpaUxSaDVaZHVVT3FiYVB3dzJuYmVzazlSV2NRN3FhWlZGejUtXzJKUQ?oc=5",
+     "fonte": "explainx.ai",
+     "data": "2026-12-26"
+    }
+   ]
+  },
+  {
    "id": 187,
    "caso": 175,
    "titulo": "Justice Department confirms AI-assisted hack; reports link wider breach to FBI, CIA and Cyber Command - CEO Economy",
@@ -1756,6 +1780,12 @@
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWU80V2ljdXlBUXpTZ0ZhRjljRncwR0RuMVJIUHhMOXZtc0Q5YThNd1NWXzJ1Yy1FSVFuY2UwcFByR0dmOXNyTW92a1E2SzRwUF9HY25qLXIxelZ0Rkx6ZE80M0xOdS1XMUtvM0RWUVFqUzNvQjlVSXBGRVk0MmpZRkRn?oc=5",
      "fonte": "PRESS Insider",
      "data": "2026-12-28"
+    },
+    {
+     "titulo": "Hackers Use AI to Breach Accounts at More Than 50 Chinese Payment Providers - Caixin Global",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQakl3WHlaV3gwMjdxTnpBdHBONzdVUEhFTDZiWXoySUY5RWQ5cUZqZ3Z5a3lrQ3o2VVQzQXEzaFAxOVRCM09qVl9RZlpKaGtuRzZvQXEtQWFaVFVhMWMyTDRpaXBzUEJkZUlKcTFEcHV5cTAzRTZkc2FydUF6ZmREc3FrdFZGYkh1eVpmU1hoeEQ5Z2I0dTNQalZXazR3b3NyTkQ5SzNWWDlWbVZBTk51Nm5UcWVWYi1jOThDc0ZZc0RjcWhaX1FiTWVB?oc=5",
+     "fonte": "Caixin Global",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -2200,6 +2230,30 @@
      "url": "https://www.npr.org/2026/08/01/nx-s1-5914852/anthropic-openai-models-hack-cybersecurity",
      "fonte": "NPR",
      "data": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": 325,
+   "caso": 319,
+   "titulo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "papel": "ataque_a_ia",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "mesma_semana",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+     "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -3340,6 +3394,36 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNW5LdGpDV2dmY0pnNXhlMmd0bTJ6YXVGWS1lMmxQZUtwbzQ1UFdUM243MVRqcGMtMWlCWnZucDZwTHlPR3AxeTZmenRVTmpPc1RtbnZDR0xaNUJYdGJ6UHZPdlYwb25PSDl3dHQ4b21YZzNPd2U2RENWajhRQWFyOFE4MUdnUG8tVkE0?oc=5",
      "fonte": "qz.com",
      "data": "2026-09-25"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "caso": 321,
+   "titulo": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI - Crypto Briefing",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "Bitget Wallet denies breach after fake AI agent tools appear on PyPI - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6SEFwRlpITU80c2ZFT1AzQmFoZllTb0ttbjU1Rnk4SF9vQ2o0dkY2Y3I3LWpvdzZNVWlocElLdVZMaTlkbHZrMkhPMnpfQkpGVFp5YkU0TFZneUJ2REZDODdzTmc5emhsaGM1UkRjMzcwaE9Ga05IOA?oc=5",
+     "fonte": "Crypto Briefing",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "Bitget Wallet denies breach after fake AI agent packages appear on PyPI - PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR0RxUDJ2dUtYaU1vRnNKNE1WTFZ0TENuSFE5bklYNktMenFwSDNSR1ZDeFFBektSNUxjaDh5YUExX0xMTzFiNkt0SEtFblFvMEYtNTlPS2ZEYzAwYzJDNGl1RU5CWEdsOE9GMU1kZlhfUnkwdm9PN2J1QXFnVmh5a1libkRhV2E1MkxHSWdBU1dBVUFhN2ItaWhIb3hyeDQ?oc=5",
+     "fonte": "PrimeXBT",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -6345,6 +6429,18 @@
      "titulo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
      "fonte": "The Hacker News",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "Mistral AI discloses breach, asks users to rotate credentials",
+     "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "Mistral AI discloses Vibe sandbox breach and urges users to rotate credentials - Online Tech Tips",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0V2WnNzbHIwYVFOOTBBZm5UUkhZNEUwQ2wyZGg3SDB5VzV0RGh4RVZCWmN5YmZCQXE0TUlIZ0RfS1pnMzFnRnA2X05BZUR4NDlidFRHUFBMQWVONld2WWNPREpDcXRqM1hxODhaS0NJVEJLZzlKdk16T2hDY1JFUzZaSS1La25xU21rVkVqS0RYYWVDekFxbUFGYTlpOWNNUUg0MDJDbEdoVGpNWmh2c3Zn?oc=5",
+     "fonte": "Online Tech Tips",
      "data": "2026-12-28"
     }
    ]
@@ -10324,6 +10420,30 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0czQTdsZGRvQTRSTlQyZGN1MzhkdEFoWThIcm96VlBoMGpkVGJSSmk3XzI3dVNBbk9GUTk0UmxJaDk5d1ltNWZ2X19TNW9BTl9lLUZ4QktvWlhZVGZIU3JCSl85eTZndjVVRTRTNHcwYWF6U0V1M1BTd29nZTVBYnpWUmVnSEREN1J0VUpKLVpYZw?oc=5",
      "fonte": "Pasquale Pillitteri",
      "data": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": 326,
+   "caso": 320,
+   "titulo": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "papel": "ataque_a_ia",
+   "gravidade": 1.5,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "meses_antes",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+     "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-28"
     }
    ]
   },
