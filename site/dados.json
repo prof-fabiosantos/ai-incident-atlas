@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-28T22:46:18+00:00",
+ "gerado_em": "2026-12-29T04:44:26+00:00",
  "totais": {
-  "incidentes": 323,
-  "casos": 269,
-  "noticias": 2538,
+  "incidentes": 325,
+  "casos": 270,
+  "noticias": 2554,
   "repercussoes": 92
  },
  "incidentes": [
@@ -694,6 +694,30 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEg1WFo1aHR3dTJoS0tEbFQ5N2V2WkN2R18yVF9qTHdiNmpNRERQX2w3Tm5rYlB3M0ttRnFhZmFIMEdWS3AyWHc3d1JGUXNub0Y1NzFfMGNVcW5MNVRSOEx1bVU5dHluS2VIUFQzODlrRUJNX2RLVThRM0dRSTFET19xYzNEX3luV3MwcWtCYjl4cjU1T2Z2MU1fM3pvVHRuakE?oc=5",
      "fonte": "Bangkok Post",
      "data": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "caso": 322,
+   "titulo": "Reino Unido: ciberataque ao DWP foi “possível graças ao uso de ferramentas de IA”, diz Burnham - Euronews.com",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.4,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "gbr",
+   "pais_nome": "Reino Unido",
+   "numerico": "826",
+   "primeira": "2026-12-01",
+   "ultima": "2026-12-01",
+   "fontes": [
+    {
+     "titulo": "Reino Unido: ciberataque ao DWP foi “possível graças ao uso de ferramentas de IA”, diz Burnham - Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0pEUXl4V3dOTl92anRfR214TnpTN0F1eHhuS1JNTWlQMTBzQnlUMXlXcFhSVlBmTnBmVDdHZzNHTEFSRU84Q3B4anJsTkVIQkpxaXo0ZF9XSmJnNFJ0Ykp1UldCRVdqZ3JreEtYaWRqdHAyV3VMUWkxaEdBb1V3M2JpbmFmalBlOFVZbVBtYlBZRXhMRlJNRVBJcFdTZHV5WURUZ0dMZXhpTjdXQ01VNFdiVVRmVUFhTk83Nm5PRU1kbUk?oc=5",
+     "fonte": "Euronews.com",
+     "data": "2026-12-01"
     }
    ]
   },
@@ -5560,6 +5584,30 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMmRNRGtGQUVkZDZRZzgyZnV5bWJGdThNQkJNcW9WQkdNVnI0MDhLdWtFaUN1bS03TnRsYldqdmMxSDVXdlZlV05VQWQza0xnT0t5YUkxR0NTM3pmcFFoUnpRX2t2eFViWUNQR3hzc0lFTk5sYVVPWWNNczhoUVV6Si1aZjBLa1luWHZLRDRqSWFhU0xKWGlRVzM0cnhqMUZJLTJqTGtzVlNJUWM3TUFHVU1iMjc1alR2Y2xvTVhMUW04bWJjV1Jic1JOcEplWUJWOHlYYWtvUjc5TUtMR2p2SzZFUzHSAfMBQVVfeXFMT1o1U3RqQU1jeHhSWDlzVndjVE9WUHJydzNENnhScHRhcFVqekkxZklZTFVUV1JxeVptZmM4WUxDT3lqaGVrT1JQNklEcTJJYlE5N1lxYktrYzNTeWt0X3hjY0ZGMXRyYkJyZVNOOFZXQVdYRUZkMmNvYXJrSE9tbnNaUE5CVnd4dVNlb2t0LTVXY0c5YTBiZUNoV0o3VnNSVFhROXU0ZnRMVnBvSmlDblFOaWVJcG1hNXVPZmRFZXN2c2V4X2tpdUJPdVZ2dF9jNlVOdW1LaS1lcnFONElnVFllS0FkcWZXN1kzNGFpN1JuRWVB?oc=5",
      "fonte": "G1",
      "data": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "caso": 316,
+   "titulo": "Invasão hacker com IA desvia milhões e expõe novo risco para empresas - Gazeta Brasil",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "Invasão hacker com IA desvia milhões e expõe novo risco para empresas - Gazeta Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFdVVEQtS0FmRGJRb3ZiTjFiM3YxX3hHMEZrUUxIQ1FablczX3RCNEZMNHZuQ29FcW43dDl5SHBLZ1dobXlkNks5d0MyWG1kMDNqU0lrbno5UXY2X3JUOUFiMXNGN1lMamM3Q1pnbkRXU2U5S2FlQXRPajFCYUFJak1oeW9EaXNkME9BQTdoM0YzTVg1cW1QOGRuNUQtWHpLeEJHaXVDWmNVQkV2UXpIazU5SnIzOGtSR0IwRWpkcVg1dHUzOXNvUkRR0gHSAUFVX3lxTE1DdmpFcHJld2RCVEZXY2dITi1TSm5QRUlUeEZ4U0J1V256TnFFZmEzTGoxX2xfRWU4Rm9PclcwWFVJVEs0Umh1eERtdG1EUzFpZVNzeDFDM1JWU0ZTUmlSUGtRLVE1eElaM1lnblNpdl9jU2FnU0NLRzdzaWNVbmRRRGU5UlRIemtQV0xaVnRyMm50cHZIN3hWQnF0N3E4OE5CdWR6bFNOa1RrV2RtZkt1ZTN4dnBYUUMyM0tkbGNIOW9veUw0WW8tc3EzMXFGQTM1Zw?oc=5",
+     "fonte": "Gazeta Brasil",
+     "data": "2026-12-28"
     }
    ]
   },
