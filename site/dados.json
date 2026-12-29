@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-29T04:44:26+00:00",
+ "gerado_em": "2026-12-29T13:45:13+00:00",
  "totais": {
-  "incidentes": 325,
-  "casos": 270,
-  "noticias": 2554,
+  "incidentes": 326,
+  "casos": 271,
+  "noticias": 2579,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1020,6 +1020,12 @@
      "data": "2026-12-14"
     },
     {
+     "titulo": "AI-driven hackers exploited a Microsoft IIS flaw to hit roughly 80 US government agencies, reports say - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdy13eFlaWk1JdkkyY3N6VEpjWWpoUUNEMHpaanhJUUdTbEN0Rm5sSGVuNE8zQWlpVXRndV8teFlwcVcyLVhIY2ZEUmdlX1dlLWpmLUJoWUZBS1o0QXJiSVVJLUhuUGtlTUNHMTZTQnVobWVGYVp6WTQ0TmFHN3pveVA0Z3U5WTNDUHdDckNvbXlNRmFUdHFNNXdHRFl5WTQwVmc?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-14"
+    },
+    {
      "titulo": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows - Reuters",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
      "fonte": "Reuters",
@@ -1239,13 +1245,19 @@
    "pais_nome": "Coreia do Sul",
    "numerico": "410",
    "primeira": "2026-12-26",
-   "ultima": "2026-12-26",
+   "ultima": "2026-12-29",
    "fontes": [
     {
      "titulo": "Korea Customs Breach: 860K Travelers, AI-Linked Hack - explainx.ai",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkZueFh1SnVvanpvQ29WQVVnQUJtQ2RzUmhUWHJQRjQtM2ZKLXVvRFZIQk15ZTJhQUExRkxkLVFyeXM5OVVXUndGc3VmVmpzUzZOYTIxX0M1YmNvRTFJNXhpbUJyRWRPM3FpaUxSaDVaZHVVT3FiYVB3dzJuYmVzazlSV2NRN3FhWlZGejUtXzJKUQ?oc=5",
      "fonte": "explainx.ai",
      "data": "2026-12-26"
+    },
+    {
+     "titulo": "Korea Customs AI hack: 860,000 travellers, no stated basis - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHN6TGZ3RzFlcmtrb3Q5VWp4NFVueHpSb3ZzeTg3RDdIeWdHejk1TjY1YzlhTEp0NHl1bU1PY2E3RUNBRENBV1NmdU1BRDZrYWJJMTY5SktrQ3VaMTRNMFI2cHJYUjR0SXZvZDQ5bE41b0dUWENWM0pSZS1MQ2p3ZDFNV0p3eWM?oc=5",
+     "fonte": "OrcaRouter",
+     "data": "2026-12-29"
     }
    ]
   },
@@ -1749,7 +1761,7 @@
    "pais_nome": "China",
    "numerico": "156",
    "primeira": "2026-12-27",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-29",
    "fontes": [
     {
      "titulo": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
@@ -1773,6 +1785,12 @@
      "titulo": "AI-powered hackers breach settlement accounts at more than 50 Chinese payment firms, central bank warns - CEO Economy",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFlBWWZreHBpV0Y4WHR5dmRJdldQdndzZFpvZ2l3RHc1S1I1cmxEMjdKcEJOOE9ZTzkxc3c0V1pIM0lEaG5Xbnp1a2VILVVaOVVsVVRVYWFRUFJNekVtQWxMX1h6LUVzTnB0dGJkSnQxVThCSWxfVlJ4VTdxVFVUbjN1RWdrQ2dHbEdkelBJXzVuRlJmZC1HWEpVbmR6Q3UzMFE?oc=5",
      "fonte": "CEO Economy",
+     "data": "2026-12-27"
+    },
+    {
+     "titulo": "AI Hackers Breach Over 50 Chinese Payment Firms, Putting Cybersecurity Stocks in Focus - TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNajhXZkZuT21vQ0FHTHV6UWZmcWZmZUkyN3hIUnRKdTQ3am14M1hJTzNQZ24yQm9ZMlRqVTFUMXQ1blI0ZXJrcDNXSktzMjdkWEdyNXJINDczRjY2el9udWtmQVV2dUJwZ3J6RGI3akJjanJNOXRZRXp6c0FBUGRjVEtFUzFfUThCY0tfdV9nSnFTTUFNWjc0RnpHcUpLdGxFUmRHYTdtcHBuLWpKYnoxS3QtYmdHZw?oc=5",
+     "fonte": "TipRanks",
      "data": "2026-12-27"
     },
     {
@@ -1810,6 +1828,12 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQakl3WHlaV3gwMjdxTnpBdHBONzdVUEhFTDZiWXoySUY5RWQ5cUZqZ3Z5a3lrQ3o2VVQzQXEzaFAxOVRCM09qVl9RZlpKaGtuRzZvQXEtQWFaVFVhMWMyTDRpaXBzUEJkZUlKcTFEcHV5cTAzRTZkc2FydUF6ZmREc3FrdFZGYkh1eVpmU1hoeEQ5Z2I0dTNQalZXazR3b3NyTkQ5SzNWWDlWbVZBTk51Nm5UcWVWYi1jOThDc0ZZc0RjcWhaX1FiTWVB?oc=5",
      "fonte": "Caixin Global",
      "data": "2026-12-28"
+    },
+    {
+     "titulo": "Ataque com IA atinge mais de 50 empresas de pagamentos na China - Tek Notícias",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXJjeXU1YkZEVWRDRlB3ZHpaTU9qOXJnME1VYlRqSUd1bjI5cE9tRWlvYnRUN01UOHJyNWhSV3NXSVgtbklaX3pzRl80MmZoQzFHVk5jWHJva0xYdTREcHNsSS1LeW1xZE9DSmVjbndPYVk3cWhhLXptLXN2ZnNvOVZoZ21rNmx1NU5nRFZBdTRPR3BaeXVLZnI4Y2tubjR3RGQwOERZLXB0Z3p4WGpv?oc=5",
+     "fonte": "Tek Notícias",
+     "data": "2026-12-29"
     }
    ]
   },
@@ -2067,7 +2091,7 @@
    "pais_nome": "País não informado",
    "numerico": null,
    "primeira": "2026-12-23",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-29",
    "fontes": [
     {
      "titulo": "Hackers Replace Game Downloads With Windows Malware in AI-Powered Cyberattack - Cyber Press",
@@ -2086,6 +2110,12 @@
      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
      "fonte": "The Hacker News",
      "data": "2026-12-23"
+    },
+    {
+     "titulo": "Sequestro do PentestCode: agente de IA trocou downloads em 5 sites - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHhpcExWZ3BPZlo0Rlo5LTdCSGJQWEt2UDlxUTlsMUpVbVgzMkhrUzZEZHJMY09wdG5qbUR2M0Q3d2l0aEFMMmJJbG96Y1hQRHJ5THh0c3h3a3Y1b0dxdXhWRFB3S2s0YzJMQW91dEhoZDNReHBKcV96cV9kZ1YxbkJ1cy0?oc=5",
+     "fonte": "OrcaRouter",
+     "data": "2026-12-29"
     }
    ]
   },
@@ -3638,30 +3668,6 @@
    ]
   },
   {
-   "id": 319,
-   "caso": 314,
-   "titulo": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
-   "papel": "ia_como_ferramenta",
-   "gravidade": 2.7,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "nao_informado",
-   "defasagem": "nao_informado",
-   "pais": "nao_informado",
-   "pais_nome": "País não informado",
-   "numerico": null,
-   "primeira": "2026-12-27",
-   "ultima": "2026-12-27",
-   "fontes": [
-    {
-     "titulo": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RS1FVamRueFI4LTlMNWN0d3llNlhiSDkxVDJmczUxUm9IV1FDVHp5LXgyMHFFTm4zVl84M0QxeVE2NUlBcnh1UExsX3YtTDItQ25ELThVX0hQNGFrMi1V?oc=5",
-     "fonte": "The Jerusalem Post",
-     "data": "2026-12-27"
-    }
-   ]
-  },
-  {
    "id": 262,
    "caso": 255,
    "titulo": "AI agent cracks HDMI video encryption with private keys pulled from monitor firmwares, intercepts and records 4K Netflix video — keys decrypt HDCP 2.x protected HDMI video; revoking them could cut off owners of up to 303 models - Tom's Hardware",
@@ -4186,6 +4192,36 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1JQRjNwWkl4RWVlQnVud3hQRXFlenFLM2FLNWtaTXBacWtwbnF6eVlKcE0wZW9xaXBPVU5xTVl5LUJ5VVJOQno2ZF9CYW1oUXlQOG4wYnl0Rk9YbHczdWhVa0pHSlB2bTYzTmkyTk5kNHYyTGxQQ3EyYUJnVTdMcTZTakdsOFh5NzlIQkdaRnlmM0NBWVlncEpvc3pVUVREOGVGSkZLcG56YzJpcFJpRzR6aGI?oc=5",
      "fonte": "Forbes",
      "data": "2026-09-24"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "caso": 314,
+   "titulo": "North Korean Hackers Used AI to Steal Faces... and $400 Million in Crypto - 매일경제",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.6,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-26",
+   "ultima": "2026-12-27",
+   "fontes": [
+    {
+     "titulo": "North Korean Hackers Used AI to Steal Faces... and $400 Million in Crypto - 매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TREZvOHVkVnZDcDl6N2lWX1BnTENoQ3lmTnBaN2xBcEhIWDVuMGVpY3NtWkdtV3F3aHFOTElPcGMyQUVjWm5qeWVuOGFLU1FLLWc?oc=5",
+     "fonte": "매일경제",
+     "data": "2026-12-26"
+    },
+    {
+     "titulo": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RS1FVamRueFI4LTlMNWN0d3llNlhiSDkxVDJmczUxUm9IV1FDVHp5LXgyMHFFTm4zVl84M0QxeVE2NUlBcnh1UExsX3YtTDItQ25ELThVX0hQNGFrMi1V?oc=5",
+     "fonte": "The Jerusalem Post",
+     "data": "2026-12-27"
     }
    ]
   },
@@ -6294,6 +6330,12 @@
      "data": "2026-12-06"
     },
     {
+     "titulo": "DoorDash Breached Again: Hackers Used AI to Access Customer Data Before the Company Shut Them Out - Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDJjaU1hTTZWQTJMXzh2NDFFN1hHQWs0bUZDRG1sTnZBV20wdEpUVllsWXFKellwemhRRmlMbGM3M3BkRDR3aEZURGxHa3o0c1dPUXRHSTJoV2EtMmdvUXh3THFKcmtURDNkQm4yb1ZtVWdkdnRkbGItNTFFMHZ3V3RrYkhfdXBkdE9FbGc4NFdsUF9n?oc=5",
+     "fonte": "Yahoo",
+     "data": "2026-12-07"
+    },
+    {
      "titulo": "DoorDash Data Breach: AI Tools Used to Access User Data - Techloy",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpc1NjdzFkTElCZkcySE5rZ0Q0RmdjTlNjUklsdWNVN2xIOEFaRE1HSGpvTUdIR1pNNGJwaU5kOEwzcHN4Z0N0ZXA2RDJERlpqWTZJaUtlczZURDI1RDNfWWp2dUg?oc=5",
      "fonte": "Techloy",
@@ -6988,6 +7030,12 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFVOV3FSdEZ1R0tNaktIbWlReGxTRUtvZFVZdEZ0S2VrSTlQS0NoNGpud3hLck80X1UtMlBLRExDNWZfSE9aeUhpdUVrN1VwQ2ltRENGSzdkYS10M1NlVk5vcUpEVFVaNF9zMkZFTzBoemxMaGQxTUFqclhRNFRBaXd5LW9sX2VucHNsSHg2S2xmSmpKR3p6QllhaUNZaE8xemRua3RUVy1PWk9NZmNqZ1dmRQ?oc=5",
      "fonte": "FF News",
      "data": "2026-12-11"
+    },
+    {
+     "titulo": "Autonomous AI agent reportedly breaches 15.6 million records of financial firm for 54 hours - AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOFZKRFhrV2dDQld1QTJaR2R5eVlCV085ZTVNY3dzWi04cy1fUU4tbFB1ZUN0X25Td2NWVFlCRzdXcWZQakk3cnpUQXQ0WGI0d1J3RWhBREktbEVqa3FYOG5USUdwQncyOUhOOHJvR1hwR0lMdzRsdXlnak00M1NtS1F4SVBFV2FWTk1F?oc=5",
+     "fonte": "AOL.com",
+     "data": "2026-12-13"
     },
     {
      "titulo": "AI agent spent 54 hours inside lender, reached 15.6m records - Ticker News",
@@ -9988,6 +10036,30 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb21RSDhHM2dHUzRiMDdWeFVDQlRnZS03Z0s2aEhEWjVxLWI2X1hDR0xtTUxJTUlBeWE0N1lUZGZMUnl6clJRX2RONlBPdE9WZ2t5aFJNWXlKMVNxRFNaM1FCVW95dERfWEdlZy1CXzdkNVZqNEtTOVRCcWFwNUZfQkZfVVpmdmFLNTFBRmt3ZHBUN2tobWZqWlk4RUVuYlhDNlZ4Uk52aHI0ZzkzUkZzRUhpZ05kZUNERjJJ?oc=5",
      "fonte": "Telehealth.org",
      "data": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "caso": 324,
+   "titulo": "Qurium relaciona invasão do Kyiv Independent a agente de IA ENI com jailbreak - OrcaRouter",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.7,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "ukr",
+   "pais_nome": "Ucrânia",
+   "numerico": "804",
+   "primeira": "2026-12-29",
+   "ultima": "2026-12-29",
+   "fontes": [
+    {
+     "titulo": "Qurium relaciona invasão do Kyiv Independent a agente de IA ENI com jailbreak - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFQWmJiRGFNWmp5WFotSWw0SkM4Wk1hNnF0aXRvdG1qSWxSS1FWZDR1aUlaakFscWNYVS1xRWFSVEJrQnFVR1lhdlA1cHZ5SGdNRG9paXg4UVBXbHBEV0lHaGN3d2JFdkdKUXUwNVFYeElId1hFVnR0Xy1ZVEZmeXB1QQ?oc=5",
+     "fonte": "OrcaRouter",
+     "data": "2026-12-29"
     }
    ]
   },
