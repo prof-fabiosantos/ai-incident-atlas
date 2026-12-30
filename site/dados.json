@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-29T21:23:40+00:00",
+ "gerado_em": "2026-12-30T02:02:25+00:00",
  "totais": {
   "incidentes": 328,
   "casos": 273,
-  "noticias": 2604,
+  "noticias": 2610,
   "repercussoes": 92
  },
  "incidentes": [
@@ -3856,6 +3856,12 @@
      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
      "fonte": "The Register (segurança)",
      "data": "2026-12-02"
+    },
+    {
+     "titulo": "AI Agent Scanned 26 Payment Providers for $230, Exposed 737,000 Card Numbers - Gadget Review",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXZzamcxOWp4UW1zdUIxUWhtMjBGendkMXJXX1M1dWZjTTl2eGhOYWZvb2cta0NFYlZMUFNFTWpEeDNzZi1HRmVzQXZiTnJsMVN1VE5FYUFmQ19pSFdXU0w4RGU3T2xsRDRudUNqb0VVOHdnSGJJeHBNNXpqd0o5YjRNT0FxQ1dWcllfTmY3dmdyMEhSUFotMS1LYkQ1aUFfUWVSOQ?oc=5",
+     "fonte": "Gadget Review",
+     "data": "2026-12-03"
     },
     {
      "titulo": "Hackers roubam dados de 737 mil cartões Visa e Mastercard com ajuda de IA - ULTRA COMBO",
