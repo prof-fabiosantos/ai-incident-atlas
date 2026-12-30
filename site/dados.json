@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T02:02:25+00:00",
+ "gerado_em": "2026-12-30T09:37:18+00:00",
  "totais": {
-  "incidentes": 328,
-  "casos": 273,
-  "noticias": 2610,
+  "incidentes": 330,
+  "casos": 274,
+  "noticias": 2620,
   "repercussoes": 92
  },
  "incidentes": [
@@ -363,13 +363,19 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-12",
-   "ultima": "2026-12-12",
+   "ultima": "2026-12-30",
    "fontes": [
     {
      "titulo": "Estado nos EUA declara emergência após ataques cibernéticos com IA - CNN Brasil",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNE5MZkpTSnNFUVVFeHN5QmQ0a2ctUkVmdVpJZzY3Z0U5cjJHb05aWXBmak9CRVNWYzJueHAxUXVjcEJXN2k0TzRMQlpjYTV4YzFRNVRDS2ZaMzdhWW03eC02dkJxNzRPVnJNZHFNQjJod2ZQV1k0ODd0RnZtcGtVbk9pOUxPOFdocVozb3gybWlLRWhhenZwZ2U2Ymd1YlFiNHNmV3Z6blZVbGdnajkySUpqNFJaNmwtV2FraDFYdndjUUJXM3M1WmU3OVN3bmxJ?oc=5",
      "fonte": "CNN Brasil",
      "data": "2026-12-12"
+    },
+    {
+     "titulo": "Wyoming declara estado de emergência após ataques hackers com IA - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHllYVR5N1Bab1JWdWhQYUxMTFRFajFWSG03TFEwNXU1Y0JFdlV6NGJaaERNYVhuSFlNNGtRTTBVRUZVYlFwUHE3SVZibmQtOHlodHVFaGdJdUVKVzh6eGdBQXgzR25wVGt4SXlETk5vZDFmYnZrV1hJSzBJbVJrYmRhM3ZxZTFGLXhpNXJLVERuYXlUQ0E?oc=5",
+     "fonte": "Pasquale Pillitteri",
+     "data": "2026-12-30"
     }
    ]
   },
@@ -3206,6 +3212,30 @@
    ]
   },
   {
+   "id": 334,
+   "caso": 327,
+   "titulo": "China alerta empresas após ataques hackers com IA provocarem perdas milionárias - Times Brasil | CNBC",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.9,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-29",
+   "ultima": "2026-12-29",
+   "fontes": [
+    {
+     "titulo": "China alerta empresas após ataques hackers com IA provocarem perdas milionárias - Times Brasil | CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeF8zTjlIODQyNTdiem9XS1FqckNadEJSZVFmaHpEMFlKR1h3dVUybjJzUmNOUWNBcHFDZEtrOGhNV1pzRVVycEVjVjJnSjVnM3ktRVFlcGFIVkMyMFI2Qmc5QjlBdW5tMWh0YVFZRlhBZThPX001QTNFdkR4cVpSdzJ0Q0gxS2hGTDNiVERGQkJ5bDhnZ2QwX3B6N1Z4MVFMblhEYXN2Sm9YV1NqTDJDdnpzdw?oc=5",
+     "fonte": "Times Brasil | CNBC",
+     "data": "2026-12-29"
+    }
+   ]
+  },
+  {
    "id": 274,
    "caso": 267,
    "titulo": "Shai-Hulud Returns, This Time Targeting AI Agents",
@@ -5470,6 +5500,30 @@
      "url": "https://www.darkreading.com/endpoint-security/aokigahara-stealer-developer-keyrings-ai-assistants",
      "fonte": "Dark Reading",
      "data": "2026-10-27"
+    }
+   ]
+  },
+  {
+   "id": 333,
+   "caso": 315,
+   "titulo": "China: Hackers use AI to breach bank payment systems - وكالة سوا الإخبارية",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 2.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-29",
+   "ultima": "2026-12-29",
+   "fontes": [
+    {
+     "titulo": "China: Hackers use AI to breach bank payment systems - وكالة سوا الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDlHV0JDa0djSXlCbHpTSnNtdnM1d0dSX2FVOWdxd3ZTdktpdGZSMFN5Xzl3cUQ3bG9lenBHRjZXTWlYLTg3QzNpanBUOWRwLUpEQU4wNHh2T2pBYXlDSDlTd0NLTHhOWXE5THJsQ3A3RkFUQ3RCSENqbE9TSi1kcW14MmNYWmtxU2lwOFJNMTBxdlk3bVhIakxUVy0?oc=5",
+     "fonte": "وكالة سوا الإخبارية",
+     "data": "2026-12-29"
     }
    ]
   },
@@ -9873,7 +9927,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-29",
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "fontes": [
     {
      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -9916,6 +9970,18 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ3JrRkJMeGsxM2swd01RVjF5MXhlYjhGMmI5WlpQUnEwYW1YaDIyZm51UVRuSjZkU0RIVkVvNzdxTmRLWHRmcnhJd3RSUDhIRlZhS2hPWEVjOGIxS1FnSC0yYTdEX0ozeGNjVXMwY2VvRURPSjFNQU41T3NVNnZuVEJOQ0Q3eU52V2NiV3B2X1huSHZ5QXJXdG5ZWWo0MWZxNTJoZVVmamNrYXhWUkNZOHNITUJTQ1FYelBkdw?oc=5",
      "fonte": "Agenda do Poder",
      "data": "2026-12-29"
+    },
+    {
+     "titulo": "Hacker invade sistema do Google e rouba código de modelos de IA Gemini - ISTOÉ Independente",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wcHFvU0ZqQzlsQU5zMF9NajVTN3BWMmNBOVpxel9mY2w5dGdIZndvOEZDblhYZlFoS095M2dqQUNqZEgtSEw2VWlVdGx3NXhvei00aXFkYUhySEUzeldGTV8weXhKY0FNMGtvLVlB?oc=5",
+     "fonte": "ISTOÉ Independente",
+     "data": "2026-12-29"
+    },
+    {
+     "titulo": "Pirata informático rouba código de modelos avançados de IA da Google - dnoticias.pt",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2tqYWpSSG5aYzFBS2lFQng2SWFNSUZyRnlLY1F6LXdpeDV5Nno2VTloVHVxOWFHQjZVZjdPOTBSY04taHFtbEhOOXAtVEIxZzRHVDBpVktXeldpVEdMM3puSjZndlhlV25wczN0MG9mVnNXd2t5Q1VoWHR6SWpDNEhNTUtDdHc1NlJKVGt3enItZS1YT09UcEVVRVhYVjRsVHhic0tFOHVPMThPMmRIT2F3?oc=5",
+     "fonte": "dnoticias.pt",
+     "data": "2026-12-30"
     }
    ]
   },
