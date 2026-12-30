@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T17:49:24+00:00",
+ "gerado_em": "2026-12-30T23:49:47+00:00",
  "totais": {
   "incidentes": 332,
   "casos": 276,
-  "noticias": 2635,
+  "noticias": 2646,
   "repercussoes": 92
  },
  "incidentes": [
@@ -1126,6 +1126,12 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
      "fonte": "Dark Reading",
      "data": "2026-12-14"
+    },
+    {
+     "titulo": "Hackers using AI tools breach NASA, US Energy Department and nearly 80 other agencies via Microsoft IIS flaw - The Online Citizen",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR2huMFpSNVdGTmhHLXVYYjVoUUhoU1FXSlExOGdGYTVEbDNJU0RDZjZLN3BBVEhPenlBWlBxSnE2RDZqYy1HazVfNU9sY0hDTmduaGlBWDNEVHdfVFFLMlZhRVRlei1GVTVIaWljQkpLelVJRVBjZ2duSXpFYlYxMFRHb1N1aEVkNENuVHFHT0gwb0t5cmdzczFTME12LWJPaFF3bUdXSDJuYnRYQ1R5aUVjRml3LUxLWkFFb2NfV196cjd5NldKLTk0Ykxzcm5VTHdhT0hxb29EYXFGOTJDWEFkWmdNdG8?oc=5",
+     "fonte": "The Online Citizen",
+     "data": "2026-12-15"
     },
     {
      "titulo": "Two Hackers Using AI Breach Nearly 80 U.S. Government Agencies - The SOFX Report",
@@ -9996,6 +10002,12 @@
      "data": "2026-12-29"
     },
     {
+     "titulo": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model - Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkkyNlA2VlVRQ0ptUjRfWFpIUlNyOWFlZl93bE1qdlVQbkx0UHpSQ1lsd2pWTnJLOWNYOG5pOUlDRXBZNzMybXk5N0E2VHJ5elZtUUZpRDNYQ1RuNE8wc2xHVTZvUUZDRktvRVZhRnluYW93b21QbWtKVTBGZ1hfc3lzZ3VsZ2lkQ2ZkTDluNU9VZw?oc=5",
+     "fonte": "Decrypt",
+     "data": "2026-12-29"
+    },
+    {
      "titulo": "Hacker invade sistema do Google e copia códigos de modelos de inteligência artificial Gemini - Agenda do Poder",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc1VQQ3JrRkJMeGsxM2swd01RVjF5MXhlYjhGMmI5WlpQUnEwYW1YaDIyZm51UVRuSjZkU0RIVkVvNzdxTmRLWHRmcnhJd3RSUDhIRlZhS2hPWEVjOGIxS1FnSC0yYTdEX0ozeGNjVXMwY2VvRURPSjFNQU41T3NVNnZuVEJOQ0Q3eU52V2NiV3B2X1huSHZ5QXJXdG5ZWWo0MWZxNTJoZVVmamNrYXhWUkNZOHNITUJTQ1FYelBkdw?oc=5",
      "fonte": "Agenda do Poder",
@@ -10032,6 +10044,12 @@
      "data": "2026-12-30"
     },
     {
+     "titulo": "Hackers invadem Google no Natal e roubam código de modelos do Gemini - Canaltech",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjJUQ0tTeEU1U1VMampGWm91UEl6cU9ELXdzeENMNThMaWhVMzZzN3lvSzBkZmhMLTBuQnVUNkdGdWJJSjQyaXhmTVVxbU14REJ5by0yTkFlbnZJdm1TS1hlay1rVnJaZ0tMUHdVdV9aN1pLeUhpY2ZMbGd4STB3cVZUSVdnd3kxR2tWSGxqdWFxbURlU3QzUXVlN2gxaWxaWU92a0VqSENzaUlEejB1dHJJSTBaYkd3cHc?oc=5",
+     "fonte": "Canaltech",
+     "data": "2026-12-30"
+    },
+    {
      "titulo": "Google sofre ataque hacker e tem código dos modelos Gemini 4 roubado - ADVFN",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajRLakgzb3FnYXpNODJNc3pKTmRKV05LbVpoQkZUQjkyS0FGQ0R3SU54UHNMdmR0TGhyRlFHRjR0YnFZeGs1X0k2ZGE1YlBKdW42R1piWl92TTlBMXoyQllPNG9aZ2I4R2VMQ0d0aWlPY3phc0ljMWJqSWlKeWpCYVZSa3pISFpqQW9McjZDSXJaVEtJRVhJemRlRS00QjhNUXhSVw?oc=5",
      "fonte": "ADVFN",
@@ -10053,6 +10071,24 @@
      "titulo": "Google confirma invasão hacker e roubo de códigos de dois modelos de inteligência artificial - Portal do Zacarias",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzlSdExPLWRwSmlHdVdYYk52Y2Rtc2E5eV9YN3ZVd09KbUpyNWJRUjlEU0x1N0RMaEFBOEVqUHFHX0oyVXNhMHB0dEhmMXpXc3liMlY2cW1Rb0RlQkZ5X0duazIyX011dm9kTFZid2d4TDd3SVNicGJjbGUxRkJCNFFtb2dySml1OUJfWnA4S3JTY1hWdFlOQ0JzeUt2TFdTNUZBTlZQVjVZQ3puQXJrRUgtWm1tOVZtaWtIb0ZLdS1IM25LblppZjc0UFBiby1jMmlWRA?oc=5",
      "fonte": "Portal do Zacarias",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Hacker consegue roubar códigos de inteligência artificial do Google após explorar credencial de funcionário; veja vídeo - O Matogrossense",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXVfVWowVzNhamdWOE1hMnRvYndFMFgxSU1IQ1RHNHJTMlIxYTIzSHhfT3RaMkhZazBrMHl0S2N4QmswOFVDVHJsZ0RlTWpmakM5OWlnUm8yUFNNV1BjdjJGNWVXMGxDMGZ6NlZoWVhXMXFRaExEVVVnUnpFMkFrdHpocldjdWY1RC1rZ1RiMTh0dUt2aTdPUWt6bmx1NTJPLUJIMzNNVzFHTDU2V0xvS2JJTTd1UVRuV2xHTjRzVW9EdFg1NHRB?oc=5",
+     "fonte": "O Matogrossense",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google sofre ataque hacker e tem códigos de inteligência artificial Gemini roubados - aRede - aRede",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXFtWHZha1FpeTVQc2pVanZSTkQxMGoyR1hab3BkaWVmeTk0YkZ0TjBXZHlBSU4xMUp0aFhUaDFWQXBfVklnaER6cmJOd0dYMGJudm9aV0FHQUE4VEVqTFBNakNLWk9RdE1FOHc0SDlJYTdNX3Y1MDAyV1JpV1pPVllqZ3dwdW5DbFJGdEswcVhyMVF0T2J6bkxMLTFIR0l1V3F3Zl9vWHVlUk5IZlVlbExlM0JZckhtTllZ0gHDAUFVX3lxTFBFaU5WYkllZ0JDOURFeFZtcy1POVBUeFJfaWEzN2g3cDhnRFA4cmFPemVvRHNjQmhTdWNQTldKcm1jMktvUzNLb1ZCVlVReVlYOEJRRDhRYkdaZmh2RTRjUUlfLVVZV1RROVVpcWNLR3hVWThWNW5Pb3JsRGl2bHd1ZEhWNE1DWDlKTWJzUTBEdlYzam5QeEJZdXNCUk5jRUYtR1l1WnFoRnB2X2ROcTZWTGhNZl9Sd3VrZFJ2NXdnZFZDTQ?oc=5",
+     "fonte": "aRede",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Hackers roubam código do Gemini: entenda a invasão ao Google - NCNews",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YTEpVTXhWbVd5eDJJVUVHUjZibzQyXzI4MFU1NVdfVHJCVTl1ZG1PdmhKVUs0NWJGcl9QVHF1dGx1aXNJdkRTVHYwMW02VXhneEN0d3ZtaS03UzQxUkdQdnd5clIyNElOcXk2YU5IV2ZIczduN3NMVQ?oc=5",
+     "fonte": "NCNews",
      "data": "2026-12-30"
     }
    ]
