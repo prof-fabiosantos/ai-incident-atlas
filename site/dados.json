@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T09:37:18+00:00",
+ "gerado_em": "2026-12-30T17:49:24+00:00",
  "totais": {
-  "incidentes": 330,
-  "casos": 274,
-  "noticias": 2620,
+  "incidentes": 332,
+  "casos": 276,
+  "noticias": 2635,
   "repercussoes": 92
  },
  "incidentes": [
@@ -2290,6 +2290,30 @@
      "url": "https://www.npr.org/2026/08/01/nx-s1-5914852/anthropic-openai-models-hack-cybersecurity",
      "fonte": "NPR",
      "data": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": 335,
+   "caso": 328,
+   "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.0,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "uzb",
+   "pais_nome": "Uzbequistão",
+   "numerico": "860",
+   "primeira": "2026-12-30",
+   "ultima": "2026-12-30",
+   "fontes": [
+    {
+     "titulo": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+     "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+     "fonte": "The Record",
+     "data": "2026-12-30"
     }
    ]
   },
@@ -6297,7 +6321,7 @@
    "pais_nome": "França",
    "numerico": "250",
    "primeira": "2026-12-28",
-   "ultima": "2026-12-28",
+   "ultima": "2026-12-30",
    "fontes": [
     {
      "titulo": "Mistral Vibe Breach: Nov 3-4 Sandboxes Accessed - explainx.ai",
@@ -6322,6 +6346,12 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0V2WnNzbHIwYVFOOTBBZm5UUkhZNEUwQ2wyZGg3SDB5VzV0RGh4RVZCWmN5YmZCQXE0TUlIZ0RfS1pnMzFnRnA2X05BZUR4NDlidFRHUFBMQWVONld2WWNPREpDcXRqM1hxODhaS0NJVEJLZzlKdk16T2hDY1JFUzZaSS1La25xU21rVkVqS0RYYWVDekFxbUFGYTlpOWNNUUg0MDJDbEdoVGpNWmh2c3Zn?oc=5",
      "fonte": "Online Tech Tips",
      "data": "2026-12-28"
+    },
+    {
+     "titulo": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk - CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBadUpWSjJ0Vm1pV051Wk9GVDVTeklQX1Jvb3c5M2R6Z0Q5MlhvZGI3Z1pYN0Ffam5DN3dTOXBVUHlkTGdzbHUtNmpuUEpaWmN1ZUFTdDBVR1dpSDVx0gFiQVVfeXFMTkZSd1NYNFhFRC04WjYwaERpTzBleTFvT0JxMFJ6R05ORlBmc3hveDJ0YXVreU95TkVGeHNsOTUwN0hscFFzNjFRc2ZVU3dYOVB0UXZyRDJTdzVxSWRNQUx2Q2c?oc=5",
+     "fonte": "CyberSecurityNews",
+     "data": "2026-12-30"
     }
    ]
   },
@@ -9982,6 +10012,48 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2tqYWpSSG5aYzFBS2lFQng2SWFNSUZyRnlLY1F6LXdpeDV5Nno2VTloVHVxOWFHQjZVZjdPOTBSY04taHFtbEhOOXAtVEIxZzRHVDBpVktXeldpVEdMM3puSjZndlhlV25wczN0MG9mVnNXd2t5Q1VoWHR6SWpDNEhNTUtDdHc1NlJKVGt3enItZS1YT09UcEVVRVhYVjRsVHhic0tFOHVPMThPMmRIT2F3?oc=5",
      "fonte": "dnoticias.pt",
      "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google confirma que hackers roubaram código de seus modelos de inteligência artificial - MT HOJE",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOF9OVjd6MEdjTFc4UjVGTlZpMXFRV1FXVTV5b2hYc2tQYUdwemdmNkdKNnZlYm1qcDZjZkllUVQ2QU5GSFhuUU43QkpCemJBcDNVUlcxOGFxajlaamgwMGc5RWJvdDIweDBvWThSbHdRNjc5VWtLbzFneXg4S2ZFNEI5YzFSOWMwejJ6ZnJJU0plZlFvN19NSU8tczF1dHg0eDR2anB6WjN4TlYxbndBRHRRUWFodzBOaFRTUDMwYmRDaFNKLW5J?oc=5",
+     "fonte": "MT HOJE",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Ataque ao Gemini 4: Google confirma roubo de código de dois modelos da IA por hacker - Exame",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX1luSjFCNmVockU4Q3NPMjIwQVVIODV0RTBVR0xKUDMyT2R5X3VLNkdONFZrQ0RHRHh2Mzk0UW5GTVRWVEwwNnZWbnJZdXh0bHJPSlRIeF9JWC1nMTJwU25TZlVTN2wzbTBUbUptT0lZRFVSazhJYUdnVzhMSnNSTXRrSGdrUUtJUmFRazJ2anR3MEdURTdzb2duUmU3anozLXF6aGN6NkFCQVRxT1hRbGdyQzVFSkxieTV0Z0NjOFFsRFgx?oc=5",
+     "fonte": "Exame",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Hacker invade Google e copia códigos de dois modelos de inteligência artificial - Jornal da Fronteira",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGRCNUNNN3BOTERqRmVTZzhIaUxJbWpXQzRfMTliX2hrQ2xnNm5xTTRVdHE5UktKZ01yOFVWX3A3N1pFRFFkTE5NT1JCbFRaRFBXVHNDYzBBcHBvRE04TTVHaV8zZ05FVE9OVjVEbGVEYjlzQ01DZDJYdGpnaU9SRkI3Q1dHbXgwNGZtc3BHRVFPTjAxVkw0eVA1MnhqdzNOcld1UFpYb1RBV2JnYVBGNGNZRQ?oc=5",
+     "fonte": "Jornal da Fronteira",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google sofre ataque hacker e tem código dos modelos Gemini 4 roubado - ADVFN",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajRLakgzb3FnYXpNODJNc3pKTmRKV05LbVpoQkZUQjkyS0FGQ0R3SU54UHNMdmR0TGhyRlFHRjR0YnFZeGs1X0k2ZGE1YlBKdW42R1piWl92TTlBMXoyQllPNG9aZ2I4R2VMQ0d0aWlPY3phc0ljMWJqSWlKeWpCYVZSa3pISFpqQW9McjZDSXJaVEtJRVhJemRlRS00QjhNUXhSVw?oc=5",
+     "fonte": "ADVFN",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google confirma ataque hacker e roubo de códigos de dois modelos de inteligência artificial do Gemini - NCNews",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XQ1dqVnNMV29aQnNjZGpNenRXdFRQREh3QVY0bl9MSDllbFcwZE40RjlKVnoydHk0bmtDRHNBWXdvSkFVWWFRc2RBcnRYcEhyNnRNM2g4NU1iYkVCSWZxMGxhTi1JcGM?oc=5",
+     "fonte": "NCNews",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Ataque hacker no Natal contra o Gemini faz Google alertar investidores - Olhar Digital",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWpyc2tLRmstcThDZlhGTWdHNl8zOVBNaUF2UFFXWk9aY3NCeEs2bm54UlIzRzNNUW45bEZPNEQ0YXMwSTR3YUlGaW9nVFAxbmpGWkFjS3BnTWJuNm5NLUhfRlE4d3FtWHJEZkxQUlQya0IzbmVTbEI3NEhTS1B0eUFzZmNIN1NONDlYbW5zMFdkVzI1SjNzMEM5NFBwRlFydlNkNVR2bnpCT29ZclRsX25zQTg?oc=5",
+     "fonte": "Olhar Digital",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google confirma invasão hacker e roubo de códigos de dois modelos de inteligência artificial - Portal do Zacarias",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzlSdExPLWRwSmlHdVdYYk52Y2Rtc2E5eV9YN3ZVd09KbUpyNWJRUjlEU0x1N0RMaEFBOEVqUHFHX0oyVXNhMHB0dEhmMXpXc3liMlY2cW1Rb0RlQkZ5X0duazIyX011dm9kTFZid2d4TDd3SVNicGJjbGUxRkJCNFFtb2dySml1OUJfWnA4S3JTY1hWdFlOQ0JzeUt2TFdTNUZBTlZQVjVZQ3puQXJrRUgtWm1tOVZtaWtIb0ZLdS1IM25LblppZjc0UFBiby1jMmlWRA?oc=5",
+     "fonte": "Portal do Zacarias",
+     "data": "2026-12-30"
     }
    ]
   },
@@ -10384,6 +10456,30 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1URUNCRlFzOV9jRk11S3NhdVBfZmJBT2s4OTZsWURuRDZ1NkNWUTVBOGF5cTNtZUNuLVp0cVpmRUF1Nm4wUXg1RTRQZ0FVZUJya1pfcWx0VDdraG1JaXpMVlFzX21IWVU2MnF3eml5UTJWOE96dnc?oc=5",
      "fonte": "finance.biggo.com",
      "data": "2026-10-01"
+    }
+   ]
+  },
+  {
+   "id": 336,
+   "caso": 330,
+   "titulo": "Norce breach: AI agents blamed, no evidence published - OrcaRouter",
+   "papel": "agente_em_producao",
+   "gravidade": 1.6,
+   "divergencia": false,
+   "confirmacao": "nao_confirmado",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-30",
+   "ultima": "2026-12-30",
+   "fontes": [
+    {
+     "titulo": "Norce breach: AI agents blamed, no evidence published - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSDcyVkxlNDZxZElTWFJfVnZVLVpEY2J5emduTEJuT2RBSXUxQTY1VzR4SWpSbkZhZkFVeXU4aFE2d2FoMUIzNWhCcUhGUHpyYjVhQ1dyOEVRdU1uNEc1M2tJMlNKdE9kM2x3LS1MY1NtaE94V2dmUmxzbUs1VE1qNWpJNVNtVDZXY1E?oc=5",
+     "fonte": "OrcaRouter",
+     "data": "2026-12-30"
     }
    ]
   },
