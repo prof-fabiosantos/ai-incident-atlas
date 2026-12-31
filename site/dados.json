@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-30T23:49:47+00:00",
+ "gerado_em": "2026-12-31T06:54:52+00:00",
  "totais": {
-  "incidentes": 332,
-  "casos": 276,
-  "noticias": 2646,
+  "incidentes": 333,
+  "casos": 277,
+  "noticias": 2656,
   "repercussoes": 92
  },
  "incidentes": [
@@ -6876,6 +6876,12 @@
      "data": "2026-12-13"
     },
     {
+     "titulo": "Autonomous AI agent reportedly breached major financial firm for 54 hours, moved money every 28 seconds - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd0s3QktSVU9nVjFud0NLSVBJUlpnZVlfblJlV3dZTGxMQTBpWUFDOUhKU21nbU1nbWxmSEkyRFVFOS1QR0JSakc3TXpnZ2xWQld3MVNKUndZTTJOUFhpX0xEdmxxaG1PUThaWnhHY3J3R2dKZ3JTSjZ6X2ZBUmpiSVdJT0NIQnUteFlEZmVaajlISjVMMTdHUnhZRmcxZFJwMjBQZGFXNXMxb0E?oc=5",
+     "fonte": "Crypto Briefing",
+     "data": "2026-12-13"
+    },
+    {
      "titulo": "AI agent spent 54 hours inside lender, reached 15.6m records - Ticker News",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOekhSa1MtRXBGWi1GRjZQcUlwUlFrS3ZGalNGQXFmeG43ZHZtTkhzZV9WbXlsRUNWd0RVM0dpUWVlX1IzaUxValBxT0pOZ21QUVBiSVN3NHpsdWxkQUR2Mkt3NWFwTVljZnlOWGx2dWtuTEVuRU9YSlFoRFV2d0V4YnBhNnBHSm9yZHc?oc=5",
      "fonte": "Ticker News",
@@ -10068,6 +10074,12 @@
      "data": "2026-12-30"
     },
     {
+     "titulo": "What we know after Google AI code stolen in Christmas hack - BBC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MklHMXgxU3NVd0p0aWp5Tnk5YkpDVW95dklaSlU1ckw2RjJtQVZuMmxRQkp5UGlabTltREpWYnIwRjMyNUpSeV9EWnZ2QW1Sb0JhUVVxWkg?oc=5",
+     "fonte": "BBC",
+     "data": "2026-12-30"
+    },
+    {
      "titulo": "Google confirma invasão hacker e roubo de códigos de dois modelos de inteligência artificial - Portal do Zacarias",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTzlSdExPLWRwSmlHdVdYYk52Y2Rtc2E5eV9YN3ZVd09KbUpyNWJRUjlEU0x1N0RMaEFBOEVqUHFHX0oyVXNhMHB0dEhmMXpXc3liMlY2cW1Rb0RlQkZ5X0duazIyX011dm9kTFZid2d4TDd3SVNicGJjbGUxRkJCNFFtb2dySml1OUJfWnA4S3JTY1hWdFlOQ0JzeUt2TFdTNUZBTlZQVjVZQ3puQXJrRUgtWm1tOVZtaWtIb0ZLdS1IM25LblppZjc0UFBiby1jMmlWRA?oc=5",
      "fonte": "Portal do Zacarias",
@@ -10089,6 +10101,12 @@
      "titulo": "Hackers roubam código do Gemini: entenda a invasão ao Google - NCNews",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YTEpVTXhWbVd5eDJJVUVHUjZibzQyXzI4MFU1NVdfVHJCVTl1ZG1PdmhKVUs0NWJGcl9QVHF1dGx1aXNJdkRTVHYwMW02VXhneEN0d3ZtaS03UzQxUkdQdnd5clIyNElOcXk2YU5IV2ZIczduN3NMVQ?oc=5",
      "fonte": "NCNews",
+     "data": "2026-12-30"
+    },
+    {
+     "titulo": "Gemini 4 tem código roubado após invasão ao Google no Natal - RendaGeek",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlVIZFRSNXVqQklNQzFBOHlrcVN1RmdOSWFna0NCRUhVNXdlOVc1bmJzQnF6RnhRYkUwN3UwVTlFZXQxNzJyRDNlOUVuVUlub1oxeTVHc2J6V1ZDdXJuaENWZjYxZUJERG5IaU5Zek9faXE0ekN1NU14bzl0cTZBNkJGdnVxeFZSejg4Z193?oc=5",
+     "fonte": "RendaGeek",
      "data": "2026-12-30"
     }
    ]
@@ -11212,6 +11230,30 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNnpWajI3Z1pMbHRuSWlIOHo1U2FWZHp0UXltQ3dJamRCSVNZR3RQdnZzT0NtajdteGZzV1JzZFBxdmp4X0ZtQ3JDQzBHWDFkTkhoZW56SVpvTnl5bktMc2Z4X2VRaERHT0h4U0dqYmF2MURDczRVUjdqSFFtMDEwSlJMb3V6NmRFOEVUa1NETEw?oc=5",
      "fonte": "Bitdefender",
      "data": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "caso": 333,
+   "titulo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 1.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "mesmo_mes",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-31",
+   "ultima": "2026-12-31",
+   "fontes": [
+    {
+     "titulo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-31"
     }
    ]
   },
