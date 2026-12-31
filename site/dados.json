@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-31T06:54:52+00:00",
+ "gerado_em": "2026-12-31T15:30:16+00:00",
  "totais": {
-  "incidentes": 333,
-  "casos": 277,
-  "noticias": 2656,
+  "incidentes": 334,
+  "casos": 278,
+  "noticias": 2669,
   "repercussoes": 92
  },
  "incidentes": [
@@ -2928,6 +2928,12 @@
      "data": "2026-12-21"
     },
     {
+     "titulo": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer - StepSecurity",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWJVMjhDNlgyajhtRFlHMkZUcGU4NzZLQ0NMRFh4RDhubnVES1I5SUZsNTh1VFUzYUEwZ1AxSVZ3VUZueEZuTU1aaEhLZTJLLTJ6TjFjck1IWFZiUVZuLTBha0RKb1RjVjZlSnNNOThnamxNQW12aWVSRG55LXVFMmhuV0tEZ2ZyT1FuMEpVeTZNeUZIQ1RvSlJqV0JzUlBXTkxQTlNhZw?oc=5",
+     "fonte": "StepSecurity",
+     "data": "2026-12-22"
+    },
+    {
      "titulo": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
      "fonte": "BleepingComputer",
@@ -4929,13 +4935,19 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-26",
-   "ultima": "2026-12-26",
+   "ultima": "2026-12-28",
    "fontes": [
     {
      "titulo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
      "fonte": "BleepingComputer",
      "data": "2026-12-26"
+    },
+    {
+     "titulo": "Orlando Health restoring systems after AI-powered cyberattack - Healthcare IT News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTF4M1lnYTN1N3d2bTZKUTVoNU9Ed3JZdHcwRW12cmpTbDJ6MFhISnFKMWJkN1JBbFgxNm1sdlRoZmgtN2xvUEZneU9ybzBrdE1ydVJuTXFsMXVjNUFHRmt5UXBmdWpYX3JTNFRORzZRbDZBczJ5Qy1VQ1MtY0VsWUxWeHNtclZKSlJxRFdxekFhb3daUHRxb0FmX1RCb0Vx?oc=5",
+     "fonte": "Healthcare IT News",
+     "data": "2026-12-28"
     }
    ]
   },
@@ -10044,6 +10056,12 @@
      "data": "2026-12-30"
     },
     {
+     "titulo": "Surpresa natalina: hacker invade Google e rouba código do Gemini - Tecnoblog",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVk9tZHM4dTd5Q2hOWWhrYkJ5SWdIcXV1amNwbDczM2t5SVE0ZkZ5aU1SWEZDLW45bzdjdmozYlpVUHE4TlRJMWFtY2xZRXRsendydktydlZLYTdPd1l4ZXZFSFRveXF6elFkY1dNRFJHUGlydXJ3a0lnM2ZjZ0VlUVgzR0lGd2ZyWjJoNjl0RXhhTENWVTExcHlJQQ?oc=5",
+     "fonte": "Tecnoblog",
+     "data": "2026-12-30"
+    },
+    {
      "titulo": "Hacker invade Google e copia códigos de dois modelos de inteligência artificial - Jornal da Fronteira",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGRCNUNNN3BOTERqRmVTZzhIaUxJbWpXQzRfMTliX2hrQ2xnNm5xTTRVdHE5UktKZ01yOFVWX3A3N1pFRFFkTE5NT1JCbFRaRFBXVHNDYzBBcHBvRE04TTVHaV8zZ05FVE9OVjVEbGVEYjlzQ01DZDJYdGpnaU9SRkI3Q1dHbXgwNGZtc3BHRVFPTjAxVkw0eVA1MnhqdzNOcld1UFpYb1RBV2JnYVBGNGNZRQ?oc=5",
      "fonte": "Jornal da Fronteira",
@@ -12064,6 +12082,30 @@
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFFaeXN5S3Jaa2Q1UG9FeEVHSzdUYS1PR3JJWDRUQmxjUVNFVG9BLVVIUmlTSVRPOTVkcE9uSDJ2ZjdWbmlqUDd1OEx4WFM4VURrOTN3WWI5UlVtQUp5YTUxY2piTUFpcVQ2YWxoS25Qb2kwUUFFMC0yX0M4ZTdfeGoydjJtVEdmVXF4VUtqeGJ1bXJrLUNGNS1Ca1I5bFpPMTl3Z0wyU2JFQ3dGREIydE0xV3BwWm92MVladE9Vd2YtUXI3Tm1sUEVHWEVERHRndV9WRk9aeDFZdHI0YzgyQlJwaw?oc=5",
      "fonte": "wfaa.com",
      "data": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "id": 338,
+   "caso": 334,
+   "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "papel": "ataque_a_ia",
+   "gravidade": 0.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "anthropic",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-31",
+   "ultima": "2026-12-31",
+   "fontes": [
+    {
+     "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-31"
     }
    ]
   },
