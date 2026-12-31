@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-31T15:30:16+00:00",
+ "gerado_em": "2026-12-31T21:59:15+00:00",
  "totais": {
-  "incidentes": 334,
-  "casos": 278,
-  "noticias": 2669,
+  "incidentes": 335,
+  "casos": 279,
+  "noticias": 2676,
   "repercussoes": 92
  },
  "incidentes": [
@@ -628,6 +628,30 @@
      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
      "fonte": "The Hacker News",
      "data": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": 339,
+   "caso": 335,
+   "titulo": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "papel": "ia_como_ferramenta",
+   "gravidade": 3.5,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "mesma_semana",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-31",
+   "ultima": "2026-12-31",
+   "fontes": [
+    {
+     "titulo": "Virginia declares state of emergency over escalating AI cyberattacks",
+     "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-31"
     }
    ]
   },
@@ -6302,6 +6326,36 @@
    ]
   },
   {
+   "id": 338,
+   "caso": 334,
+   "titulo": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "papel": "ataque_a_ia",
+   "gravidade": 2.1,
+   "divergencia": true,
+   "confirmacao": "oficial",
+   "empresa": "anthropic",
+   "defasagem": "nao_informado",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2026-12-31",
+   "ultima": "2026-12-31",
+   "fontes": [
+    {
+     "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+     "fonte": "The Hacker News",
+     "data": "2026-12-31"
+    },
+    {
+     "titulo": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+     "fonte": "BleepingComputer",
+     "data": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": 84,
    "caso": 67,
    "titulo": "OpenAI says it disrupted Russian and Iranian influence ops that used ChatGPT",
@@ -9981,7 +10035,7 @@
    "pais_nome": "Estados Unidos",
    "numerico": "840",
    "primeira": "2026-12-29",
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "fontes": [
     {
      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -10126,6 +10180,12 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlVIZFRSNXVqQklNQzFBOHlrcVN1RmdOSWFna0NCRUhVNXdlOVc1bmJzQnF6RnhRYkUwN3UwVTlFZXQxNzJyRDNlOUVuVUlub1oxeTVHc2J6V1ZDdXJuaENWZjYxZUJERG5IaU5Zek9faXE0ekN1NU14bzl0cTZBNkJGdnVxeFZSejg4Z193?oc=5",
      "fonte": "RendaGeek",
      "data": "2026-12-30"
+    },
+    {
+     "titulo": "Google confirma ataque hacker e roubo de códigos do Gemini - Rede Onda Digital",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSkc1Uk11V0JTOXJRa2tPcjFjU3NQcDdNQWtJMU82UXNvUThWaXFnd3RKVDVsRHQ2aUp5RHpweGptLXlJNFB2WmtadHpkVTBLeEh0WldlVXkxWFVOSDVhV0hHWld3ZkhpaTJTbUdVMnVkMWphdm1wVTNITUw5VGdHVS1NM2YxSElrOTlHYUVrVXkyUnBjdHVyNVQ2d1N2SzVmT3Y2MVVtMHY2aHczNm1FZw?oc=5",
+     "fonte": "Rede Onda Digital",
+     "data": "2026-12-31"
     }
    ]
   },
@@ -12082,30 +12142,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWFFaeXN5S3Jaa2Q1UG9FeEVHSzdUYS1PR3JJWDRUQmxjUVNFVG9BLVVIUmlTSVRPOTVkcE9uSDJ2ZjdWbmlqUDd1OEx4WFM4VURrOTN3WWI5UlVtQUp5YTUxY2piTUFpcVQ2YWxoS25Qb2kwUUFFMC0yX0M4ZTdfeGoydjJtVEdmVXF4VUtqeGJ1bXJrLUNGNS1Ca1I5bFpPMTl3Z0wyU2JFQ3dGREIydE0xV3BwWm92MVladE9Vd2YtUXI3Tm1sUEVHWEVERHRndV9WRk9aeDFZdHI0YzgyQlJwaw?oc=5",
      "fonte": "wfaa.com",
      "data": "2026-09-21"
-    }
-   ]
-  },
-  {
-   "id": 338,
-   "caso": 334,
-   "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "papel": "ataque_a_ia",
-   "gravidade": 0.2,
-   "divergencia": false,
-   "confirmacao": "imprensa",
-   "empresa": "anthropic",
-   "defasagem": "nao_informado",
-   "pais": "usa",
-   "pais_nome": "Estados Unidos",
-   "numerico": "840",
-   "primeira": "2026-12-31",
-   "ultima": "2026-12-31",
-   "fontes": [
-    {
-     "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-     "fonte": "The Hacker News",
-     "data": "2026-12-31"
     }
    ]
   },
