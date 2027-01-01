@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-01T02:55:42+00:00",
+ "gerado_em": "2027-01-01T11:29:28+00:00",
  "totais": {
-  "incidentes": 336,
-  "casos": 280,
-  "noticias": 2680,
+  "incidentes": 338,
+  "casos": 281,
+  "noticias": 2685,
   "repercussoes": 93
  },
  "incidentes": [
@@ -3716,6 +3716,30 @@
    ]
   },
   {
+   "id": 341,
+   "caso": 305,
+   "titulo": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security - Cybersecurity Insiders",
+   "papel": "agente_em_producao",
+   "gravidade": 2.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "openai",
+   "defasagem": "nao_informado",
+   "pais": "aus",
+   "pais_nome": "Austrália",
+   "numerico": "036",
+   "primeira": "2027-01-01",
+   "ultima": "2027-01-01",
+   "fontes": [
+    {
+     "titulo": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security - Cybersecurity Insiders",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnd3cldRQzM4a014QmMxbUdIc0dUUTE2VDNyOEZncVh2VVdDRmtTbHprLXlDWVp1d2VTdVBxRXNvU1pid3pSUzdjVEc2UmhDdkw5eVpBa3B2c0VtOWVZdGI1eF8xS0N5YUotMjVENTczRXU5eVo1X0M4MmpKYk95amtUbGZRWHFDTWJ3Tlo5U2x4THdlcmw2OC1XSGE1cXhpbWNzelZTbXhGQmlkU3dFZkRpb0pqUkkzc1M5bTAxWExNQnZNM0o4?oc=5",
+     "fonte": "Cybersecurity Insiders",
+     "data": "2027-01-01"
+    }
+   ]
+  },
+  {
    "id": 139,
    "caso": 128,
    "titulo": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts",
@@ -6976,6 +7000,12 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXRWOHpaUm4yZVNoclFTWlplbW5PNmVvU1BzR2Fzd0R1TlV0cDB1eEp6X1FESFlDVlNBcVZGZ3ZJZzZKNC0tcU4xMXpKMVNmbVBLakVLS0lXMDdyVzdCc1MtNjZkeGFtMjRWWGNpVExzMjJtNEJnQkRBUDRfemdZSWhGRnpUZUZEUlFHYVlmMVh0bGl1?oc=5",
      "fonte": "Pasquale Pillitteri",
      "data": "2026-12-14"
+    },
+    {
+     "titulo": "AI hacking agent spent 54 hours inside a financial firm, reached 15.6 million records, report says - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHBpOWt0UWVFSHpaWWhvUUE1a3NJUkQ2YXNpT19TWFpYWl9zWlFGRXd2dklKTWk2R1pnT1ItU3I4Y3ZLSXM2UmlSZUM2X3NtS0Fkeks4Yzd1bkdDM2daVWE3OGxybEJVV2E3ZWZXY2hobzQyUV94NUlUaUxQWThSbEFZY1RLbl91bWhZRFVFUy1ZenUzZjdMNzJ3cERFWFFjamZz?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-14"
     }
    ]
   },
@@ -9532,6 +9562,30 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13dzNEMmFnSTVTS0VrQ21HLUV4QkkwUUl4VGg2THRRUU5OcWxwclJNWnljLURMd1JZbm1mdDdrNVlnQmtiSlNCUUlBNnNvaF9vblBOaE0taU5YOWp6cENZaVgzZDJ3V3E4Tm1NRWtaNWhuM3lnYW50dWloM1huRlk?oc=5",
      "fonte": "Cybernews",
      "data": "2026-09-04"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "caso": 336,
+   "titulo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "papel": "agente_em_producao",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "oficial",
+   "empresa": "anthropic",
+   "defasagem": "meses_antes",
+   "pais": "usa",
+   "pais_nome": "Estados Unidos",
+   "numerico": "840",
+   "primeira": "2027-01-01",
+   "ultima": "2027-01-01",
+   "fontes": [
+    {
+     "titulo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "fonte": "The Hacker News",
+     "data": "2027-01-01"
     }
    ]
   },
