@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-01T11:29:28+00:00",
+ "gerado_em": "2027-01-01T20:08:19+00:00",
  "totais": {
-  "incidentes": 338,
-  "casos": 281,
-  "noticias": 2685,
+  "incidentes": 339,
+  "casos": 282,
+  "noticias": 2690,
   "repercussoes": 93
  },
  "incidentes": [
@@ -11446,6 +11446,30 @@
      "url": "https://www.darkreading.com/cyber-risk/attacker-impersonates-ai-bots-scans-credentials",
      "fonte": "Dark Reading",
      "data": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": 343,
+   "caso": 337,
+   "titulo": "AI agents refused a hack, then hit Exchange - VentureBeat",
+   "papel": "agente_em_producao",
+   "gravidade": 1.2,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "nao_informado",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-28",
+   "ultima": "2026-12-28",
+   "fontes": [
+    {
+     "titulo": "AI agents refused a hack, then hit Exchange - VentureBeat",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUHBuT0s1Z0JfQ0dSTVFlbVB6MTB5eWd6S3BSSW5SYXU5cFpQMVZYNFpVQ3l0eExYNTcxQVJhNHctT2JMeGpENENIZHBiOGRhZmFxYTNyU2Z5VnBVUzZsTUw4b2huUGxtMUhBb2RaZmJSWl9lNkNJY3hYd2RCX2oyYng1VjA1bGMwY1ZnbXVZMmpPVGFwNGUzSzdzckpiRk1EMDFaN25aTkRxMEhTUV9rYTZnak8weDhoR3JnWkZxNUlWbV9LVHZueXR3Sk1RMDliSFl6SFBwTGhsQ2NOaEZzei1iVGg1c2R4WktlcjhCSlc?oc=5",
+     "fonte": "VentureBeat",
+     "data": "2026-12-28"
     }
    ]
   },
