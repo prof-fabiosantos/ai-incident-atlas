@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-31T21:59:15+00:00",
+ "gerado_em": "2027-01-01T02:55:42+00:00",
  "totais": {
-  "incidentes": 335,
-  "casos": 279,
-  "noticias": 2676,
-  "repercussoes": 92
+  "incidentes": 336,
+  "casos": 280,
+  "noticias": 2680,
+  "repercussoes": 93
  },
  "incidentes": [
   {
@@ -1863,6 +1863,12 @@
      "titulo": "Hackers Use AI to Breach Accounts at More Than 50 Chinese Payment Providers - Caixin Global",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQakl3WHlaV3gwMjdxTnpBdHBONzdVUEhFTDZiWXoySUY5RWQ5cUZqZ3Z5a3lrQ3o2VVQzQXEzaFAxOVRCM09qVl9RZlpKaGtuRzZvQXEtQWFaVFVhMWMyTDRpaXBzUEJkZUlKcTFEcHV5cTAzRTZkc2FydUF6ZmREc3FrdFZGYkh1eVpmU1hoeEQ5Z2I0dTNQalZXazR3b3NyTkQ5SzNWWDlWbVZBTk51Nm5UcWVWYi1jOThDc0ZZc0RjcWhaX1FiTWVB?oc=5",
      "fonte": "Caixin Global",
+     "data": "2026-12-28"
+    },
+    {
+     "titulo": "AI Hackers Breach Bank-Enterprise Direct-Link Ports at Over 50 Chinese Third-Party Payment Firms; Some Companies Lose Millions of Yuan - BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mdXM4V2dPQ3FMR3JrYTUydVYxWWlnMjZXbmdvaGFMVDRjRE1BbWJSdDZkYk1qTldTQTBKTmptZEE2MXdEWVhXZi1ydmZPU0xRX0VjdmNZOFJNQ0dXTERIaEhoc0NmM2RtSzJzY3F4Z05WTUVJd0E?oc=5",
+     "fonte": "BigGo Finance",
      "data": "2026-12-28"
     },
     {
@@ -9530,6 +9536,30 @@
    ]
   },
   {
+   "id": 340,
+   "caso": 332,
+   "titulo": "Meta é processada após sua IA Muse supostamente acessar mensagens privadas e dados bancários - TudoCelular.com",
+   "papel": "agente_em_producao",
+   "gravidade": 1.8,
+   "divergencia": false,
+   "confirmacao": "imprensa",
+   "empresa": "meta",
+   "defasagem": "nao_informado",
+   "pais": "nao_informado",
+   "pais_nome": "País não informado",
+   "numerico": null,
+   "primeira": "2026-12-30",
+   "ultima": "2026-12-30",
+   "fontes": [
+    {
+     "titulo": "Meta é processada após sua IA Muse supostamente acessar mensagens privadas e dados bancários - TudoCelular.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDNSeGhCTXVVdjlONGNYamdzdEdVYkVDSnZkek1yYjk3empFLTFKbV9hTGtHU2dMWW92VFNtaU9Xd05GRUM1U0V2Z215aUNFc1M0cmxyMURlZDZlM0twbk1QYWxQVThxR0F5Ym9yNkRNNmJFa2owOFQ4WDFadHQ2cG1JamFNb05DMDY1YlQ0anRxWkNZOEVaakluanUzQVk3LWd2Q0x6NkZQVWZfaHc?oc=5",
+     "fonte": "TudoCelular.com",
+     "data": "2026-12-30"
+    }
+   ]
+  },
+  {
    "id": 26,
    "caso": 22,
    "titulo": "Agente de IA ataca sistema de empresa de forma autônoma na Espanha - SITEPD",
@@ -10185,6 +10215,12 @@
      "titulo": "Google confirma ataque hacker e roubo de códigos do Gemini - Rede Onda Digital",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSkc1Uk11V0JTOXJRa2tPcjFjU3NQcDdNQWtJMU82UXNvUThWaXFnd3RKVDVsRHQ2aUp5RHpweGptLXlJNFB2WmtadHpkVTBLeEh0WldlVXkxWFVOSDVhV0hHWld3ZkhpaTJTbUdVMnVkMWphdm1wVTNITUw5VGdHVS1NM2YxSElrOTlHYUVrVXkyUnBjdHVyNVQ2d1N2SzVmT3Y2MVVtMHY2aHczNm1FZw?oc=5",
      "fonte": "Rede Onda Digital",
+     "data": "2026-12-31"
+    },
+    {
+     "titulo": "ATAQUE HACKER: Google confirma invasão e roubo de códigos de dois modelos de inteligência artificial Gemini - Blog do BG",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVJ2Q25mN0dCX2dZSjlQaVpIWE1FWVFNVWVVTjlkcDVFS1FVQzV1bFBreUdvTnpUa3pBd0NEcnlNX0stRjNicE42V2I4YzBwLURXWGxQVGdsMU9VOWJ2RXF2YlMyckFRZTltMVZlMGpza2lINnJqYUpCdkE4ZWZtNVV4M2h3dk5HMmtocUNONWMyNEh3SFRVa3ZSUjJhUFNKZGNwUGVxeFF4OFVtSVhhREZuZFFZRUxpQWNjNnlERU03M1h5c2owR2RFZG9IMkRR?oc=5",
+     "fonte": "Blog do BG",
      "data": "2026-12-31"
     }
    ]
@@ -12814,6 +12850,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVAtWVFIWnF4UnhhdDVXanNjLTlGRG1iRW5XNHBmeWZKMEp3MFB1N1VBOHl6cGtDSG00TFhOVjFHSVZCemVHczRsb1JkZWxaaDdrbDVFc2gwZWoxY1ZPR1c4eEFsOTF2SDFCR0xoNUZGaXFidEY3cWZCSzk1b0M5MjkySHlqMkRwS3RsSGd5bFBSeDZGb0pjeGlrUGhKSUZieEFkNlhsSm1tX2pDM05UaDdpbFFxRnhQZkx3?oc=5",
    "fonte": "Exame",
    "data": "2026-11-12"
+  },
+  {
+   "caso": 332,
+   "titulo": "Meta Platforms Sued After Muse AI Agent Accessed Signal App (1) - Bloomberg Law News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0UyN2loanRpUl8taGZ1alRFcWEzaXhGTjRfdGd6eDdRM2pxSW82akRvOENvbFYzSHZzRDk3SEpaeHlCOFJrZmswWXlpVmVUSFd3WDFlZ2FESmJfNGxWeXlrTHFjLU5MRjJOSThSX0tOUm5qNnpZcHRKbXdnekZnYW1lMlk3eHZlcjZIbDFsemUxY3VJN3IxZjJMem1LM1JMX2FUeTF3bXFJc2Y1WEtpUFlMZGFwdw?oc=5",
+   "fonte": "Bloomberg Law News",
+   "data": "2026-12-21"
   }
  ]
 }
