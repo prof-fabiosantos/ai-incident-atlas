@@ -1,9 +1,9 @@
 {
- "gerado_em": "2027-01-01T20:08:19+00:00",
+ "gerado_em": "2027-01-02T01:21:17+00:00",
  "totais": {
   "incidentes": 339,
   "casos": 282,
-  "noticias": 2690,
+  "noticias": 2694,
   "repercussoes": 93
  },
  "incidentes": [
@@ -7004,6 +7004,12 @@
     {
      "titulo": "AI hacking agent spent 54 hours inside a financial firm, reached 15.6 million records, report says - CEO Economy",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHBpOWt0UWVFSHpaWWhvUUE1a3NJUkQ2YXNpT19TWFpYWl9zWlFGRXd2dklKTWk2R1pnT1ItU3I4Y3ZLSXM2UmlSZUM2X3NtS0Fkeks4Yzd1bkdDM2daVWE3OGxybEJVV2E3ZWZXY2hobzQyUV94NUlUaUxQWThSbEFZY1RLbl91bWhZRFVFUy1ZenUzZjdMNzJ3cERFWFFjamZz?oc=5",
+     "fonte": "CEO Economy",
+     "data": "2026-12-14"
+    },
+    {
+     "titulo": "Agente de IA passou 54 horas dentro de instituição financeira e acessou 15,6 milhões de registros, diz relatório - CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWV6WHpTY0JVSHZCUVBPNFVwUzktNkt6SFFvNlVTbGNTX2tWMkttWFN3dkNPZ1E4WWN1dEZYenpFeDc0MjB2c1lsVXY0U01XTll1M29mbGg2bjZ5Y1hKZmI0Um9EWGYzTUZ2aGdzY3F6VThfMS1NMUl2ZlZycEpfbndfZDFxb3JlVkdMSXhfWHp4dFQwZ2J6THNMTTZXRWtIcjhNSzI1MA?oc=5",
      "fonte": "CEO Economy",
      "data": "2026-12-14"
     }
